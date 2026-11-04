@@ -1,0 +1,30 @@
+name: Verify AA Learning
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      EXPO_OFFLINE: '1'
+      EXPO_NO_TELEMETRY: '1'
+      TMPDIR: ${{ github.workspace }}/.cache/tmp
+      XDG_CACHE_HOME: ${{ github.workspace }}/.cache
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: mkdir -p .cache/tmp
+      - run: npm ci
+      - run: npm run guardrails
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build:web
+      - run: npm run release:check

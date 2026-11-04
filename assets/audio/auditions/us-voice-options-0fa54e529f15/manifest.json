@@ -1,0 +1,63 @@
+{
+  "provider": "kokoro-local",
+  "text": "Hello, little explorer! Let's learn together. I see a red apple. Can you help me, please?",
+  "speed": 0.82,
+  "locale": "en-US",
+  "appVoicePackChanged": false,
+  "samples": [
+    {
+      "name": "Fenrir",
+      "voiceId": "am_fenrir",
+      "gender": "male",
+      "currentVoice": true,
+      "file": "male-fenrir.wav",
+      "seconds": 6.41,
+      "sha256": "7394d9f390a381ba738322cae41cd06ab4e8044d448450f07c4ee5583989870f"
+    },
+    {
+      "name": "Michael",
+      "voiceId": "am_michael",
+      "gender": "male",
+      "currentVoice": false,
+      "file": "male-michael.wav",
+      "seconds": 7.26,
+      "sha256": "21fd4c23113be3402fe638c33c852714d4194c2aa85da790125bf0541435c1e4"
+    },
+    {
+      "name": "Puck",
+      "voiceId": "am_puck",
+      "gender": "male",
+      "currentVoice": false,
+      "file": "male-puck.wav",
+      "seconds": 6.05,
+      "sha256": "416b1c774609ac3ce64b518e92e1c53043a1951fe59f3b1552539c1fe1e4fd84"
+    },
+    {
+      "name": "Heart",
+      "voiceId": "af_heart",
+      "gender": "female",
+      "currentVoice": true,
+      "file": "female-heart.wav",
+      "seconds": 6.5,
+      "sha256": "892c540b29e84af4029801fb20ca929c1a04e09fe2fe36765f642bf85889953b"
+    },
+    {
+      "name": "Bella",
+      "voiceId": "af_bella",
+      "gender": "female",
+      "currentVoice": false,
+      "file": "female-bella.wav",
+      "seconds": 6.77,
+      "sha256": "0366af89defcb17a17d290d592ce6bbe70139b00d61745ca7872d7c5f748307f"
+    },
+    {
+      "name": "Nicole",
+      "voiceId": "af_nicole",
+      "gender": "female",
+      "currentVoice": false,
+      "file": "female-nicole.wav",
+      "seconds": 10.14,
+      "sha256": "408b5aefd138ac430a22ccd327942e4195da9b715185760eb90838e4754bf38b"
+    }
+  ]
+}

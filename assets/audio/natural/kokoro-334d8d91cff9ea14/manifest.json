@@ -1,0 +1,4468 @@
+{
+  "provider": "kokoro-local",
+  "model": "Kokoro-82M-v1.0-onnx",
+  "locale": "en-US",
+  "voices": {
+    "us-male": "am_michael",
+    "us-female": "af_heart"
+  },
+  "speed": 0.82,
+  "modelChecksums": {
+    "kokoro-v1.0.onnx": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "createdAt": "2026-11-04T15:59:53Z",
+  "files": {
+    "us-male/apple.wav": {
+      "audioHash": "81193c48c81aceee15b6e3af10ca11f9f1fe90027fcd724f6be204397e5986e6",
+      "textHash": "f223faa96f22916294922b171a2696d868fd1f9129302eb41a45b2a2ea2ebbfd",
+      "seconds": 1.297,
+      "bytes": 62282,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/sun.wav": {
+      "audioHash": "efdc7cccbbb6fc0ea043b8eed5d666642995b7b7642b623ea01a63b0c46f7ff7",
+      "textHash": "db18f17fe532007616d0d0fcc303281c35aafc940b13e6af55e63f8fed304718",
+      "seconds": 1.169,
+      "bytes": 56138,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/cat.wav": {
+      "audioHash": "c15338eda12933aa388a62aadb2979002fa414b1f9335e1574567473f879e840",
+      "textHash": "48735c4fae42d1501164976afec76730b9e5fe467f680bdd8daff4bb77674045",
+      "seconds": 1.133,
+      "bytes": 54444,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ball.wav": {
+      "audioHash": "51cf933b3eb83f35409c6fac32caa5ac321f2acf94683076439c6e1d0f138378",
+      "textHash": "ae5859eceacb8896e342285cc697d159a0107f1347a2fb94382029f2226d5444",
+      "seconds": 1.234,
+      "bytes": 59276,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/tree.wav": {
+      "audioHash": "31a7fb8a5db3ab2227ef00f700a7740c972dec3a266581e2d4e7a8b0a4e08c3e",
+      "textHash": "b85f5fabf97d3b18eab12b1746fcff04590986982ae5f205a171880c5c21202b",
+      "seconds": 1.211,
+      "bytes": 58186,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/bird.wav": {
+      "audioHash": "b0253764d6c204a3aee3c461848775e596205a1048b30927ba4cce587d5360dc",
+      "textHash": "68b515e1903e6d629eeb25b886b6f90bb791121e70c5ea72793220dd7f70e70d",
+      "seconds": 1.243,
+      "bytes": 59692,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/fish.wav": {
+      "audioHash": "dd97028011caabb3a1e60c9675c92d4399d8375287118df0ca1e15616d947d46",
+      "textHash": "3f3f8baad08c9ccc4a3e02a17d042b76a1b75162b22bdf00f7273efd896fd5d0",
+      "seconds": 1.197,
+      "bytes": 57516,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/book.wav": {
+      "audioHash": "148f133e642e258c23f74596c5a5971dc94f8cd27a3c622832b2f6a3de50c4ce",
+      "textHash": "909cb81127c5e1944b16dc5944ade59facb822c7a3f250d1f0256293bfd3c055",
+      "seconds": 1.143,
+      "bytes": 54922,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/moon.wav": {
+      "audioHash": "ad37e9976db7e37a9324e9df0f2022e844c6a5c05060f3bb39a13b6c6fd336c4",
+      "textHash": "5fc165254f4f817ba6f8b6f80c08b3174c0fea225398b5b84c17c0af975feacf",
+      "seconds": 1.275,
+      "bytes": 61258,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/flower.wav": {
+      "audioHash": "069a2597d04efebd11555e33adb68e8be0bd3c5ac6f47652254dcac2c004f239",
+      "textHash": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
+      "seconds": 1.298,
+      "bytes": 62348,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/hello.wav": {
+      "audioHash": "1771d44b75b7e8b22729d5b8d8adc672ecbb92fd4032aad42b909c22281ffa36",
+      "textHash": "3d662ccecdf8f87dc181733f4835f677332560dae2f47d7dbac5060ebb3a39df",
+      "seconds": 1.737,
+      "bytes": 83436,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/please.wav": {
+      "audioHash": "6d81efbd706857fdc18b6eaa38efa3531e632e85aa7901e2d763f505f2115d6c",
+      "textHash": "875f390449b06ee4a313d2a2c541d90896f9b97ad01858ad5fb82c1497f465d9",
+      "seconds": 2.036,
+      "bytes": 97772,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/red-apple.wav": {
+      "audioHash": "529ae6065f219f1f0e72225278cb9237b6fd5a64cf44a5338729ceffb271b6d0",
+      "textHash": "672a9a185292ed4cc336f2efd8e4432c2b77e4b428b0a8d5f973980c6cb94b94",
+      "seconds": 2.185,
+      "bytes": 104940,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/my-turn.wav": {
+      "audioHash": "f3b754bbcaca857451d191ed3d234701cb2ff62115059f376f2de0319c9a18bb",
+      "textHash": "ed0663b8fb0945ebd1fa3e7b1e029b4e8d74fb4af5f3d5af8ab6c25f364f2c96",
+      "seconds": 1.993,
+      "bytes": 95724,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/help.wav": {
+      "audioHash": "9f40123be7be9c095533e2a60bb8cad4ceed1e1532ec85e6510734080d59833d",
+      "textHash": "f34917cdc9849d93dc744deab27c36c67262119cb968b2279360af78ff9adf5d",
+      "seconds": 1.737,
+      "bytes": 83436,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/welcome.wav": {
+      "audioHash": "8a4f063cb2d95a39cf04f2f0c6a514e2b17809569cb7b98a16044c947308535c",
+      "textHash": "7f8a4b772e620b779d478cfc9d069c219a73daa00f15b001a7f94c0828068e1f",
+      "seconds": 10.635,
+      "bytes": 510540,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-prompt.wav": {
+      "audioHash": "08f499febdced3f796d81b62d1b72fdf872ef375d43a1c2d9cb289226dd7734c",
+      "textHash": "7c87d9d11a7c384b21b4faaeeee160bf79b830537435fb4727fbea6a1bba41d9",
+      "seconds": 5.705,
+      "bytes": 273900,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/encouragement.wav": {
+      "audioHash": "0a4b06ea1a73d6eecc945673371b83cd038faf61be9274c2d09df8def6697453",
+      "textHash": "64a9bfeead796334c2550d9c2bb195627c09bc92270a02f6a4953a09637a7cb7",
+      "seconds": 4.383,
+      "bytes": 210412,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-0.wav": {
+      "audioHash": "f8d4a3731e3c88603cfb9ac5ab5febc01006f230220dffe43c2b8fd947da2faf",
+      "textHash": "2facc6c863b1f0ffbdd6e9c3beb3e3ea6a7d4626ee0e023613e0f24692e5d27d",
+      "seconds": 8.489,
+      "bytes": 407532,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-1.wav": {
+      "audioHash": "ca3fb10b7fdd3f2fff845d08992be95616636009cab918a316989139a9b10269",
+      "textHash": "9c251375086906f96212336e49b432682e85578edee7ec66e1b65cd18c790eb4",
+      "seconds": 8.351,
+      "bytes": 400908,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-2.wav": {
+      "audioHash": "cfa2033a02a70c9669e013371273ee508fb61f664abcf61b11d4ea5354e8773d",
+      "textHash": "09cc1288fb629219cc5b82a5d9ad3e28ee59e53503259658ac60c1a3faa97852",
+      "seconds": 7.762,
+      "bytes": 372620,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-3.wav": {
+      "audioHash": "cb2b8db0d7184cc211008da87e439818376135dce0b874847d836df8a0833fd5",
+      "textHash": "5ef4d5ebf1142dccec946d728f58dc473d190976ee53a0ab91139d89b2d0534a",
+      "seconds": 10.605,
+      "bytes": 509100,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-question-0.wav": {
+      "audioHash": "4499692264616207cf6143b7eac156ee1be868778de26284573444b26f213bd9",
+      "textHash": "ee5b199d5d422f835808d2b32f534df7cbbb3e2a4c2894b3e1faf8eef28db1b0",
+      "seconds": 4.169,
+      "bytes": 200172,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-question-1.wav": {
+      "audioHash": "8e2c43bcc754bcce4d3d6807c5d4a51411ac5872ec2216b5784f0ceee5400e12",
+      "textHash": "49cf3348f1404fb01e1e7deebf533fc1101ea176ad28dbcc273fe9fed6fe0283",
+      "seconds": 4.656,
+      "bytes": 223532,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-question-2.wav": {
+      "audioHash": "aca2b41e8c176aeaf0290790988622ebe0a0eca5e4603d8ef54dfadf68500a3c",
+      "textHash": "bb46e8c26d75a01371c241b5488627eec2985efeb0e2df75a45e6c529cd07627",
+      "seconds": 4.032,
+      "bytes": 193580,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-question-3.wav": {
+      "audioHash": "2955f95f0d81fb6bba23a260d062d53dfccbfdd4503a46063e55835a9877eedd",
+      "textHash": "f7c724c72fd6f9130d6646b64797a42f75facceb0a602293a64c2a2c384e6f7f",
+      "seconds": 4.228,
+      "bytes": 202988,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/recap-apple.wav": {
+      "audioHash": "57d65e2a40c6be615ed1ea2e1958510169554e21e864120d926ef6a64de5a844",
+      "textHash": "2be511ef3de3d0ec81d10f9995ca2bef805deb6080817c72b1a3af0bfdc5078a",
+      "seconds": 2.527,
+      "bytes": 121324,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/recap-count.wav": {
+      "audioHash": "f91a07524b77836b3d9ae76971daad28b4e5aab4ee7e0bb379a02f66771e0b43",
+      "textHash": "54ebbb9701cee27128dcd6b805b0f92698fa122503c5ecf7ea0709b61db8a21d",
+      "seconds": 2.74,
+      "bytes": 131564,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-apple.wav": {
+      "audioHash": "3419619201233b2cba7749cc13fc69391206a6c8232f7c68f6ca276fadb98ffb",
+      "textHash": "7fc26f2040027b7b9fe85ecafc422b4daf8c772ca489550fe10054e0c0359e58",
+      "seconds": 5.859,
+      "bytes": 281292,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-sun.wav": {
+      "audioHash": "bd77a308aade6b5099b40833ee2420ed7d89759e08e760598903d4fdf3c00f41",
+      "textHash": "088adb4402d56981cf78204110048599083d9a4e2ded8791273781a4a7cadb79",
+      "seconds": 6.004,
+      "bytes": 288236,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-cat.wav": {
+      "audioHash": "498c46b03ee5236da3f7deffa7592bf6b4ac2ce6c7989c0930ef829dbbeb5daa",
+      "textHash": "bda01b0b323a1e7a0e3d2fada56a881472e201c12546218d7e35ad8ba64f0f7a",
+      "seconds": 5.407,
+      "bytes": 259564,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-ball.wav": {
+      "audioHash": "ee8afe5895eb7ee7678b16f6d7f33b6a3ea00f336a18cb5a421814c41b311d63",
+      "textHash": "aab9eac9f20b77fb50a5bd3e424c77309f7ff4dcbe34f5e05d0ec19095291c66",
+      "seconds": 10.425,
+      "bytes": 500460,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-tree.wav": {
+      "audioHash": "17976cf8d280e296e7e2e5e3af1cf6594f8fa08c1505db934dd8694eb3b41a54",
+      "textHash": "bae86aaacd912fe29f9a2db5f466ba7cc77f92b0954f0938df2c895d46991407",
+      "seconds": 6.9,
+      "bytes": 331244,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-bird.wav": {
+      "audioHash": "a91015cbd785ae72f5f7eecbffe3d6a33c3ea6574aa42fb2eafead84fbbe950e",
+      "textHash": "214a2e2379714054cb89b20c8ed562b3a806ee23493cc79686f0901c91a5e89e",
+      "seconds": 5.492,
+      "bytes": 263660,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-fish.wav": {
+      "audioHash": "eb2ba68e69e181520b1bd177643fabd09177eee16e2526b49cee86580dba41b0",
+      "textHash": "488762c0c3429037b7bdb0e73e0c9b0e62ae937d424f8c8f9019f31ff133ba57",
+      "seconds": 8.573,
+      "bytes": 411532,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-book.wav": {
+      "audioHash": "36e601faf0a2222864e97e8d8400c24c35883925a5571afff385f66d8aeb9297",
+      "textHash": "3eff1ae7ff6b002b3967928331151b8333f6dda4083e62b070a90a7943398c31",
+      "seconds": 5.333,
+      "bytes": 256044,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-moon.wav": {
+      "audioHash": "c01b371c643fb1f1b995528d5c2b2aaf244c16369f8c7275751fa4544a48f475",
+      "textHash": "9273ee3d72fba706805f00090ac59c74ae52022b487d42b1c2e5f6c301f8414e",
+      "seconds": 5.748,
+      "bytes": 275948,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-flower.wav": {
+      "audioHash": "15a0220f4c753e82afdcebeaf1986395ced877c2e9c5fe44cb62364fa421e08b",
+      "textHash": "2bb92e6c74fc8931f330ddf41f3609417d038eab1ad8d47cf3c6d886fc6e3853",
+      "seconds": 6.836,
+      "bytes": 328172,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-hello.wav": {
+      "audioHash": "938f2de9cd7eb18cc8849c9b2ab724e69e5068522e0086108a75f1d52f87b0e5",
+      "textHash": "8ca2bc21e372e6dea596828d36a76095addf3290e873dfbe172236d5868030a0",
+      "seconds": 6.972,
+      "bytes": 334700,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-please.wav": {
+      "audioHash": "e07186b9bdd8cdcc968b2c1d9e993f59ceacd90bfd55b61e078aced55a448198",
+      "textHash": "ded66e87af69b40a137dc3e40719b68bd4e873788161b0e55fb312d20f7e657c",
+      "seconds": 13.095,
+      "bytes": 628588,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-red-apple.wav": {
+      "audioHash": "3aff8e6b63dabb022f3dba2d9bf71fd8b5dca5a4951832eb3e2e8179632515f5",
+      "textHash": "07ada4c518d7dab45441f02c547e3347428ed245538c45666d58ea612cdb6757",
+      "seconds": 7.607,
+      "bytes": 365194,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-my-turn.wav": {
+      "audioHash": "a271471f2d0c9813775dfa7d8536ec0ba7931ec8d54df16523df2b476a8de652",
+      "textHash": "e0c7288de668fa4ae33c44cb3892ed28c4f637f96acf717a8baea6d4369a5d22",
+      "seconds": 10.042,
+      "bytes": 482060,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-help.wav": {
+      "audioHash": "525fd7b29438bc01645f568d2b4d17c634570df885490f2d7eace3a579f28e25",
+      "textHash": "df897de86e981a963579beb84163f2953eee6996ff4cb52634d9d1d67489a0bf",
+      "seconds": 10.899,
+      "bytes": 523212,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-1.wav": {
+      "audioHash": "e0c6ca1c001802f9863eb00605d7d04765a08bba76564ddcfbd49854848e55bd",
+      "textHash": "8b12507783d5becacbf2ebe5b01a60024d8728a8f86dcc818bce699e8b3320bc",
+      "seconds": 1.146,
+      "bytes": 55052,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-2.wav": {
+      "audioHash": "5ad234db374dddbb9ef5da3975c372d04e08bbe5b4264301fd107f4ca1ec921f",
+      "textHash": "94a72c074cfe574742c9e99e863322f73feff82981d065ff65a0308f44f19f62",
+      "seconds": 1.156,
+      "bytes": 55530,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-3.wav": {
+      "audioHash": "7cd01ffe0b5e7ccc711d3a8aaf3f5996627b661510ab8d01f7fadb9a62f345d2",
+      "textHash": "926f52d1c1e19c0c58a7d39bf234a0d239352f5acfa26c73989d9c3845614999",
+      "seconds": 1.233,
+      "bytes": 59210,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-4.wav": {
+      "audioHash": "aa0e2dc4e1d6cd23418d744be8b4256cd40c25ed8db80a52392f8461732bd05f",
+      "textHash": "12f5aedc5d39035cfd80b4569a521de7b4b577cf206326a6fced1572006c4b04",
+      "seconds": 1.245,
+      "bytes": 59818,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-5.wav": {
+      "audioHash": "8b3c5c00fa77cccb5502702fb63fe6e7be25a209aa1411af467eee8a2e5cfce2",
+      "textHash": "6ab523c52d1407cc4de015423091d1a76995f01d32d6c4b36616df23da744a0e",
+      "seconds": 1.285,
+      "bytes": 61740,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-6.wav": {
+      "audioHash": "5012edd90a2d463cd7698f614afe4a517ae97c6f17b4c8056c8e0b157441da2c",
+      "textHash": "58ea8edc90ea4f1e39f30ab1a1962f28d21d57a6105c59145cd227334022ccb2",
+      "seconds": 1.207,
+      "bytes": 57994,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-7.wav": {
+      "audioHash": "cafb5985c17a5fdc4f83675ad3fd1bd68f5d4a2641b76c5e19a0339e63754eef",
+      "textHash": "9092f169630f2d453e0e56ea1eec773b7dc3996ea2fcf311e00a26b6bffddc4d",
+      "seconds": 1.287,
+      "bytes": 61804,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-8.wav": {
+      "audioHash": "118eea87ac051fcb454a0c2340a27544f879a4187a7edfabe89786cf0028a695",
+      "textHash": "7f9966f44789da6cedfc5ae2e63a0475be88d12144788bffad72a13209f50efd",
+      "seconds": 1.187,
+      "bytes": 57036,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-9.wav": {
+      "audioHash": "6fbda52d855de06ae770eb152df27bda2bee0e517694f13e8f945a78a13f6b0b",
+      "textHash": "13f6538146b61811a725846bd21c206630da885293a8ea3cdc36c2d8c759477d",
+      "seconds": 1.287,
+      "bytes": 61804,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-10.wav": {
+      "audioHash": "a6a49e38b621ef2b7e16e133b187a5d105ff1ae79e3c11265f8531bb9ae99591",
+      "textHash": "91617f4849abe274fbd0c4f4c3b3b6e68a99e40e077f2c51aa9428689926a058",
+      "seconds": 1.19,
+      "bytes": 57162,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/red.wav": {
+      "audioHash": "1e212c334e2607ba5abad12daf5e7cc175fcc5ba32269a2d6682c56c1cdb739f",
+      "textHash": "ba19e9c3d5f49882ddaafed4f286a8a81491150426d321179270e27e74a89097",
+      "seconds": 1.19,
+      "bytes": 57162,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-red.wav": {
+      "audioHash": "2c1f9fd0ceaded85d3339d163af2303795a1843661698edf9a197953c2c63e3a",
+      "textHash": "ac1e0a1e819dc008c868842160eef2d9ced1fe5bcfe01c256abcd91c0d946781",
+      "seconds": 8.223,
+      "bytes": 394732,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/blue.wav": {
+      "audioHash": "5c5d4a8f36e95786eef47653b2e06c9eac5232f5d761471250a4d079b283dce1",
+      "textHash": "ec7d56a01607001e6401366417c5e2eb00ffa0df17ca1a9a831e0b32c8f11bf7",
+      "seconds": 1.231,
+      "bytes": 59148,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-blue.wav": {
+      "audioHash": "0860b55538bd514c58c256c5995e3060b1a3d68231f767a3c75bd9f6f0cb5d62",
+      "textHash": "40c4999a49d5613f7d412a5d3fb3601abfa4b06de26efcf507bb7b8ff5136e96",
+      "seconds": 7.697,
+      "bytes": 369484,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/yellow.wav": {
+      "audioHash": "1f01914fdc64df1df9f079dd4d8f589562722ac609ebecb42a019ab291d4d983",
+      "textHash": "19dd83f117525b931fccdafe808aaa6939af792ee549f359eff13fac0d622f5d",
+      "seconds": 1.285,
+      "bytes": 61740,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-yellow.wav": {
+      "audioHash": "3ef9c7e17a0e3af39ec3d7a567a2c94d332761bf33da02e36767cb71b3539781",
+      "textHash": "ea0b832362ed2129fece455313403992423807be5b766a3eda742088d4ff3082",
+      "seconds": 7.732,
+      "bytes": 371180,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/dog.wav": {
+      "audioHash": "83b37c91ac07685f879e2eeb62d5bdebd46db6492bd737e425ce91939a4207a2",
+      "textHash": "0eb129bf94594aaeee66e38361d7be212cd927c3df4dd92e3ded2e0da0c7ad88",
+      "seconds": 1.298,
+      "bytes": 62348,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-dog.wav": {
+      "audioHash": "cc4dcf1eafbe1fd7e500e5d8e1c3d2d7762ca2f386d707de154a3bca1c0f75b0",
+      "textHash": "c233f66d0495bd92aae193ffae4f4506d14586b7d6275bc5a7d588dbf569015b",
+      "seconds": 9.344,
+      "bytes": 448556,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/rabbit.wav": {
+      "audioHash": "f1df5db6a9d549215dcbfc153e0d817a1700278e92dad836d941559c32a2c2c4",
+      "textHash": "4ea93dfb214b46a920764f96b946e50813d3a3fdf7560e279f46e89a85351fd6",
+      "seconds": 1.318,
+      "bytes": 63306,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-rabbit.wav": {
+      "audioHash": "3746deee925bb8536a378b4c0cfc125431ffdf05a2d86357178ebb106e56ffc0",
+      "textHash": "9f7bbd911ebc0377581b4c9a0721305e5e06347a6365a17b86c3de7e3fd3808a",
+      "seconds": 8.135,
+      "bytes": 390540,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/duck.wav": {
+      "audioHash": "e95865b39557196fa4ef4d0a8eeb06e2e9db488de1f3a2bc7d3cc3f7a9756246",
+      "textHash": "3b67f1c91f4f245f6e219b364782ac53e912420f2284bf6a700e9cf71fbeafac",
+      "seconds": 1.145,
+      "bytes": 54988,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-duck.wav": {
+      "audioHash": "b8471d77f703eebf9cc3333ba431892ce6b7aa25f5572e283eb7616414a6564a",
+      "textHash": "fd37c110dd0f146cc9f575df9216b50aff18ac95e49265777cd122ab85210196",
+      "seconds": 8.932,
+      "bytes": 428780,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/jump.wav": {
+      "audioHash": "505622426fe5ca75d61efb844e7fc60c71637131d54dd857daf5fa9a69a5fce2",
+      "textHash": "9ee0ca3e24d60ea0b6a3e02892877bc0e2324d377e87eca76be1176d73c574e4",
+      "seconds": 1.241,
+      "bytes": 59626,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-jump.wav": {
+      "audioHash": "ca3a615c80d3e1364350c515ce939e6b60f2e28e7aa2daa531d4004bfb24969c",
+      "textHash": "25accadab20683fe6a43b756a918ec6530dae7249637d2bcad0a9a8decd024ad",
+      "seconds": 7.695,
+      "bytes": 369420,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/clap.wav": {
+      "audioHash": "82e360524f9956eec1c029017e0331b25158d0876d80baab08ad766d170a164c",
+      "textHash": "146b0417ca146dfea55b9bc9eb4bf9f00d42f73e439d79c19c93a40d94cfccf2",
+      "seconds": 1.219,
+      "bytes": 58540,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-clap.wav": {
+      "audioHash": "39466c4b4764b1e4d2f94a6dccd28ce62b0886f052b7c36bbd22d0a13faf7c23",
+      "textHash": "5ebdae4f3bfb3cb44adbead9338076c4f38e600c31c2c94dca4e06374dc5117e",
+      "seconds": 9.151,
+      "bytes": 439308,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/wave.wav": {
+      "audioHash": "597bb6b792bc907997d5f3792fcc78a0b26e3b5a224116541a8c32bffd3a2d9e",
+      "textHash": "43eb1b148ebbaca00a1ab56d5455f617bfbf90cd219875150300024ead1a6f4e",
+      "seconds": 1.265,
+      "bytes": 60780,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-wave.wav": {
+      "audioHash": "752c1ebdc459ea36171903f677aa60c070d19a7e830ac14d77045b50d4b7cd6c",
+      "textHash": "690cf40b939ffd725226cafceda63132cc220b8965ebd72920376d9e21668936",
+      "seconds": 10.28,
+      "bytes": 493484,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/happy.wav": {
+      "audioHash": "01b7088f31aa104c41eb57957293e77486b84805f5a7c479f4da1986cd488d6c",
+      "textHash": "725accb5a8e46d19bc3f3a7636d0860a85470fa450be7f0f6a8c7572756765fd",
+      "seconds": 1.295,
+      "bytes": 62220,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-happy.wav": {
+      "audioHash": "39a13cc3afafb40a110f9c4de194f1277176fe6ccf4015de387dbf6d79116f7b",
+      "textHash": "0823b46cf822fdd9056da38cfd4cf6f087c6790f546efdb35303d2b37cfc7b4f",
+      "seconds": 9.437,
+      "bytes": 453034,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/sad.wav": {
+      "audioHash": "73a696830e45df10fb1f6aba4016a476fed07ee20d65660821aba4f74058d64c",
+      "textHash": "3ba6f1aeede102d36c0511309781ae5df4ee0f2cd43621942988fe186fb62bad",
+      "seconds": 1.156,
+      "bytes": 55530,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-sad.wav": {
+      "audioHash": "418b8de4e560a62e5320ca94efb44454192fb51deebfed75b43ae103675f117d",
+      "textHash": "ce51a8779d535d3ed4f0d70a82ae2c33aebaa111a901bd7faa3574eb40fe49cf",
+      "seconds": 10.371,
+      "bytes": 497868,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/calm.wav": {
+      "audioHash": "5746e95a9a4ad96f5bb01a588b2ad9d238d2f95dc6b97df569e46f4db5d04cb7",
+      "textHash": "38f6b83e2dc175c7e2545a6c36b85774e3816c0b90782a8e3d24800445344990",
+      "seconds": 1.265,
+      "bytes": 60780,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-calm.wav": {
+      "audioHash": "e68aad00a61456e78778f69958f65ab4b215d0ec0361501bab71cc84a0d36fa2",
+      "textHash": "354cb4341ba9ae67b1bad9e2fadba994b9f8c1c9423d7e5a49e11b635137c393",
+      "seconds": 8.585,
+      "bytes": 412140,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/chair.wav": {
+      "audioHash": "85a04e40af02f9f10081231a642fbb0e4d48305e894e2c5af79b7fcc14c2619c",
+      "textHash": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+      "seconds": 1.211,
+      "bytes": 58186,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-chair.wav": {
+      "audioHash": "5111bb52a5e1ea1e411496c57652b8e9dd55a09ce24b06aee9ea3ebf7d24e113",
+      "textHash": "ee87a03dcb274a35aeb43d95b672403c0373676a60cc13c9517b56b83ec4c768",
+      "seconds": 7.145,
+      "bytes": 343020,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/door.wav": {
+      "audioHash": "4ccc0a96df728f17fc32f7615601e776a571829302ff88fba19993a21de6558a",
+      "textHash": "fbf247e43d3745e564547a9fec38ece168d8daa78a6354646fab62574f2c369a",
+      "seconds": 1.233,
+      "bytes": 59210,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-door.wav": {
+      "audioHash": "230f9c9bfd683b1a7b069d3e8a0ea4c56bc556db34dd68e1b35b01a1d4dc9dce",
+      "textHash": "3908ddebe7dae9ef6da2fe7a69662c700573ff2c0a9c961cd75a9ca5966553d2",
+      "seconds": 7.719,
+      "bytes": 370572,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/cup.wav": {
+      "audioHash": "bbd6fc6a71efeac1511685c0d898ef1ab4fe12a71a7809d413411110809aeef7",
+      "textHash": "1fb9305ec9b158d14739b417ce47da7bb82e7273793b12d0ab4aaeb795561ea8",
+      "seconds": 1.132,
+      "bytes": 54380,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-cup.wav": {
+      "audioHash": "a183cb6e81827e36f0423f665fd086c60d53a0d8b60ab28b1b26fe9bf99d60ec",
+      "textHash": "80fd0852461bab3e1b7a8d1d0939845c884a3bca781153742c9fccaad8438feb",
+      "seconds": 8.281,
+      "bytes": 397546,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/rain.wav": {
+      "audioHash": "e6a9a11cd578930aeb1b3f8bd950c42f98a10bb972551048c317f024cc27a8bb",
+      "textHash": "a6d20aa6a4c73f0d2eb57088f6d57ff3e8ef6fa0c4e726b6a6b7d31a2e587662",
+      "seconds": 1.265,
+      "bytes": 60780,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-rain.wav": {
+      "audioHash": "52fd858afdfc0b6c3fdd85c931005ea5dc108be96a6e58bea9c5c1c8d3891032",
+      "textHash": "165c8b69c8c4a6648b0da23bf6f85deb18a10c092a4cc64e14b0a709b3f07c41",
+      "seconds": 9.762,
+      "bytes": 468618,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/leaf.wav": {
+      "audioHash": "e10d22a66ea11a3aa6fe52451b4c2a84d8a9f898d63991b8d18329cabe5b4e24",
+      "textHash": "b83382a973db8ecae8dcf9e6a712895ab07adb074833dc4b823676c4716f8658",
+      "seconds": 1.265,
+      "bytes": 60780,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-leaf.wav": {
+      "audioHash": "c17748f4b24f89d34420801863e08a02ca81a62779d632145ab42427a49616b9",
+      "textHash": "c03a37ae371bad5965e2d22650f2181cab33df64a34b8ff1cae1f93c8e1b96ec",
+      "seconds": 11.069,
+      "bytes": 531372,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/cloud.wav": {
+      "audioHash": "6e3ca90e351336069f33db8d23174fd7360d580f10349e8b6281a00a4e81ef3a",
+      "textHash": "b977b950c1ae31e5aeb9ef778cc20a66fc034eb81e738e0206104b677962c465",
+      "seconds": 1.321,
+      "bytes": 63436,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-cloud.wav": {
+      "audioHash": "ad8a0bef89b035bad37af9c2a462b6e80e3f306815aaef32920b076e81f3aebc",
+      "textHash": "43bb72b35c8125a7784c316c2556ddf60563b6f776a5b944978eee3947694d34",
+      "seconds": 12.724,
+      "bytes": 610796,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/join-play.wav": {
+      "audioHash": "b2f52e8752c9165042499bc3e979cff40048f77fe0cfe11ca7b576e95513900d",
+      "textHash": "7b00e26d1712d87ab94810668f668e4f00311c3e08e5727888ba4518810a7f43",
+      "seconds": 2.015,
+      "bytes": 96748,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-join-play.wav": {
+      "audioHash": "1a9a7490c4e9f4dc3ae127ca1dcd7fad9504ec55b9c980535dcb3b27d2c4da4d",
+      "textHash": "573b07e91191c53c41b2ec0e3fa257cb8fef048cd54ef68bc2ee1aa8bbd8648e",
+      "seconds": 10.199,
+      "bytes": 489580,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/say-again.wav": {
+      "audioHash": "f9b2685da5c8b52fb2f1a715b4a8f56b5a1c7e186852d16887dacbecc40c157d",
+      "textHash": "90c9dba0ca3348bab53b2a1e1de742b5989aa6e26adcc77a6c4d55c50a1b8308",
+      "seconds": 2.207,
+      "bytes": 105964,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-say-again.wav": {
+      "audioHash": "69ec811a739428786b2623eed73a9ce3dc945d9cb18c44d7894c48bbbe49498f",
+      "textHash": "550452f1212df9035611c049e99bac778fd79fd2f9ad19b7c2f1ea24f6bf7373",
+      "seconds": 13.481,
+      "bytes": 647114,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/need-break.wav": {
+      "audioHash": "481f9864e8507a462c4ad59204e001081a299488c65ace8568ec12929b7a9bf2",
+      "textHash": "cf4ba07e9c802979dc91b80f2a56f7802ebbfe6f29bb7a1c4c941c74fb41e683",
+      "seconds": 2.1,
+      "bytes": 100844,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-need-break.wav": {
+      "audioHash": "b194fcd9b22e233b5dc40c0ca1224802fd4157b6f5849b85faa325104942671e",
+      "textHash": "11852e5468458e37250b4a731c7ab2261611fbc7c35e3af46c0828954ba01389",
+      "seconds": 9.497,
+      "bytes": 455884,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-color-friends.wav": {
+      "audioHash": "e05c43b53f7e58c93a64b23ffe3fbb334170a13007dd5997c7934364857d691d",
+      "textHash": "787900adbeb6d15f4a2eb382046d0d722cc2c970620285047bf1714eb6f40415",
+      "seconds": 7.839,
+      "bytes": 376300,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-animal-neighbors.wav": {
+      "audioHash": "dea71f1088e59bedf3fecc5b064e871b336e86e94234f266cb48db0878599184",
+      "textHash": "4fea17de7961dbdd514a8ba90cc4a2dec39ae5bae43d91e582b5e313d1078e3f",
+      "seconds": 8.137,
+      "bytes": 390636,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-little-actions.wav": {
+      "audioHash": "02dd95c0e058ad8086ffa318ca3446406f8da2a63f55cfad1d250bb8475f9dd0",
+      "textHash": "39394d723017e785f61ff24ca1fc23359527f8abc2aa1e4d0341994dac219930",
+      "seconds": 8.095,
+      "bytes": 388588,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-feeling-words.wav": {
+      "audioHash": "4db3e3971457a3a627d56ffd184bd75a68d2e71d3dedd0e2251b653f407d35fe",
+      "textHash": "963bf8b15c0a66acd149bd0eee115e08b80c4f85b12173c943b361535282fc58",
+      "seconds": 8.238,
+      "bytes": 395466,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-around-home.wav": {
+      "audioHash": "79ea2e6b6e5d4e40d8407116337b2f9cc638838f7fd23e05204ca67c4f9b4c2c",
+      "textHash": "1d426556186efc76085aa76173c28958d7965cf3009855f7fadfbe86c7335206",
+      "seconds": 8.052,
+      "bytes": 386540,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-outside-wonders.wav": {
+      "audioHash": "f03575f9ca4efb70bb116741208119bdf3a8cea6c12f4658e6f4836c5a8f4a6a",
+      "textHash": "d80b6507dabb5a0322276010dcd0cb5c7f4e5e3944021282c6a350a6fd64a861",
+      "seconds": 8.18,
+      "bytes": 392684,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-helpful-phrases.wav": {
+      "audioHash": "b49b6bcfc8ae4293e95d9fc4630b9a88015969411fb1a2d2153b12137ebe8a23",
+      "textHash": "78bb7ba2e3f13bc7d0eef7888d1cd7d7de7735430f77fc6cc025544f154f1893",
+      "seconds": 9.14,
+      "bytes": 438764,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-first-sounds.wav": {
+      "audioHash": "da8ddb7b7c8158a752ef01a348cd7ff959300d3631abd95ccd4ee7f533feb0ec",
+      "textHash": "0e7af8e3578791b49061fe8ba6cf934889910ac990559639353905c18722c79c",
+      "seconds": 7.785,
+      "bytes": 373708,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-first-sounds-moon-milk.wav": {
+      "audioHash": "eaddd64e433a14727ded20717cc0c0d5282a3fa5ebb33aa4922911a7d2b6c2a2",
+      "textHash": "7b1f14240af693dc910f4a2d59c1b494c1e1a41e5237a786dea433bfd113f6bc",
+      "seconds": 6.562,
+      "bytes": 315020,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-first-sounds-moon-milk.wav": {
+      "audioHash": "eace2d5f3ff8aa6e01fe920efb727f6e49f5946d7067a395dfe80fa73ad417e4",
+      "textHash": "a997ecfd583d4a4a0e0a2d9801222aecbf666fd856d80e51bdf1e99d64fdf84e",
+      "seconds": 5.364,
+      "bytes": 257516,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-first-sounds-sun-sock.wav": {
+      "audioHash": "21451d44a1a527a5fb20f4475556b0e561c12e8472e66d5be3d2330c5f9f3e35",
+      "textHash": "5369b53843a82b98e44fa5f9ef990223fa050855d9ace0908242938752d6a24b",
+      "seconds": 6.605,
+      "bytes": 317068,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-first-sounds-sun-sock.wav": {
+      "audioHash": "f9ee6938efe10d96d9c549e8f0cfb5bc6ccaa7c8dfef636e8773ff8c5683395f",
+      "textHash": "360d5fa4ab678c4f27ebe38affb7e942f85f73984236f0fac279350453a25f0b",
+      "seconds": 3.167,
+      "bytes": 152044,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-first-sounds-fish-flower.wav": {
+      "audioHash": "7b82e14336e34f791dbc71dfaa66b3d55a80af3fcf8f04a8ebf8349198a5dc0c",
+      "textHash": "88ee9f5b19d2f631a05e68da836b4e74788fec9083b7569cbd7d37362689c093",
+      "seconds": 5.62,
+      "bytes": 269804,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-first-sounds-fish-flower.wav": {
+      "audioHash": "283528eeda2044ecdb95dab764364285d4951599622b54332ca6483cf04f7835",
+      "textHash": "c730474b9219a40c06ee4af58a6b0e7e31e94820ee791ad475110f77387c54ae",
+      "seconds": 5.623,
+      "bytes": 269962,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-naming-words.wav": {
+      "audioHash": "1d1d801449638c72e1dd131f55a15ab0417ebd6d7b10f761fe0de9e28cb38d70",
+      "textHash": "6d2419b9e2d306cb442b2607078ca6815dda4c7a44a746b8703090f6a0f405a5",
+      "seconds": 8.207,
+      "bytes": 393996,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-naming-words-thing.wav": {
+      "audioHash": "ec05d8174ccfcef20a1429094fd910ea6386303ca453f47ec1c156a9fbc7205f",
+      "textHash": "c5eb5d39b877cdc7fe96c4b263ef300a322fc0b6d3af11fbbd4c427e71ebef63",
+      "seconds": 4.965,
+      "bytes": 238348,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-naming-words-thing.wav": {
+      "audioHash": "506b6498163086411995e1625264672c4fc275dc2bc98651b9e45387b97bd2aa",
+      "textHash": "3d60227929e9746f2e9544d0c4cf84beff2ed53b6acf24b5e96d37357513f11c",
+      "seconds": 4.575,
+      "bytes": 219628,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-naming-words-person.wav": {
+      "audioHash": "97ae0108d523207c6e97fa2e63e951b1ae294da063d17dc159979064539426b1",
+      "textHash": "eda6cde0ac8ee2250ffdd7b1a80150241db4f860942226dc19fecc65be32c44b",
+      "seconds": 5.364,
+      "bytes": 257516,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-naming-words-person.wav": {
+      "audioHash": "0ed41768641004648e931a790581174e0e90452012dfc6535c33a7af93370fc4",
+      "textHash": "e668b1196e23eaf09d2f6ae855f67613e00f2ab5034ab0fb73f6b6d5b4a20c16",
+      "seconds": 3.977,
+      "bytes": 190956,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-naming-words-place.wav": {
+      "audioHash": "5033a0949953d769a805a50d3d987061700f4dd1258e9e8b7cf7356cacdf8a1c",
+      "textHash": "c03091d17561126a57bb4627cdc78115652ca6ca8a32b08a1052b719d643e764",
+      "seconds": 5.059,
+      "bytes": 242860,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-naming-words-place.wav": {
+      "audioHash": "f6ed319204c0fa6fbab5d8c925d879e4d1f7f4a22f24609e6a4594932b8688f0",
+      "textHash": "74b8ea73cfed939244902ace6729431ca935e640ddad9e0ab1b56e279af1f3d1",
+      "seconds": 3.572,
+      "bytes": 171500,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-action-words.wav": {
+      "audioHash": "94213e12b4b8342d25c58bae6081a6980fed4f93546f573c5034e46a027202e1",
+      "textHash": "bb52e13398d7b8482959079ef62f4175448649a14692f0ab80c6a6584ace2c85",
+      "seconds": 7.533,
+      "bytes": 361644,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-action-words-run.wav": {
+      "audioHash": "20e6c59610dc262235a74f6b16e4a765a48a81deb90f4f0bcc715303cd550e0d",
+      "textHash": "02c9ae5722034033677960c717d4992b8fbb63b7fb2c36e1526ff1456cd0e523",
+      "seconds": 4.879,
+      "bytes": 234252,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-action-words-run.wav": {
+      "audioHash": "d708c458debc03ddcf97bab45631051ece0deac5fc04bbbb1efcd2b41663f2e0",
+      "textHash": "5a7ec014d4d5b439ffab6f8598f4d5b17e2b726cbbe9f84d79b63f21c74091c9",
+      "seconds": 3.935,
+      "bytes": 188908,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-action-words-bird.wav": {
+      "audioHash": "ab6687d687e057236005fa572ac7251043dca32cc7cfbaf57e84611dcbd889b5",
+      "textHash": "fb6072c27d05d85fd8d1bfa2e7898915775f664ac22f47514ae4e62ff8b4a2e0",
+      "seconds": 6.714,
+      "bytes": 322316,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-action-words-bird.wav": {
+      "audioHash": "c37ab7e837dcf29e6335ca57b7a14d3a238560db890996176b5cbfc9371f8519",
+      "textHash": "dd36bf31450eb4003e218f69aad39f7ee7076e5cc0f7f08fc253e99b1d3050ee",
+      "seconds": 3.124,
+      "bytes": 149996,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-action-words-draw.wav": {
+      "audioHash": "80fe998fd31087ee44b94732992077a558d58ea919fd570e529af6753794ebc3",
+      "textHash": "6570ae2eb1296302e14121183fccac340ff1b18d7348abf7f8c2dd7b32445d5f",
+      "seconds": 6.665,
+      "bytes": 319980,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-action-words-draw.wav": {
+      "audioHash": "0e8ad7485f72dedb0f7515e69309e462e5da03776cba935c30e32c460627cb25",
+      "textHash": "b31fa53a7c0ebc595b2c245f24dca60df1f2ced40e53e2259f14e2fb85044910",
+      "seconds": 6.132,
+      "bytes": 294380,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-describing-words.wav": {
+      "audioHash": "48482ad23df40977d4820e84cef9a243f11c81df42ce838cbe7a563ded3f5112",
+      "textHash": "8340a655b114c1a77cd21b8c63b7629ed46893ba65fb46293bedf3537b97d1dc",
+      "seconds": 7.965,
+      "bytes": 382380,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-describing-words-yellow.wav": {
+      "audioHash": "c81cb60623133e2eb69a919fab1d69d400943f5de43109780c4eefb8a2ec3d81",
+      "textHash": "8cb7456949286ef9c9ad34653d6ba217fefe51756ed464871ed71759ca953288",
+      "seconds": 6.457,
+      "bytes": 309964,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-describing-words-yellow.wav": {
+      "audioHash": "6621ee38f4dbf0ac8a6e6c6dd0d6db53011549f83e41e4341de9d36f48668eda",
+      "textHash": "08258f832cbb099701a91d358f08f05541a85733b9b1bbbe5a01ff9e5b2cf4d9",
+      "seconds": 4.381,
+      "bytes": 210346,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-describing-words-soft.wav": {
+      "audioHash": "e67b396144ddd0ccacc90249581e91411c36b6243f98033f07c3f859f11446a8",
+      "textHash": "be0b27a0c8ca635fa65e833bf1d5bffbb2a6884b5fda8764ed41621102f1181b",
+      "seconds": 6.623,
+      "bytes": 317932,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-describing-words-soft.wav": {
+      "audioHash": "7008bece36adfe9b223b45442e9e31133c44697f6e5fda012e7dad859e53189b",
+      "textHash": "614e276b68e428da67bc5830f4ac91a71e901c582e70cdf4987e95eea32f4dbe",
+      "seconds": 3.081,
+      "bytes": 147948,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-describing-words-small.wav": {
+      "audioHash": "abbc8c6d150856aa9b9af1ffd45a6aad982a5638ccab60a7939ae903ac176022",
+      "textHash": "20e13c41ddfec039008c2114452d48f34b67ece2d54dab8b04d94c227877652a",
+      "seconds": 6.431,
+      "bytes": 308716,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-describing-words-small.wav": {
+      "audioHash": "a192b46b8cdb5788b5005ba662fd86ae7103e0057e351fe0198111007589f889",
+      "textHash": "c9069a881799220d54106bcf8322c07153e04e990e63d3bccaa7194afdc21833",
+      "seconds": 3.337,
+      "bytes": 160236,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-silent-letters.wav": {
+      "audioHash": "36f7d50ad010140703799bf8bc5844acbdb240bc690e228d9abbcd8b4cf5fc4d",
+      "textHash": "5616ce468b1d506048255333a802f2e36ab9dbe1f5641ddcb946e1e43b97e545",
+      "seconds": 8.479,
+      "bytes": 407020,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-silent-letters-knee.wav": {
+      "audioHash": "448300d817221978a1e66d8fee6b19b8451df6306f49fed5d3e6e952b91459e9",
+      "textHash": "cd127ed28a29ce1647aad87500e58b74491b90957df34a4231184704d7420cbf",
+      "seconds": 5.061,
+      "bytes": 242988,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-silent-letters-knee.wav": {
+      "audioHash": "4e146c625258c8e04b922ffba735db91b34b5346d433ee149e4030b5b452f669",
+      "textHash": "7b7f8dbe874aa5039ed76af6bff2bb66c4fd58231db8dce98b685e6bf871a1d2",
+      "seconds": 5.364,
+      "bytes": 257516,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-silent-letters-write.wav": {
+      "audioHash": "1f0304e72af058eecf26d6520bb135c17cf95c2695c60d7f87177110c6acfa48",
+      "textHash": "fe3da2a8f722e41205e7822456c4413194842e61b0e3a25acdd741a77f2cea6b",
+      "seconds": 5.595,
+      "bytes": 268588,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-silent-letters-write.wav": {
+      "audioHash": "82c3327aeed9d39e22336ff09b718ec7e13c8479beb6ce3c2cc8b8be4d69c6ad",
+      "textHash": "132d86bf13831dc4c8bf88e2c306f279082444265fd303b44926fe8f5095cb57",
+      "seconds": 6.795,
+      "bytes": 326220,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-silent-letters-thumb.wav": {
+      "audioHash": "55b5301986bc36f861c4c9c9a04753d8f12b6bf268ab5fc4a3e965f6f15c9992",
+      "textHash": "b15df79e303d836a13abfa745a25dbca79981f008e19c150f019d2d4a2f0b00d",
+      "seconds": 5.321,
+      "bytes": 255468,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-silent-letters-thumb.wav": {
+      "audioHash": "e1585cefe1c04541759ad314f370dc4f47c3412ffc14646c06955c4906b1ed2f",
+      "textHash": "f06d41b7c74be06aaa0afac30738d7ede01a9984a9948f71a22d285b869553dc",
+      "seconds": 3.039,
+      "bytes": 145900,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-little-grammar.wav": {
+      "audioHash": "57470174defb944edba551c609b3da2ca355b8aaf57d10796543c3c5236a5cbb",
+      "textHash": "eb851312e28e53b455913c8887d09cdd5a3a8475156c325b12a8b8af4518c271",
+      "seconds": 8.415,
+      "bytes": 403948,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-little-grammar-is-are.wav": {
+      "audioHash": "beeeadb5d6de5046d4b104295e93128493d73fa4b4e982efa69092cd5921b11a",
+      "textHash": "dcf69964226a844a8138cd1b24a0ade483a460d0f6d12b09aea4265a00fb582d",
+      "seconds": 5.492,
+      "bytes": 263660,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-little-grammar-is-are.wav": {
+      "audioHash": "a8599d338b8bee946aecfe1db1f7b62a98b69319257f9954ee41cd1e5d2fbf54",
+      "textHash": "f473719e7e9a9a3976d7647fcf486ded8ea51f299af752825a0ffab3253138b6",
+      "seconds": 5.705,
+      "bytes": 273900,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-little-grammar-goes.wav": {
+      "audioHash": "0a65303e4cd76a76b6f312c65432294640806b98123c9356659545636c030ab2",
+      "textHash": "91a0c25d36fa53e5c1dffcff9c61868d123e73f7f607637a1959de707c596aed",
+      "seconds": 5.833,
+      "bytes": 280044,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-little-grammar-goes.wav": {
+      "audioHash": "a7ee8aea7491b4d139e1c7508dc8ffe8f9c8acfd9d6a7f0c5df24df9873b3549",
+      "textHash": "cd2e8e30291d489225feee2bc8c5ec271faa76b88248d6317319b732b35707ee",
+      "seconds": 6.516,
+      "bytes": 312812,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-little-grammar-past.wav": {
+      "audioHash": "97f907a927afe10ea49c3bba14f20834e7a5662261746b256f3c934652c35002",
+      "textHash": "f613ed6b6e1864a3752f202b8ab0aaa291b31aa289212397b756f54f1c3b8333",
+      "seconds": 6.859,
+      "bytes": 329292,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-little-grammar-past.wav": {
+      "audioHash": "13219819e031003f1217c34a6d3f1eb7561c34e86334a5e62938a43730daad26",
+      "textHash": "faa78a875cffed19d61db71b95360d7ebcbef2deb011792edfd5d0ac8afb1aa5",
+      "seconds": 4.881,
+      "bytes": 234314,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-a-and-an.wav": {
+      "audioHash": "172c42ffc7c6fd23eecdfa09c29b52ee43872bf69501865bac3d5e1b1e5da869",
+      "textHash": "5a550be33625aad71a24dd8d13635ecfa1f578a08dfa3b6d45c379ec024c6534",
+      "seconds": 9.311,
+      "bytes": 446956,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-a-and-an-apple.wav": {
+      "audioHash": "8d7b291087e79d30b06a2d96488deb0e4eff2c03db16e561063f86ab6deaa5c2",
+      "textHash": "661071eddfedbdbb57c9fe77105099f885b9541fe7b7c0745686dc9e7da4f7d3",
+      "seconds": 4.468,
+      "bytes": 214508,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-a-and-an-apple.wav": {
+      "audioHash": "54e4cb1b9a00b08c2436eeba945204f56ae0e5f24b074026634532798f6624a2",
+      "textHash": "b00c3c7d58b078bb7e1355c0953ce5f59d6b31632e9f90dc490b67c2373439a8",
+      "seconds": 3.999,
+      "bytes": 191980,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-a-and-an-banana.wav": {
+      "audioHash": "83af42734c8085d52d47611c9b7f1b5c99f130f8581c6e89324b01561782a62d",
+      "textHash": "f29f33c307958e908f3ad6cf8df40b8e2a8ac1a00044e6a2db42319e6f218ba1",
+      "seconds": 4.779,
+      "bytes": 229420,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-a-and-an-banana.wav": {
+      "audioHash": "f12dc125bff5b4d779531f373307aca4651bad2be55642ee9842a5146cb28c93",
+      "textHash": "63297ba45b4557cef01afc2b5878436d24c206f982f45cfdbd5ede1b7a8c8b9a",
+      "seconds": 4.788,
+      "bytes": 229868,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-a-and-an-hour.wav": {
+      "audioHash": "581de5b5d303f0467ffd27c5d287d29da9088935fae3ec4e43b33cdc68f1bd9e",
+      "textHash": "f66bc7210ab8f748ee6ad302665dec2799a148a1e2fa40b8e9f64d0eb129cbef",
+      "seconds": 4.996,
+      "bytes": 239850,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-a-and-an-hour.wav": {
+      "audioHash": "a39ea3054737df24626998d436eadb71a7a5a27ed96c48bfe080851354cd05e3",
+      "textHash": "8b4542bfd50be8a6ca131d4c8a4b7acf2ef8b9115cbdd3ba8a553bfe79c38a30",
+      "seconds": 8.921,
+      "bytes": 428268,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-sentence-builders.wav": {
+      "audioHash": "d466c90a0b03599a6090e3ec808fb207c78e62c9991a6c40371c46b3354298bf",
+      "textHash": "037ece7fc300359f83103a05feba40f0f4fd0421e9926f3887181267adc0ab2c",
+      "seconds": 9.043,
+      "bytes": 434124,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-sentence-builders-dog.wav": {
+      "audioHash": "44b2849322550fd3296695c8fe0f1e9e7c29fba42cba5e048068ed1f74c3e208",
+      "textHash": "495dc3f9f357c176963bb46005f4d910ac4119a14cb47e2d0cb25d5bf2143012",
+      "seconds": 3.316,
+      "bytes": 159212,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-sentence-builders-dog.wav": {
+      "audioHash": "98fec62e7399dc94757860fe1a5cc3605dd98ff3937a511295c9ae06ac9d6b7d",
+      "textHash": "f8c37290dadad58a0affbc1dc6b94b41188c1ae023c90cf29612e9f40cd8e7a7",
+      "seconds": 6.239,
+      "bytes": 299500,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-sentence-builders-book.wav": {
+      "audioHash": "7d7bcfb5a3928511da5f460b875bcda86efbec57ac92cce7f5be57f9c7323aab",
+      "textHash": "8d5142d5de81c868301c2bffaa23ae67ac36182b9c4afb4c08c7fb5f4df5bb6e",
+      "seconds": 3.209,
+      "bytes": 154092,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-sentence-builders-book.wav": {
+      "audioHash": "0f8f29561dac093431951d699f009bb6941d2962962d73525ae6e8ed573703f6",
+      "textHash": "e2321055aacb6d57a9e1f332ef9f3992b6f8efd2d339870f73f8e07c6a7f7fa4",
+      "seconds": 5.62,
+      "bytes": 269804,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-sentence-builders-flowers.wav": {
+      "audioHash": "96fbadd5201ca65a37d9a83160177cb08300d05fea99b2d679f43de8bb8ed79b",
+      "textHash": "e0b61dee69d20f784e7c6cd837a57e9cc1d6e200cf5c879ac0e8582767895bcd",
+      "seconds": 3.316,
+      "bytes": 159212,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-sentence-builders-flowers.wav": {
+      "audioHash": "cd783723b75191aad05df552c9342fc84d7c7d735f267da976772c708850c173",
+      "textHash": "8faadfe66f072bbe09f987bed7d21197fba7db83fb581c2591d22b302c0698e9",
+      "seconds": 4.937,
+      "bytes": 237036,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-english-words-in-the-world.wav": {
+      "audioHash": "12f3ecc41d11b4278200a0bf6374779b57da671dec38f43d39d5b0342ddc57cd",
+      "textHash": "fb17ced714887ba2a7efe49a4b787000026ca6da65c3a26c357719031ac01107",
+      "seconds": 10.121,
+      "bytes": 485868,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-words-in-the-world-turn.wav": {
+      "audioHash": "e6929798306e5057ebefaabc0bbd9335d0b5d78f038a148097247224ea30077b",
+      "textHash": "d2ecf50b58efffea75292b56dee611a78d3f7aca80dde064fd5c6d7e5b7e672e",
+      "seconds": 10.205,
+      "bytes": 489866,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-words-in-the-world-turn.wav": {
+      "audioHash": "c6cddfcfccc9d780254cb0fe95c34211a31a9024b29e66c4788d6492a1998058",
+      "textHash": "9ceab47c9606b932a9d2f0daa0cb7801b2f446485b9b74ebe64652a0e86d39c2",
+      "seconds": 5.321,
+      "bytes": 255468,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-words-in-the-world-again.wav": {
+      "audioHash": "d02829e47bcea262cdcc11c7b22aa49fc11032a546b1d3ebfefc24d2b87a7a5e",
+      "textHash": "1c455c9a28f26bee92b2d27de66efad765ed95429a3366768f566046929f9b5f",
+      "seconds": 9.366,
+      "bytes": 449612,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-words-in-the-world-again.wav": {
+      "audioHash": "2148cfc64ad4d59d5cc5be31beccaa072feb24d9f9a8822b8e9d737c6e9622b7",
+      "textHash": "34abfd14aff162ec70b8cc51a445ce9ce381047455465112445aaa5f1ddf6ef4",
+      "seconds": 4.617,
+      "bytes": 221676,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-english-words-in-the-world-thanks.wav": {
+      "audioHash": "8cd3ecf4477f4643643c06cd68cecf86cf088cd0b22823750c756a9618733d5d",
+      "textHash": "e07fbd9a9145640823e89953307605012c4af5b67cb9e416421e61d838f4c9ac",
+      "seconds": 9.055,
+      "bytes": 434668,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-english-words-in-the-world-thanks.wav": {
+      "audioHash": "bc842f21824f4256ae8aeec859999c459f187681d89c90b1f545cdd81508c73e",
+      "textHash": "1b6536025506953e2c494ff1d2cf85578372897bef89c82b8d131e390a031d84",
+      "seconds": 6.068,
+      "bytes": 291308,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-math-shape-hunt.wav": {
+      "audioHash": "d254cdb2cd3b12a5a6454505ab3d7f2b8ef7c6cf0f6db26566e3f178c1333ba1",
+      "textHash": "042ec118dbb08954a55290db1120bb849758c8fdaa09801880224daf38196a03",
+      "seconds": 7.604,
+      "bytes": 365036,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-shape-hunt-circle.wav": {
+      "audioHash": "5aad92ca509f01e8acbd176f214e7e1a621f49d1f77f14c1e9fd7ef6cf6eb384",
+      "textHash": "064ffac7798e7f9e1a28c9eea73de0f584c65290235abd6a5879cc7804c276ae",
+      "seconds": 6.324,
+      "bytes": 303596,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-shape-hunt-circle.wav": {
+      "audioHash": "bfa73a3f4c088886a791f61bb46a84472d446966a0077242f216d96006a4077f",
+      "textHash": "c5b663041ef5e708ae2f88c40109f23c9898380c4c1bf14b618bcc4b1e776c88",
+      "seconds": 3.423,
+      "bytes": 164332,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-shape-hunt-triangle.wav": {
+      "audioHash": "eb63e0ca4a515732f1492fa3f984955b432d058b1c7a8aa8710d6c249e05682f",
+      "textHash": "480e2abf44fe5e03242be202603dea37b0013c637d6056c461de7328d08fdbc9",
+      "seconds": 6.245,
+      "bytes": 299788,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-shape-hunt-triangle.wav": {
+      "audioHash": "10ef40261b6ac8c44d4cf078df38ce5d9855b04a1e3af6ca6cf1a511efec9c9c",
+      "textHash": "3a310ebed6fb828da7f6b287d711d2aa23583fb6ce2e84c698df2434612d4249",
+      "seconds": 4.361,
+      "bytes": 209388,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-shape-hunt-square.wav": {
+      "audioHash": "aabd59165a387a6f6ecffaea43de25d9dc7b522d37bf67e00833da1d6e300be3",
+      "textHash": "7b0c84eb409f44a33018fff979fc07b2b31d072997c028aba2d5e28b6a924691",
+      "seconds": 8.156,
+      "bytes": 391532,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-shape-hunt-square.wav": {
+      "audioHash": "1a668a214da9f7e5178e63ede93829db23057d5b20dfa0ebe5e364d6f3e915df",
+      "textHash": "6737ef6637d019129791a8f311502be83cff45a6137bdf1c752e49fa99a5ca06",
+      "seconds": 4.468,
+      "bytes": 214508,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-math-pattern-play.wav": {
+      "audioHash": "9cde64fa27fbab5e907e4d2c5ff31987738d2203daeda190dd0d0e455d5d86c9",
+      "textHash": "6b56ded1af2ff574382dadfaa7f37679ef13bb57bf6d64d84382d5025b37442d",
+      "seconds": 7.65,
+      "bytes": 367242,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-pattern-play-colors.wav": {
+      "audioHash": "ab807af2ac0a715aa12c04b0ce9c708c7a06bd498632815c7787d43eaf5ed4af",
+      "textHash": "81450f90cab65b4668b3304adb52f9c451a95c78418c4eae1fae9a37e2eb3b7c",
+      "seconds": 6.148,
+      "bytes": 295146,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-pattern-play-colors.wav": {
+      "audioHash": "4e3ee73012cf3ef6b6fc3b2e9ef6d50a57edb229f5b79703d43008cbd23dad7c",
+      "textHash": "7bbc5221c3a29389cf9fb9e6591b6d4d15604fb10e9683b30d247e9d80008c40",
+      "seconds": 4.383,
+      "bytes": 210412,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-pattern-play-animals.wav": {
+      "audioHash": "4d7ff066e4b3325cbe475f59ee0f05e9c113362729e3fd192f9a5e8d68f171e2",
+      "textHash": "23657bb7d6af9abda71a79531de3e03654bbbae8993699d27d94d6f52c12076f",
+      "seconds": 6.235,
+      "bytes": 299340,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-pattern-play-animals.wav": {
+      "audioHash": "0681b8bde11e6998eb27424841dc974d881a25a458a9695f81aa896da072e5a5",
+      "textHash": "138a8d6f00376e3ed6709bcf0870b0b13afe325e8c9cdd82c7372793ae0ecf1e",
+      "seconds": 4.575,
+      "bytes": 219628,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-pattern-play-double.wav": {
+      "audioHash": "20e602d345a954eba63f31f916b39ac726134d74559a27d73d5864061b7abf1f",
+      "textHash": "aad364884698c9317ebf02d074fe8d4f3b3d388c9b1ad15858de0ef80d528e1d",
+      "seconds": 7.208,
+      "bytes": 346028,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-pattern-play-double.wav": {
+      "audioHash": "85b8b0386289139cce0193195de8a37dd2aef2405d12e199c121b26c3e6a39c9",
+      "textHash": "e580106bb9e27f71014396893bc1390b06f5d411d63924556eb07ee4021f3b58",
+      "seconds": 5.748,
+      "bytes": 275948,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-math-more-and-fewer.wav": {
+      "audioHash": "bcb997573d796c55ac01f4c45d41a57a92ff48cd532ecc33fc038246d716084c",
+      "textHash": "a5a5a188004602da74a0a26f721e66ae2249f5efe340ddde194180fe55270b36",
+      "seconds": 5.919,
+      "bytes": 284140,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-more-and-fewer-more.wav": {
+      "audioHash": "6abb9fe6fad04bc97a6109817440418996bd5ad738b39d44978f98c89a51a93b",
+      "textHash": "37b4c71b7994e4f24d9c4a96747926ac93c7361187853733e87987e2d03265d0",
+      "seconds": 7.305,
+      "bytes": 350700,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-more-and-fewer-more.wav": {
+      "audioHash": "a0b96acac74170a893d1af78676b32be39baf0347d7747f04d75cf6cfa037d12",
+      "textHash": "de75be61c810e1a2401ccee9aaa4a88d44d6be0d45bf3e0f42b298cd395d64a8",
+      "seconds": 2.335,
+      "bytes": 112108,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-more-and-fewer-fewer.wav": {
+      "audioHash": "78cdc64663b57f54ec5c7eec2083aad1205965133c8271b394d2dffeddae71a9",
+      "textHash": "268987bd97704b3b7c144d23db94ee89101b0b05efc6944ea1b369fd32a42fb4",
+      "seconds": 7.177,
+      "bytes": 344556,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-more-and-fewer-fewer.wav": {
+      "audioHash": "ef8e2c09df86f20d2c2e7fbe1720ecf363907e97e0692c5eea062267e04e632d",
+      "textHash": "bad16deaea938b8315ea86c10c69862d31c0e55c7684e176257c853a22eeeac8",
+      "seconds": 2.399,
+      "bytes": 115180,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-more-and-fewer-same.wav": {
+      "audioHash": "2b836642eb5267a899b6a054c8e1043bb6a9de4ec0b66842ad1c37d4bb89e74a",
+      "textHash": "82f6b1127defa37fa4f7415f07170e268edb8884a671f2899f0c8c08ea0d2b2e",
+      "seconds": 9.657,
+      "bytes": 463564,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-more-and-fewer-same.wav": {
+      "audioHash": "1e34d2631fa3063bfae03b1e3272af612b29b80159389272dbbdaee50e1fab65",
+      "textHash": "483e42a4c3eac7cc5346c1dd58e7c355345c72a24d2a1a5086f1e7ca95fb8890",
+      "seconds": 3.8,
+      "bytes": 182444,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-math-first-addition.wav": {
+      "audioHash": "6bf4bd352fb2e149f3e9ffbce5671ba65a3bfb2cbe41580e2ec96b2339f33338",
+      "textHash": "19cc8c5b9dc11027ed2143e0495c1712b8889fa6b9496bb03efe583241384c61",
+      "seconds": 7.3,
+      "bytes": 350444,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-first-addition-sum-0.wav": {
+      "audioHash": "ce7f892fbb39ab1a532501796e4d564e63326512f901672dec40b579a087d802",
+      "textHash": "2195d7cddcce47b0da414a5d0baba16fd612878f2373e66add408b57d563ed64",
+      "seconds": 4.339,
+      "bytes": 208298,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-first-addition-sum-0.wav": {
+      "audioHash": "1df4d5dc48de51aa5c26ba5db3565ea3c3ab97eabd01b95747a9ca3b79a21f34",
+      "textHash": "4c998ac278d0ffe8a9abeff409eff41d9699124ac331f41d2cde94f8ba4be6f9",
+      "seconds": 5.255,
+      "bytes": 252268,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-first-addition-sum-1.wav": {
+      "audioHash": "a13243b0f55082eecd6e9cb1241a8f9664c558a40f2c44d6ae35f22e49fba289",
+      "textHash": "44c6292d15d810d50e594f5ebb63922db7c261d579f958598559c2b05893b34c",
+      "seconds": 4.404,
+      "bytes": 211436,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-first-addition-sum-1.wav": {
+      "audioHash": "f74776643f9966e8ba8fdc5c7722d374f575aea8ff3b234e8d2f23cfb08a6d30",
+      "textHash": "d08412c31269438d679930ded2cc10db135cb59c85c352c1d9a4077210cc9a35",
+      "seconds": 5.663,
+      "bytes": 271852,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-first-addition-sum-2.wav": {
+      "audioHash": "d9552243b3fd015b77a90234cab85190206b245e4f440246239c15ad9c64edce",
+      "textHash": "bf0046a61af3b7fdb7c372b143d1c79bea39537bd96aa4981ff4afd5da7de77f",
+      "seconds": 4.659,
+      "bytes": 223658,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-first-addition-sum-2.wav": {
+      "audioHash": "1f6160ceed4112e90c52c88353bdde7bfa06289163e737a9a5b470d1ed212f0e",
+      "textHash": "bc0f34681dc122607f85bce645150396a0728ad4c1d2e217b4fc141ae910e07b",
+      "seconds": 5.876,
+      "bytes": 282092,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-math-first-subtraction.wav": {
+      "audioHash": "71de4aaf70b000725748fb9c09daf37461878607e26aa0b163d5ed23e7d6624c",
+      "textHash": "1a01c6f0847e87a226d69f167e8e79d9ebb4b7d58002f54a14fa502918f445a3",
+      "seconds": 6.971,
+      "bytes": 334668,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-first-subtraction-sum-0.wav": {
+      "audioHash": "a4b00bb0f39bbb93bd10a9a02fb04523362555a16b4fb20fd925bbca448c3d53",
+      "textHash": "272b454032c72375c555baf381614287931ac2c97269a94299110309d2441036",
+      "seconds": 4.666,
+      "bytes": 224012,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-first-subtraction-sum-0.wav": {
+      "audioHash": "cacff555c70d423bb0466b2360dd00307b3b88b0a0089fe38ca013e6398cc3e9",
+      "textHash": "19392a6299ae0db660d6eb283f41431baf076ebf54ce1a09b95d6ba4f5418a81",
+      "seconds": 4.319,
+      "bytes": 207340,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-first-subtraction-sum-1.wav": {
+      "audioHash": "6d6076c676d4e225d2bb298d507ae309a08664db7d63ab7782e00c1f0cf1f0d5",
+      "textHash": "5ca61a1ece4d6f02b303b1851e3a47f4399717925ecbae6970ed9816154760f2",
+      "seconds": 4.809,
+      "bytes": 230892,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-first-subtraction-sum-1.wav": {
+      "audioHash": "9b7553f504b2daacdff70448e8783328cc0d25519ca75fdb8f95b93267e045ef",
+      "textHash": "f037b179782e2fc46237b1ed7a34ad99f3e021fb8084b0ace55802f4b4a20318",
+      "seconds": 4.425,
+      "bytes": 212460,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-first-subtraction-sum-2.wav": {
+      "audioHash": "5f74d48afc82d6314ec02793f851683fb6822b500a2a198f7a642945655d3539",
+      "textHash": "d5cc268a77702b6cac0f4ad76b1410967735b6573f60f130ca0004c210688b73",
+      "seconds": 4.921,
+      "bytes": 236236,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-first-subtraction-sum-2.wav": {
+      "audioHash": "f6b5ef38cf6a4375e2d82f72e465a70ddec05aef4eae26877c11af13f247c658",
+      "textHash": "b0e520fa92c52742d4591dcef768fe18a894c72514673bb725bd0332f66a0207",
+      "seconds": 4.233,
+      "bytes": 203244,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-math-growing-patterns.wav": {
+      "audioHash": "a5e5149c0e090e3428e60c2b12c9b987df8ad9249b8647ee4386d01980329ee5",
+      "textHash": "45a34d2edd474b143b33be58053ccb72540f29f41589bdef29fee588db2055b3",
+      "seconds": 9.055,
+      "bytes": 434700,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-growing-patterns-twos.wav": {
+      "audioHash": "9ea927a46c1c839e8679b9af64393aadaa099305a62e80b457faf8db5a5e2e81",
+      "textHash": "c325b72a91e8b559d4db791f750b87336af2635d42e192e4834eeb9fa35b0174",
+      "seconds": 6.345,
+      "bytes": 304620,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-growing-patterns-twos.wav": {
+      "audioHash": "a5a64eab12067fa80d055ccebefe4158472851416f69b9097bebe5d1bc8174eb",
+      "textHash": "abdadeb6562efd92cbd327c0151e7c61be613a01d0dd2b6ec3fb1a14e4b21b64",
+      "seconds": 3.871,
+      "bytes": 185836,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-growing-patterns-fives.wav": {
+      "audioHash": "45ab434a81896c6036782e8d62cf56cb7b4fa5024a4d2b58090b14b2f52b96c9",
+      "textHash": "2d98816a1b7292af41981fcf284f9df2f5641b855db4d8bd94b1ccd40ae5e07b",
+      "seconds": 7.892,
+      "bytes": 378860,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-growing-patterns-fives.wav": {
+      "audioHash": "f4a27448a2b6381005d1ef11780339378d227c620dde97f88a73a1ad9caff24e",
+      "textHash": "de2578ea6a0a70c46c44c7046f3b875c774f68fc3af9c08dd0ceaa407ba54adf",
+      "seconds": 4.908,
+      "bytes": 235628,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-growing-patterns-abc.wav": {
+      "audioHash": "0273db77b65b3c21bda68d75f6dc27625abcd5b5aa97533760cf025861c419d5",
+      "textHash": "c6ae857eab05fe637c2380279328249d8f2cf98648db5d08e6615c09bce2116f",
+      "seconds": 8.651,
+      "bytes": 415274,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-growing-patterns-abc.wav": {
+      "audioHash": "a0d41fc8c1f4fd0b360d9b4fac3c0fc35887cb0f0d121c5f1b4d5dc4099187eb",
+      "textHash": "157330436a03f835bb245cebe1236ffece0156b41d5733bb66178b192b7e56bf",
+      "seconds": 5.211,
+      "bytes": 250156,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-math-number-comparisons.wav": {
+      "audioHash": "8027d496567414e8a531cca1ae3a1369822bd7aaddd3c518ea297663585166c0",
+      "textHash": "811ceeae67f880167f641b93d4606a79d9d9c202ad677941463a5f81c9ba4fef",
+      "seconds": 7.747,
+      "bytes": 371884,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-number-comparisons-larger.wav": {
+      "audioHash": "39a1bcc3dd190f740667db7263600028732ba3bd611e6e3f2dd7bcf129248fc1",
+      "textHash": "4ca73403023cce7b766e342b0db40daa0c0760f024199cc08fc70ada152b9535",
+      "seconds": 6.772,
+      "bytes": 325100,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-number-comparisons-larger.wav": {
+      "audioHash": "c6c6bb88047768a55718a103e9b422efe623d2d09915b560c78f645864bec790",
+      "textHash": "3b5b1c425da2806545ac4663f7f8b283c73639bd7b36b4a77945b08fbae59d80",
+      "seconds": 8.115,
+      "bytes": 389578,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-number-comparisons-smaller.wav": {
+      "audioHash": "3e8995dd9861c943942c72159544c0ba9fe57601269de8059077449d0610b950",
+      "textHash": "a117361ed4c8d46d4cf460965e0addce44d22acee6b83220375c9ca839b45055",
+      "seconds": 5.713,
+      "bytes": 274252,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-number-comparisons-smaller.wav": {
+      "audioHash": "b06a76d4580eacfcc548b12b9a5c0149de564c8802065493e1b3650b87b6db85",
+      "textHash": "98c65fe944ca9d51e0191f115975b5e027fda03c06421016c7797e6e8d54608e",
+      "seconds": 2.612,
+      "bytes": 125420,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-number-comparisons-equal.wav": {
+      "audioHash": "f31881c1cbc1e52ba1bd279ea4dc321e2ed77a70764269cf74ddfb81cb35805b",
+      "textHash": "f3807bc8acc92957c38f4eb7810b29bb7357820af3f515a00847604a18be277d",
+      "seconds": 9.871,
+      "bytes": 473836,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-number-comparisons-equal.wav": {
+      "audioHash": "28e53c78c0e09c6e39c08f8170916b8b288969166f6a6ebbdeb5e170826b016d",
+      "textHash": "995ebc8fde9767bd0e9e01f286656346337602de7366d11df5848e5a5f0c8d9d",
+      "seconds": 5.151,
+      "bytes": 247276,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-math-adding-to-twenty.wav": {
+      "audioHash": "69b287f924a33c002e0f8cdf5a50967137ead868791a83cb6d68e1ca65d9f1a9",
+      "textHash": "2e1622a88fdaef2c597b28d1f8ba9210758bec2f2308cd1fae4fdf1d61d478c5",
+      "seconds": 7.398,
+      "bytes": 355148,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-adding-to-twenty-sum-0.wav": {
+      "audioHash": "820828743ae26260abb5e625fce26f5aa61349372cacde49a12d147df94b102c",
+      "textHash": "32c47ad5d74785b57be3eaf691028de28409a1207b65f9deb96ca7f20ae0f53d",
+      "seconds": 5.044,
+      "bytes": 242156,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-adding-to-twenty-sum-0.wav": {
+      "audioHash": "a37a6da6f75a982a11ee3b86f638e9a713427ac8bf4dc655ab4879434b3e5d46",
+      "textHash": "a14c741f2f01364f0634e1d5bb42c9d97f2e962310b6bf58199ed7fd066377d6",
+      "seconds": 5.657,
+      "bytes": 271594,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-adding-to-twenty-sum-1.wav": {
+      "audioHash": "dc8a1bf6808df2ac18a23bda24d08a2fb55610c9c594fe8266bd99c90006cf65",
+      "textHash": "b5fa4b0ca6116e78cbdeea574d655555354c3eabf78d1d4e57ab3df037eace19",
+      "seconds": 5.193,
+      "bytes": 249324,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-adding-to-twenty-sum-1.wav": {
+      "audioHash": "86bf6e275b18fa04edb9b5033db65e303cb5811493f936ca50a52e70c03e2a13",
+      "textHash": "8bf8a2b39b488d8c37969d7cab544bcf19d68f373c0601239c2313760c3818d3",
+      "seconds": 6.089,
+      "bytes": 292332,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-adding-to-twenty-sum-2.wav": {
+      "audioHash": "1c9c00e7af412bdfd3d5d3c0bdae2188c98727902c64128452e1230a1a2a4a2a",
+      "textHash": "b13c41fb6dbbed7f12a26dbbe7ec03966430aa4d35058f09b2012a39f9f9f664",
+      "seconds": 5.862,
+      "bytes": 281420,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-adding-to-twenty-sum-2.wav": {
+      "audioHash": "5f3ad7bef274350b43f129081721eb23c2a91a3155c09f588ba17cfa68d0a81f",
+      "textHash": "1e598757c9c6073f50680e0a346dfe3ece5c007578068ca8e913e762fd1e5273",
+      "seconds": 6.516,
+      "bytes": 312812,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-math-subtracting-to-twenty.wav": {
+      "audioHash": "ced2bbda897665ba30216437895f55b4ae4a8222b204d1d33ca98e9d5f8b80c1",
+      "textHash": "0d2ce0de9db55882103350c537fae5293e83eb456c7469c223ccfd0d29b377c3",
+      "seconds": 6.876,
+      "bytes": 330092,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-subtracting-to-twenty-sum-0.wav": {
+      "audioHash": "0c39ca8ffa255c0cab312b7d878c4bee63affbd66991222083b311e15a760b04",
+      "textHash": "109d4283d0f5483bd5678d61e5781768ddb1990fec3773a41c97bea1092afa08",
+      "seconds": 4.902,
+      "bytes": 235340,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-subtracting-to-twenty-sum-0.wav": {
+      "audioHash": "f557834d3dca9812d8cb92540360051d61ab4727648c129ad8a98803fd74709d",
+      "textHash": "86fe3dda12ec1246661a610e3244cb80132f08b3688bcb51dad6e55e9f242b7f",
+      "seconds": 4.404,
+      "bytes": 211436,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-subtracting-to-twenty-sum-1.wav": {
+      "audioHash": "1636db6f4b5250e363f0b69cba36c2ccd6330c7d0042516594ded037bb173d2f",
+      "textHash": "e565a75a9c748ccb9959f5994d1b8c5208827584980c849284df760a4ad0f4c9",
+      "seconds": 5.498,
+      "bytes": 263948,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-subtracting-to-twenty-sum-1.wav": {
+      "audioHash": "654cea522283c2d939738f99dd942d12979284362156113817d0a202f12f692f",
+      "textHash": "f4a135ac041ef9a6498df48003556bcf55a8456ec3f5d1c223bbe0c9d7de2648",
+      "seconds": 4.66,
+      "bytes": 223724,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-subtracting-to-twenty-sum-2.wav": {
+      "audioHash": "fd4bd18b7ec5d4cb6cbd44d6034fcc3547c0c868cf9d3336902d083347647296",
+      "textHash": "47c8afd90e9ac3f632f2653ecf790bfb5836e75ee2d4d7ef4668b93cdb402b4c",
+      "seconds": 5.529,
+      "bytes": 265452,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-subtracting-to-twenty-sum-2.wav": {
+      "audioHash": "5c7a48f255c098caa65ca41540dad141580194dfc3e1f8aef66baea6c877c89f",
+      "textHash": "048cbe1f14366b3906ba67fc7566d7307336375d9ee702447b228ed4dc604c4e",
+      "seconds": 5.193,
+      "bytes": 249324,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-math-shape-clues.wav": {
+      "audioHash": "3046496a413c16e30d4e9a2b282de8d8f69776da0d62034b15f969e6d056713e",
+      "textHash": "1680de146e07e8df17d9ea8f6f07904f29e36f048cbb8a20407554d0c89c7fe6",
+      "seconds": 8.841,
+      "bytes": 424428,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-shape-clues-rectangle.wav": {
+      "audioHash": "0d04e0a3dd2f1fba9e3b009dd66a04612e17d9b6076fb3ba9fab4b64ae067054",
+      "textHash": "21710f2fabc2b2e9c19dd930faf495f7e3b9aceac7ea8e247cbad35caa6a7411",
+      "seconds": 5.522,
+      "bytes": 265100,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-shape-clues-rectangle.wav": {
+      "audioHash": "2560515cebca2838672a90280da8cd143c05c1b82a92fab5c414461be8bfa890",
+      "textHash": "d759c4623b833703ae56d9ed5d9e0270445b978f4576e57a4f5b69288141a349",
+      "seconds": 3.124,
+      "bytes": 149996,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-shape-clues-triangle.wav": {
+      "audioHash": "c60b5e94828e0eb9b7ea2f1502e7a7b2c9de5319dc04d893d8254f81ca308d3d",
+      "textHash": "8b35a546fe6f98d362ec0981b2b555d0b9edd0bd7fcf39fbb15804a45ee031d9",
+      "seconds": 4.847,
+      "bytes": 232684,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-shape-clues-triangle.wav": {
+      "audioHash": "ecd310ca2c6805fccfa3b6fc36857ee06483554b9202a3020e77c23266507190",
+      "textHash": "ecb045bd578d83e53749d2a4db52d85e22f9a8238b7839cdbd27f0ab37b13245",
+      "seconds": 4.167,
+      "bytes": 200044,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/learn-math-shape-clues-square.wav": {
+      "audioHash": "d2d4e206292137e7c105710d3c18a53d9e5013882d6ffb00e81f280343cca524",
+      "textHash": "c19f33a8b066e385536497fbd16a6d3aa99307284aeaa12a7aa7102e286db4c3",
+      "seconds": 9.785,
+      "bytes": 469708,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-math-shape-clues-square.wav": {
+      "audioHash": "dc45def67d4215a84b5c78fb29b9ee708e8145227c9bdd7d87be97d7743dbf78",
+      "textHash": "57288ba7f42af5cc32b3cd8f97f0755b04ddb91fdcbb235d53f3c652c7c843d2",
+      "seconds": 4.809,
+      "bytes": 230892,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-story-sunny-rainy-walk.wav": {
+      "audioHash": "57473fb7c7ed43e9301bb25575d10d9197377dffa0032e281131ed3b3b4b8be0",
+      "textHash": "ebb10a36062d02e312191b0ad7503f310db7e02e9285d1c9ceceaab054e3d727",
+      "seconds": 8.225,
+      "bytes": 394828,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-sunny-rainy-walk-0.wav": {
+      "audioHash": "5402645d3b36d2a9d40c234c0f884a239608b73e5f278d589070dfdb819cc6db",
+      "textHash": "fb0340ee89b4e8537fe6625797a5c69254c8e9c1e072b71b269f61a4771f38c0",
+      "seconds": 9.203,
+      "bytes": 441802,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-sunny-rainy-walk-0.wav": {
+      "audioHash": "11334e8ecbb4c00977a3f607a0ee8c252797cf415642e7e9625d8d88af032f72",
+      "textHash": "9624dd395c9f08d98f23e3763d9c3b1fecbd8fb9f0c3b3e1ab5fd55a90905bec",
+      "seconds": 4.184,
+      "bytes": 200876,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-sunny-rainy-walk-0.wav": {
+      "audioHash": "296df12945f764dd82ff6c81ab69cc28eabc24e283f0e986e72b859e61a3925a",
+      "textHash": "61dbb8aab0ca42123d6687cc0c79b805d50088cfee35b8dd0e8d0ea892ac7ed7",
+      "seconds": 3.188,
+      "bytes": 153068,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-sunny-rainy-walk-1.wav": {
+      "audioHash": "2a6bcfc4ec88402a954a1de56e7166ce59004337218a8a09a4b6b434729c5aa0",
+      "textHash": "7ecbfe6085dd6a75ac69b670e1ab73c7fc06e6edcfffab7e596a6241163b8cb6",
+      "seconds": 10.207,
+      "bytes": 489964,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-sunny-rainy-walk-1.wav": {
+      "audioHash": "f18a5ae678a5287708a4a263e885d3c7556b405273c286c171154f55229562d5",
+      "textHash": "6d5a85b67a3b2ff016279b1b9d91e45eaf9657478eb53b889a320dc2bae47926",
+      "seconds": 4.193,
+      "bytes": 201292,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-sunny-rainy-walk-1.wav": {
+      "audioHash": "262c056a99d6ec0636c1033dc154513e2d919bb82baeb468f92968e797d4e40e",
+      "textHash": "e8000cd087993df94d53c65324b694ea5f503ffc1a461d357ab420f88616a13a",
+      "seconds": 2.463,
+      "bytes": 118252,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-sunny-rainy-walk-2.wav": {
+      "audioHash": "510a76ac51818b2c6e0bf361d0a9fd16bbf263a670722f03269bf01e19a8a7b9",
+      "textHash": "46ba8ac1ca6de5e2d978d3e6376fdb1962b8eef1148edf7583e797b4eb494b7b",
+      "seconds": 11.837,
+      "bytes": 568204,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-sunny-rainy-walk-2.wav": {
+      "audioHash": "f6bcd650b5248c0f18390fc0c97d89448bf63292665ab318442d337dc5830ca1",
+      "textHash": "10ce06a5445eb47726991ee6162488af12d6bc423eba23fb9a85b9cf3e35b74f",
+      "seconds": 4.959,
+      "bytes": 238092,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-sunny-rainy-walk-2.wav": {
+      "audioHash": "d111343a72749e97ab12ef75e9103672b41bf3cf85c2b708ea083ddf8765a304",
+      "textHash": "71063419af817d15b66f2e513b2c6ac3addd13d06faab85a4363e0859881abdf",
+      "seconds": 3.103,
+      "bytes": 148972,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-story-missing-paintbrush.wav": {
+      "audioHash": "ee92f3c8d26b322780fdc322fcacee900886e4a3bb8f88bc62aa6e79407d3045",
+      "textHash": "22edce8204152fa9d67f593c1172abdeeffe2ca8ef28b0cc069a4a474062a639",
+      "seconds": 8.905,
+      "bytes": 427500,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-missing-paintbrush-0.wav": {
+      "audioHash": "edfaa2a897b1198ed6370acbda8358a4618aaf2e0bdb17d7b18472cac7e97088",
+      "textHash": "a4e584f0157c3f5a91c657a547e493d9f300d2bd4e6082d95f97b339d9ee8551",
+      "seconds": 11.663,
+      "bytes": 559850,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-missing-paintbrush-0.wav": {
+      "audioHash": "199e6e86d09b487b30e09be1ef08c826311e61e4f43e9055197bdf5034a5fd85",
+      "textHash": "9567eabbc72d0f29b2de6f4dd776af46cdb276365304093d7c1fb637b62eeeaa",
+      "seconds": 5.232,
+      "bytes": 251180,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-missing-paintbrush-0.wav": {
+      "audioHash": "81a838a0699a9ff848ae14f2eb252ffeb52d50962fc101e640bff4feffc6e0c8",
+      "textHash": "98e84cf17d3783ab8d895a9190087b30fa42bc3a98f60598c23ea63999dda40a",
+      "seconds": 3.295,
+      "bytes": 158188,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-missing-paintbrush-1.wav": {
+      "audioHash": "b8de22706c58e93bfff54a66666d48e987c1538fe61e4ec6fd0b3a4b71da43ff",
+      "textHash": "280d2f5a1f6ea344ebd2abb57aeedb64a1f59bda267b177439f000dcc46ecb47",
+      "seconds": 12.156,
+      "bytes": 583532,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-missing-paintbrush-1.wav": {
+      "audioHash": "75520a547757472a1558f4740064ba0ad74b96e7a98a052a512e138e1f8b16cd",
+      "textHash": "e1f518331f7a7db6a5676f27379e7c425cac278d1fb133344e6fd8a7621530cd",
+      "seconds": 10.257,
+      "bytes": 492364,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-missing-paintbrush-1.wav": {
+      "audioHash": "df652b49a6a269d4834ed2e0c44010a379bf38caa9b56faa7356cdf476624f50",
+      "textHash": "bc0a5f09f4298f00f1e63dd42f2cbc86c10bc946c90b6b99ace9efe679eb251c",
+      "seconds": 4.833,
+      "bytes": 232012,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-missing-paintbrush-2.wav": {
+      "audioHash": "b326e2d9854af334b5edc06922c0249c6f01c30063b35a1adeb0c3f928b41484",
+      "textHash": "ccc43558c3e8498e751a114dde8851ec8c3a122bb6b7ea1a0110adfd743a082d",
+      "seconds": 13.143,
+      "bytes": 630922,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-missing-paintbrush-2.wav": {
+      "audioHash": "fc66f8436b71c35c7d2b9d340da553a3baed2e1ffd482fda64b1afe72b28df91",
+      "textHash": "d0836c07db9edcdfe9a7f6e8a48897c6c9767fe7f1f6cd60b3657da3feabff70",
+      "seconds": 6.589,
+      "bytes": 316300,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-missing-paintbrush-2.wav": {
+      "audioHash": "adb78cd48558af5111a5a6c9471090f3f5ded4d3ce3403ac0526a0eee014d6dd",
+      "textHash": "33cf1483d6244fef814d0e3b137851973c142b2fdc1cef281b4ee014b580f21a",
+      "seconds": 4.383,
+      "bytes": 210412,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-story-bridge-of-ideas.wav": {
+      "audioHash": "348c9f6093c1757b4878d5059944c24359c68a29555f36a9c82685b9cd28957c",
+      "textHash": "7427b33f79b6dc98913143f473b4ccc05a823c7313b2aa5c4db94f1c6350f8d5",
+      "seconds": 9.465,
+      "bytes": 454348,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-bridge-of-ideas-0.wav": {
+      "audioHash": "aa273f4f910ac9d436c1d53f82dd70adc93937e8a2ab94e4e87204d172eee4c7",
+      "textHash": "7a13dc5e698a6f74a21476352bc0d9f434fc4efcdc065918a2932d5355b45acf",
+      "seconds": 14.196,
+      "bytes": 681452,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-bridge-of-ideas-0.wav": {
+      "audioHash": "1ca8fe128102883b146160b8851a3043fbcc52f25f6744bfb3e8cb2eb7e1c564",
+      "textHash": "e3bdbbfacc4fde146e2ecdaa5611e989fb8e6eded830f630ef60e935031036da",
+      "seconds": 10.143,
+      "bytes": 486924,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-bridge-of-ideas-0.wav": {
+      "audioHash": "24f301a9610ac67e819d474b19f694cd899e5b74b039d53d27300e71603983fa",
+      "textHash": "98c895b177ae1be250b8c51a3ce94c2dacf0177a7c3ed677c51a24fee8d461d3",
+      "seconds": 6.02,
+      "bytes": 289002,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-bridge-of-ideas-1.wav": {
+      "audioHash": "b0a6cffce15a91c036dacee139b92717151da7d64332e1310ad31fe1b395c324",
+      "textHash": "b2c7004e9c67c2f00c7bddeb440ad9d4904b89f88e2bb9ff3d4e0c559945d60b",
+      "seconds": 14.912,
+      "bytes": 715818,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-bridge-of-ideas-1.wav": {
+      "audioHash": "c05c8caea3523329716520a22bdbbc8cccc25de8a3765b72c4d999e3678140dc",
+      "textHash": "9409e49856351b306e4a870ac2c47dfee96b71c9184908d518053ba60c50aeb6",
+      "seconds": 10.469,
+      "bytes": 502540,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-bridge-of-ideas-1.wav": {
+      "audioHash": "44205b59650fdbba3ad217b01f8d3d72b8313a77ac207eb0e4d645a4e0243e56",
+      "textHash": "87d991824fc7fa8b1a6b990b515632a6df3117ae980b043f720f04f0e36f62ad",
+      "seconds": 4.767,
+      "bytes": 228844,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-bridge-of-ideas-2.wav": {
+      "audioHash": "6e1d068a56b2a3736bcc65ee2cdac45db2b9f55493f59ea3c327444273eacbfe",
+      "textHash": "87f0504676acb14c8b375cc4f1b089fbc1d12e6b5c88731f13b2e1f52f31e71b",
+      "seconds": 14.052,
+      "bytes": 674540,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-bridge-of-ideas-2.wav": {
+      "audioHash": "0d65882bfa30a8d1db48e8233e7a1e37a0908601480a9aafad23f0225fc9ac47",
+      "textHash": "c8f1dfcd59aee86b9de2b94feefae02a0b8128f7edc617b4e89156c4b3ccd40f",
+      "seconds": 10.703,
+      "bytes": 513804,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-bridge-of-ideas-2.wav": {
+      "audioHash": "5ed844f4375b1571e043a54012f0f39b5859d992194101c518ca442c130077ae",
+      "textHash": "04a4caf768636ae71a0569d3e43c2502621bfbb20317b4037930d86107b157b5",
+      "seconds": 3.999,
+      "bytes": 191980,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-bridge-of-ideas-3.wav": {
+      "audioHash": "fcdb05fcd111947048fd493a7148c5f04f0fc41b338e5d47e05b9b6034c52ab8",
+      "textHash": "2a5ddfa0cbc0acd9e78ed3d895070de98bcd14c1ce65926c0924a04b3a207619",
+      "seconds": 17.769,
+      "bytes": 852940,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-bridge-of-ideas-3.wav": {
+      "audioHash": "b54c9aa1a53ef38a078f2d989297e71d107f92520a631afd6da952ca5374fe67",
+      "textHash": "c547685ea9ec674049e4b63d851256aec4a84f603ee14f32bb26d1c56a3e415d",
+      "seconds": 13.114,
+      "bytes": 629516,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-bridge-of-ideas-3.wav": {
+      "audioHash": "6d02292e3e33fd6f72cbe576ebdc13420826661e17ab3c3b03567fa72d571e2b",
+      "textHash": "3ecd75a3e449f769c5e7690d2aa26071865c93f8e85261f6823e8381937b8bbf",
+      "seconds": 5.727,
+      "bytes": 274924,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/intro-story-library-clues.wav": {
+      "audioHash": "bbe532660985dee004d4e18f82d8a6fb569409a898fca0380d578425866305dc",
+      "textHash": "6df43a866d92820b66c91aead5bad3a3fa073603bff8a8496de703f96da5060b",
+      "seconds": 10.617,
+      "bytes": 509644,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-library-clues-0.wav": {
+      "audioHash": "9a85dbeb388dee0b33e394b5b9207cf0ca843f9d08ed1896b54105eb6f83fcc8",
+      "textHash": "76698959d8d52d82e5687f0059a174a2fae40b99c2bdff99f26ea77055c9427b",
+      "seconds": 15.963,
+      "bytes": 766248,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-library-clues-0.wav": {
+      "audioHash": "c7cf1c410964ce7b1a0fae6d9692466ef6bd559d96f53acb7d9299ba861433e8",
+      "textHash": "81fa4fa8a47f42a34801c3d16659a0930ca5b2214b7a6808edd2199a03bee5ab",
+      "seconds": 6.919,
+      "bytes": 332140,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-library-clues-0.wav": {
+      "audioHash": "02acdd8f62ba21224f97250e58f519643d75b96220f8838d085eeaa3c0b075d5",
+      "textHash": "acb388bdde8d9a40735111558fb048c760773209d0b06fd1f24faac85305155e",
+      "seconds": 5.641,
+      "bytes": 270828,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-library-clues-1.wav": {
+      "audioHash": "f01e8d864bc05d535116908e8a5395a22eeadd9778cdc6906bc701454bec1765",
+      "textHash": "2e412527179c74a4d97be186c519f0267acd1c503a7cab3e61b97491ac1dca32",
+      "seconds": 16.212,
+      "bytes": 778220,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-library-clues-1.wav": {
+      "audioHash": "2e9b31bf35134be9081673fa1930796eab44e265ece68b1f73a9d00dca076811",
+      "textHash": "df171e1acbaca0ed15266a660b9b02bb074a177176951039f4cc7268290b8f2d",
+      "seconds": 8.078,
+      "bytes": 387788,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-library-clues-1.wav": {
+      "audioHash": "7882cd6a114ae3ee2bcdb305d1fda4d70acc640ea55f6b2e3dc7a6428351e7bf",
+      "textHash": "b68a5fd10b77de7559e18d18a20992bca1d0947643e377a0a0f264ebee97bcda",
+      "seconds": 4.528,
+      "bytes": 217388,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/read-story-library-clues-2.wav": {
+      "audioHash": "0dbbfb111b97f1bd1299f7ed834e228342682c791954dd6391bb379103b86f90",
+      "textHash": "964afd64f7cc3c3cb0dcc89fa945bf0e83189e11de74977b4a60324dfbf9a97e",
+      "seconds": 13.855,
+      "bytes": 665100,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ask-story-library-clues-2.wav": {
+      "audioHash": "e361db18379887f1a5933e53a09738b2d6cb64c1318ca5baee9b7fce11ff42b1",
+      "textHash": "cf263f5fda8cac5525c991c259bb5244c986d2eb7d1cded9f037ef19926faa42",
+      "seconds": 11.049,
+      "bytes": 530412,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/explain-story-library-clues-2.wav": {
+      "audioHash": "aa6f3ce38a1fe76afbc9278433f6305464050746b4ea49162fc6d9c844151705",
+      "textHash": "f796f3601ecd79563bebdf96d8d78b22bdc2696dbcd87c6e9aa8ed5a42d28c95",
+      "seconds": 4.553,
+      "bytes": 218604,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-female/apple.wav": {
+      "audioHash": "4bffaa860d5c119948a5e1cfdab59c2aef17cf5d26401f01fd79a8ff8b03e54a",
+      "textHash": "f223faa96f22916294922b171a2696d868fd1f9129302eb41a45b2a2ea2ebbfd",
+      "seconds": 1.247,
+      "bytes": 59884,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/sun.wav": {
+      "audioHash": "b3240374081d40c57c70e453abcb8938b1736fbf9997804d8b6517e6784bcbc3",
+      "textHash": "db18f17fe532007616d0d0fcc303281c35aafc940b13e6af55e63f8fed304718",
+      "seconds": 1.119,
+      "bytes": 53740,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/cat.wav": {
+      "audioHash": "691af501e500e322e51b307e3a9f00052d8e458d685a85ded6a2f27e31c10e91",
+      "textHash": "48735c4fae42d1501164976afec76730b9e5fe467f680bdd8daff4bb77674045",
+      "seconds": 1.119,
+      "bytes": 53740,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ball.wav": {
+      "audioHash": "ab773dd80a443b07d0fc964872882afac73564bde053af67321ad914430ebb67",
+      "textHash": "ae5859eceacb8896e342285cc697d159a0107f1347a2fb94382029f2226d5444",
+      "seconds": 1.183,
+      "bytes": 56812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/tree.wav": {
+      "audioHash": "2c5c7ed320561f5ca24339f898ed9514e127b08f74a0f327c9a5930406f057c4",
+      "textHash": "b85f5fabf97d3b18eab12b1746fcff04590986982ae5f205a171880c5c21202b",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/bird.wav": {
+      "audioHash": "3250ace53f342e4b2a92a70bc01a03552115165917cf2b98f8b922b7cb3d030b",
+      "textHash": "68b515e1903e6d629eeb25b886b6f90bb791121e70c5ea72793220dd7f70e70d",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/fish.wav": {
+      "audioHash": "c8d54e2af7f2229571707a22895c327d998cefd6c3232b718ab216da02b12a57",
+      "textHash": "3f3f8baad08c9ccc4a3e02a17d042b76a1b75162b22bdf00f7273efd896fd5d0",
+      "seconds": 1.183,
+      "bytes": 56812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/book.wav": {
+      "audioHash": "0d248bf492034669164db4986d2f9ffe34214b8413c41f7014bd6d60faa4887e",
+      "textHash": "909cb81127c5e1944b16dc5944ade59facb822c7a3f250d1f0256293bfd3c055",
+      "seconds": 1.097,
+      "bytes": 52716,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/moon.wav": {
+      "audioHash": "ae10ea122d73f1060e2749d8e4d9debe3948114a2c0e8d4339f089c40533b401",
+      "textHash": "5fc165254f4f817ba6f8b6f80c08b3174c0fea225398b5b84c17c0af975feacf",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/flower.wav": {
+      "audioHash": "11a0db87d570641094e5d7ab9c270eae511c22a0d7098a77bed988d0dc20de4e",
+      "textHash": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
+      "seconds": 1.268,
+      "bytes": 60908,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/hello.wav": {
+      "audioHash": "e9bcfbb1a1771577fcd8e6e076fbd136038c9f042eb1dfbc9f8aab68f2c973a6",
+      "textHash": "3d662ccecdf8f87dc181733f4835f677332560dae2f47d7dbac5060ebb3a39df",
+      "seconds": 1.567,
+      "bytes": 75244,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/please.wav": {
+      "audioHash": "ba1df50ca9e63edd396bc907734b543d5a8988bb596c59ce80ffb2b2c8d4ebbd",
+      "textHash": "875f390449b06ee4a313d2a2c541d90896f9b97ad01858ad5fb82c1497f465d9",
+      "seconds": 1.775,
+      "bytes": 85226,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/red-apple.wav": {
+      "audioHash": "f091c634e2857cf5a3e56b4cc8b6104a1fe8075021015245c653be85e83563d0",
+      "textHash": "672a9a185292ed4cc336f2efd8e4432c2b77e4b428b0a8d5f973980c6cb94b94",
+      "seconds": 1.837,
+      "bytes": 88236,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/my-turn.wav": {
+      "audioHash": "c668312871506835bd6f8ca8db7b2c2b308c085ab6b7231875b085487bdf22a3",
+      "textHash": "ed0663b8fb0945ebd1fa3e7b1e029b4e8d74fb4af5f3d5af8ab6c25f364f2c96",
+      "seconds": 1.652,
+      "bytes": 79340,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/help.wav": {
+      "audioHash": "afc6cafe8b7a417536c23ed5d8ae80248d1d31cc7e591cfb922c823cfc7626a9",
+      "textHash": "f34917cdc9849d93dc744deab27c36c67262119cb968b2279360af78ff9adf5d",
+      "seconds": 1.539,
+      "bytes": 73900,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/welcome.wav": {
+      "audioHash": "e3055f70633c6647d8cd8cb18482f1fa75f09985a175f31900ef7efeb463ec55",
+      "textHash": "7f8a4b772e620b779d478cfc9d069c219a73daa00f15b001a7f94c0828068e1f",
+      "seconds": 9.39,
+      "bytes": 450764,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-prompt.wav": {
+      "audioHash": "18e8d9466224a4580c1b7d9e72f09a0107a1d94b0c5c21ba00ab5bcb1e79bc70",
+      "textHash": "7c87d9d11a7c384b21b4faaeeee160bf79b830537435fb4727fbea6a1bba41d9",
+      "seconds": 5.036,
+      "bytes": 241772,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/encouragement.wav": {
+      "audioHash": "7f7b23e84af42bd7fce342c800ac6a9de17cbd432ed3fb59913b02d029767188",
+      "textHash": "64a9bfeead796334c2550d9c2bb195627c09bc92270a02f6a4953a09637a7cb7",
+      "seconds": 3.853,
+      "bytes": 184970,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-0.wav": {
+      "audioHash": "f1993bbf5490041b4946775231787b4fd79f59f372b350ec71eacef735bc98fe",
+      "textHash": "2facc6c863b1f0ffbdd6e9c3beb3e3ea6a7d4626ee0e023613e0f24692e5d27d",
+      "seconds": 7.676,
+      "bytes": 368492,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-1.wav": {
+      "audioHash": "d166944027abc9f5fedb9116cc5272b969c3ad4992b3c7bcea0398b7a2874f3f",
+      "textHash": "9c251375086906f96212336e49b432682e85578edee7ec66e1b65cd18c790eb4",
+      "seconds": 7.346,
+      "bytes": 352652,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-2.wav": {
+      "audioHash": "291bdd5190d2e0a3e623e59b97f5ee668e172656aeb174a7a9c9e0d8fd1015be",
+      "textHash": "09cc1288fb629219cc5b82a5d9ad3e28ee59e53503259658ac60c1a3faa97852",
+      "seconds": 6.901,
+      "bytes": 331276,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-3.wav": {
+      "audioHash": "5b1dacb010c149ad9b8b617a0b858fc4ed1fd57c145f1b8078f68dc1549ec707",
+      "textHash": "5ef4d5ebf1142dccec946d728f58dc473d190976ee53a0ab91139d89b2d0534a",
+      "seconds": 9.532,
+      "bytes": 457580,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-question-0.wav": {
+      "audioHash": "68681d7bbba356213885abc36147505e67ef09b003a1e3a7171e8f1154b88783",
+      "textHash": "ee5b199d5d422f835808d2b32f534df7cbbb3e2a4c2894b3e1faf8eef28db1b0",
+      "seconds": 3.687,
+      "bytes": 177002,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-question-1.wav": {
+      "audioHash": "fd6fb2b1d2bff50cd6d3322e02fa71b43cb32c6285c21ecf9ec351cf8b5203df",
+      "textHash": "49cf3348f1404fb01e1e7deebf533fc1101ea176ad28dbcc273fe9fed6fe0283",
+      "seconds": 4.085,
+      "bytes": 196106,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-question-2.wav": {
+      "audioHash": "cc2d9bd603a8093e99b555ef5d20e87fa8a9ee0ce6593239d82521b318cfbd69",
+      "textHash": "bb46e8c26d75a01371c241b5488627eec2985efeb0e2df75a45e6c529cd07627",
+      "seconds": 3.335,
+      "bytes": 160140,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-question-3.wav": {
+      "audioHash": "039d9b58e9fabb4a4d2f86a25f14a000af3b06de0242374e099fd56f7615d434",
+      "textHash": "f7c724c72fd6f9130d6646b64797a42f75facceb0a602293a64c2a2c384e6f7f",
+      "seconds": 3.613,
+      "bytes": 173452,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/recap-apple.wav": {
+      "audioHash": "3d4570790cd324dcb2e2156340757af92ebc77e3792b35983d3dcb7d5c6326a9",
+      "textHash": "2be511ef3de3d0ec81d10f9995ca2bef805deb6080817c72b1a3af0bfdc5078a",
+      "seconds": 2.19,
+      "bytes": 105164,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/recap-count.wav": {
+      "audioHash": "9f9c76608b0c368381a91a41e2aad0eb4a27cbc5dc78d895841be4e15f848b20",
+      "textHash": "54ebbb9701cee27128dcd6b805b0f92698fa122503c5ecf7ea0709b61db8a21d",
+      "seconds": 2.308,
+      "bytes": 110826,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-apple.wav": {
+      "audioHash": "7b3bc89c87779ca2ca34b7cdfbb27a3a71351d081522082782df35c1d44ddb3d",
+      "textHash": "7fc26f2040027b7b9fe85ecafc422b4daf8c772ca489550fe10054e0c0359e58",
+      "seconds": 4.955,
+      "bytes": 237900,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-sun.wav": {
+      "audioHash": "9be1015748d550c4b7c5ed7b96cb5827474622240a2b3f7a2148f52cfe4bad99",
+      "textHash": "088adb4402d56981cf78204110048599083d9a4e2ded8791273781a4a7cadb79",
+      "seconds": 5.036,
+      "bytes": 241772,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-cat.wav": {
+      "audioHash": "ca2d687cee604b9f40647593231932fe28970c75cf337bf4fe6ff3425d622741",
+      "textHash": "bda01b0b323a1e7a0e3d2fada56a881472e201c12546218d7e35ad8ba64f0f7a",
+      "seconds": 4.493,
+      "bytes": 215690,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-ball.wav": {
+      "audioHash": "2b42e3e18360e22439527b048c38a621d3fd61daded6dd9f31a9107d710bc2e1",
+      "textHash": "aab9eac9f20b77fb50a5bd3e424c77309f7ff4dcbe34f5e05d0ec19095291c66",
+      "seconds": 9.015,
+      "bytes": 432778,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-tree.wav": {
+      "audioHash": "b5280adc883372437fe674fcf80cbe4036cca67a3c81630be80442213a2a7b83",
+      "textHash": "bae86aaacd912fe29f9a2db5f466ba7cc77f92b0954f0938df2c895d46991407",
+      "seconds": 6.116,
+      "bytes": 293612,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-bird.wav": {
+      "audioHash": "3470d5793d37e8aeb6caa366c98782c8f427a1983cd2edf396952447d2ba697e",
+      "textHash": "214a2e2379714054cb89b20c8ed562b3a806ee23493cc79686f0901c91a5e89e",
+      "seconds": 4.757,
+      "bytes": 228396,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-fish.wav": {
+      "audioHash": "36be4f65f447f9b7d6a6147fcdff1e5573a25231d4cd581f8cceef987eaac93a",
+      "textHash": "488762c0c3429037b7bdb0e73e0c9b0e62ae937d424f8c8f9019f31ff133ba57",
+      "seconds": 7.489,
+      "bytes": 359532,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-book.wav": {
+      "audioHash": "2dc095a015d1f584124be4d670ad1a0904de0c32f8246cf285050d951a215470",
+      "textHash": "3eff1ae7ff6b002b3967928331151b8333f6dda4083e62b070a90a7943398c31",
+      "seconds": 4.856,
+      "bytes": 233130,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-moon.wav": {
+      "audioHash": "da185331d13f90b1e2677dc809ecac160aa4a9a597770a240d99b843045a187d",
+      "textHash": "9273ee3d72fba706805f00090ac59c74ae52022b487d42b1c2e5f6c301f8414e",
+      "seconds": 5.013,
+      "bytes": 240684,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-flower.wav": {
+      "audioHash": "63c010b5f6007223cdd0c1df26cbf95fb5df870f9b2658c917eb25a13c9ba1f9",
+      "textHash": "2bb92e6c74fc8931f330ddf41f3609417d038eab1ad8d47cf3c6d886fc6e3853",
+      "seconds": 5.731,
+      "bytes": 275148,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-hello.wav": {
+      "audioHash": "75913aa1a5b803fa6739d8ecfb462484f0c79b28e68f50c5f0801b7f37e59291",
+      "textHash": "8ca2bc21e372e6dea596828d36a76095addf3290e873dfbe172236d5868030a0",
+      "seconds": 6.397,
+      "bytes": 307116,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-please.wav": {
+      "audioHash": "4c76329dac374bd88ae3a70b9cc51f7c1b9e9daba3134090fff55368de0f0729",
+      "textHash": "ded66e87af69b40a137dc3e40719b68bd4e873788161b0e55fb312d20f7e657c",
+      "seconds": 11.515,
+      "bytes": 552748,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-red-apple.wav": {
+      "audioHash": "a82bfeb36cb1bd3018cb11d78ff30e950c041a963a5a85a3214cd053310082be",
+      "textHash": "07ada4c518d7dab45441f02c547e3347428ed245538c45666d58ea612cdb6757",
+      "seconds": 6.838,
+      "bytes": 328268,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-my-turn.wav": {
+      "audioHash": "eb7e0fdebab1992e2a545020294f48e9fc686b154affb4ac94f752f602bd6513",
+      "textHash": "e0c7288de668fa4ae33c44cb3892ed28c4f637f96acf717a8baea6d4369a5d22",
+      "seconds": 8.717,
+      "bytes": 418442,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-help.wav": {
+      "audioHash": "d3a406b4d91772988cd7444aa9ad0b1a4824b27232f229aef23c7db5d90db634",
+      "textHash": "df897de86e981a963579beb84163f2953eee6996ff4cb52634d9d1d67489a0bf",
+      "seconds": 9.482,
+      "bytes": 455180,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-1.wav": {
+      "audioHash": "cd41bc0f3ff9374e27a64a96cf76e2dac8caf9d30b2c93133b416c77272e40cc",
+      "textHash": "8b12507783d5becacbf2ebe5b01a60024d8728a8f86dcc818bce699e8b3320bc",
+      "seconds": 1.076,
+      "bytes": 51692,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-2.wav": {
+      "audioHash": "4a6f289e6c035c4e1c3ae743297d176c7e43c94d5ed821e2a58cfbd4ae5a2964",
+      "textHash": "94a72c074cfe574742c9e99e863322f73feff82981d065ff65a0308f44f19f62",
+      "seconds": 1.097,
+      "bytes": 52716,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-3.wav": {
+      "audioHash": "6b28bbb4b6f822a654b05edc0fdbe5cacb2c6ae74d5ff77111b033f22548d03f",
+      "textHash": "926f52d1c1e19c0c58a7d39bf234a0d239352f5acfa26c73989d9c3845614999",
+      "seconds": 1.183,
+      "bytes": 56812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-4.wav": {
+      "audioHash": "72266867b51edce1f3ac76b695b43d52c59badf99b7a10f42e97c006bc4b1fdf",
+      "textHash": "12f5aedc5d39035cfd80b4569a521de7b4b577cf206326a6fced1572006c4b04",
+      "seconds": 1.14,
+      "bytes": 54764,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-5.wav": {
+      "audioHash": "b36a11f04a4a44eb8b719090fd87fa737c39c299421b0ccc11f4f78bb522911b",
+      "textHash": "6ab523c52d1407cc4de015423091d1a76995f01d32d6c4b36616df23da744a0e",
+      "seconds": 1.247,
+      "bytes": 59884,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-6.wav": {
+      "audioHash": "dc2d879190e242901bc02de4af2d3472cea614b746dccee4daf233118c235b8c",
+      "textHash": "58ea8edc90ea4f1e39f30ab1a1962f28d21d57a6105c59145cd227334022ccb2",
+      "seconds": 1.161,
+      "bytes": 55788,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-7.wav": {
+      "audioHash": "c9ffd5d0ac23b9165b1c34cf1f121373e36b403b8281127bd125c202e0d95e90",
+      "textHash": "9092f169630f2d453e0e56ea1eec773b7dc3996ea2fcf311e00a26b6bffddc4d",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-8.wav": {
+      "audioHash": "f2496122ab88bef2b3e0fe0c49510a78ad7b2c1479382ea549dbef1b07968fa1",
+      "textHash": "7f9966f44789da6cedfc5ae2e63a0475be88d12144788bffad72a13209f50efd",
+      "seconds": 1.161,
+      "bytes": 55788,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-9.wav": {
+      "audioHash": "a72ec7c8c62876bf15f90ee772f65abfdb1de880b1970d8998d47da252bae341",
+      "textHash": "13f6538146b61811a725846bd21c206630da885293a8ea3cdc36c2d8c759477d",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-10.wav": {
+      "audioHash": "fb69f751abc2e904fccf2573a6acd6a9ec9bd85de73f10001b24e0bc709cdef8",
+      "textHash": "91617f4849abe274fbd0c4f4c3b3b6e68a99e40e077f2c51aa9428689926a058",
+      "seconds": 1.183,
+      "bytes": 56812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/red.wav": {
+      "audioHash": "3521ea41a9c53f870ca3cfca96eb2f2db65f9c57e94e760a5180e3858f8168b2",
+      "textHash": "ba19e9c3d5f49882ddaafed4f286a8a81491150426d321179270e27e74a89097",
+      "seconds": 1.14,
+      "bytes": 54764,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-red.wav": {
+      "audioHash": "137b57684dc4eddf8b8fef622a05996f289b7fff421b46b882b5f71a51d24c45",
+      "textHash": "ac1e0a1e819dc008c868842160eef2d9ced1fe5bcfe01c256abcd91c0d946781",
+      "seconds": 7.095,
+      "bytes": 340618,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/blue.wav": {
+      "audioHash": "23e980c1dbc3a613baac217c01bfad1bae4f7897825765bb7dec85692d0ec283",
+      "textHash": "ec7d56a01607001e6401366417c5e2eb00ffa0df17ca1a9a831e0b32c8f11bf7",
+      "seconds": 1.161,
+      "bytes": 55788,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-blue.wav": {
+      "audioHash": "c98bc540ec753248a9ada5f0379fb467d77a4728dc950bbda84e62b80bd06018",
+      "textHash": "40c4999a49d5613f7d412a5d3fb3601abfa4b06de26efcf507bb7b8ff5136e96",
+      "seconds": 6.525,
+      "bytes": 313260,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/yellow.wav": {
+      "audioHash": "f2e18a8c704ec98b7b06f9e31f297aae4b1533ad2556d3f11af1d9bc1821f088",
+      "textHash": "19dd83f117525b931fccdafe808aaa6939af792ee549f359eff13fac0d622f5d",
+      "seconds": 1.247,
+      "bytes": 59884,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-yellow.wav": {
+      "audioHash": "9a2ced920b3ff016998bb83e5bbc65495b0ef9322dbf9ebf1ae9bfc807dcd809",
+      "textHash": "ea0b832362ed2129fece455313403992423807be5b766a3eda742088d4ff3082",
+      "seconds": 6.647,
+      "bytes": 319114,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/dog.wav": {
+      "audioHash": "bdce22c36086e8c5c4b80544c7bdc70d601aaeb6c00ef22d53b2213f7b9eb381",
+      "textHash": "0eb129bf94594aaeee66e38361d7be212cd927c3df4dd92e3ded2e0da0c7ad88",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-dog.wav": {
+      "audioHash": "77ee8df571bd698c501c4ebd9495dccde739be65c359846b91a068532a037de6",
+      "textHash": "c233f66d0495bd92aae193ffae4f4506d14586b7d6275bc5a7d588dbf569015b",
+      "seconds": 8.395,
+      "bytes": 403020,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/rabbit.wav": {
+      "audioHash": "9314655281fd51dfaede886ce7a0baf22365b67ab938759094859906159e0e8b",
+      "textHash": "4ea93dfb214b46a920764f96b946e50813d3a3fdf7560e279f46e89a85351fd6",
+      "seconds": 1.268,
+      "bytes": 60908,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-rabbit.wav": {
+      "audioHash": "b6daf34affd46197590326f819ce06558543a98db2369d7addf0b531c3cc497f",
+      "textHash": "9f7bbd911ebc0377581b4c9a0721305e5e06347a6365a17b86c3de7e3fd3808a",
+      "seconds": 6.858,
+      "bytes": 329228,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/duck.wav": {
+      "audioHash": "238a04a32051c6829f360bedb36d6a8987e9fddfaf4b5e93560ceeb2f401a0e6",
+      "textHash": "3b67f1c91f4f245f6e219b364782ac53e912420f2284bf6a700e9cf71fbeafac",
+      "seconds": 1.161,
+      "bytes": 55788,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-duck.wav": {
+      "audioHash": "69a65b1486dd7f7d3666123b3322db1fc481f876f064c9d17eba8fd35bbe59a8",
+      "textHash": "fd37c110dd0f146cc9f575df9216b50aff18ac95e49265777cd122ab85210196",
+      "seconds": 7.681,
+      "bytes": 368748,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/jump.wav": {
+      "audioHash": "9357a1dea805fbc05422c4482fe1c01c1a2bc16d3192ba06199027083853f2ca",
+      "textHash": "9ee0ca3e24d60ea0b6a3e02892877bc0e2324d377e87eca76be1176d73c574e4",
+      "seconds": 1.183,
+      "bytes": 56812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-jump.wav": {
+      "audioHash": "383fa40395c2d0b7a2407ca4be14717a5573fdbc59d81564200c7b45c90166a4",
+      "textHash": "25accadab20683fe6a43b756a918ec6530dae7249637d2bcad0a9a8decd024ad",
+      "seconds": 6.839,
+      "bytes": 328330,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/clap.wav": {
+      "audioHash": "52b24ca511e0a9698ff627d90e2e254da8a5f8c497a6048654f11bcee3e586dc",
+      "textHash": "146b0417ca146dfea55b9bc9eb4bf9f00d42f73e439d79c19c93a40d94cfccf2",
+      "seconds": 1.119,
+      "bytes": 53740,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-clap.wav": {
+      "audioHash": "f11e6566daff5a312a68c5c2e601ef8ae3131d927fa05f45657ac0a5eb2f69f3",
+      "textHash": "5ebdae4f3bfb3cb44adbead9338076c4f38e600c31c2c94dca4e06374dc5117e",
+      "seconds": 7.999,
+      "bytes": 383980,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/wave.wav": {
+      "audioHash": "1deb27dfcc510f7538bf223d61cfa1d65fa01fad9163e023124d492c181f6e6b",
+      "textHash": "43eb1b148ebbaca00a1ab56d5455f617bfbf90cd219875150300024ead1a6f4e",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-wave.wav": {
+      "audioHash": "ca7a028c81c5d2b680b90445b548c4e26124008f27420a4aa03b763373a8189b",
+      "textHash": "690cf40b939ffd725226cafceda63132cc220b8965ebd72920376d9e21668936",
+      "seconds": 8.809,
+      "bytes": 422892,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/happy.wav": {
+      "audioHash": "ae10626160ed4e6924092fd63bc598c1f21ce5ae26a03d1d0f288b2e0682df28",
+      "textHash": "725accb5a8e46d19bc3f3a7636d0860a85470fa450be7f0f6a8c7572756765fd",
+      "seconds": 1.247,
+      "bytes": 59884,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-happy.wav": {
+      "audioHash": "192a8d937064d747808ce9dd15409a6950606203825d23015f90dc279de218fa",
+      "textHash": "0823b46cf822fdd9056da38cfd4cf6f087c6790f546efdb35303d2b37cfc7b4f",
+      "seconds": 8.074,
+      "bytes": 387596,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/sad.wav": {
+      "audioHash": "447907ebb09f4dc346e434bd2e103fdeb08f87750a00f5f965e95e6f9feac03c",
+      "textHash": "3ba6f1aeede102d36c0511309781ae5df4ee0f2cd43621942988fe186fb62bad",
+      "seconds": 1.119,
+      "bytes": 53740,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-sad.wav": {
+      "audioHash": "f58c4a501ac63fa316b4dd1d5e67f9797f66b15132c894e7dec3f1776ef2e27d",
+      "textHash": "ce51a8779d535d3ed4f0d70a82ae2c33aebaa111a901bd7faa3574eb40fe49cf",
+      "seconds": 8.725,
+      "bytes": 418860,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/calm.wav": {
+      "audioHash": "669c816d8f0f7c70ab190afc878756c9f4b81b75b407cbf99e7f57600a4c5991",
+      "textHash": "38f6b83e2dc175c7e2545a6c36b85774e3816c0b90782a8e3d24800445344990",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-calm.wav": {
+      "audioHash": "ae948a3e76398888638172b345e3dd2ee5e824645e5efcd9ac11861fd8377f5a",
+      "textHash": "354cb4341ba9ae67b1bad9e2fadba994b9f8c1c9423d7e5a49e11b635137c393",
+      "seconds": 7.253,
+      "bytes": 348204,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/chair.wav": {
+      "audioHash": "fd940f52a49c7d1d978d061867a1a9d2d2fd983c05499ae26946179bdd1aea15",
+      "textHash": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+      "seconds": 1.14,
+      "bytes": 54764,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-chair.wav": {
+      "audioHash": "7a0534e87289135edf53bd3826b47b3f4632cbf389244fb1c1c22b007d390a82",
+      "textHash": "ee87a03dcb274a35aeb43d95b672403c0373676a60cc13c9517b56b83ec4c768",
+      "seconds": 6.016,
+      "bytes": 288812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/door.wav": {
+      "audioHash": "e8d2b055c8d51f45087fa01d8e3e894e7053a92cba05a2400cf17f28793714bc",
+      "textHash": "fbf247e43d3745e564547a9fec38ece168d8daa78a6354646fab62574f2c369a",
+      "seconds": 1.14,
+      "bytes": 54764,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-door.wav": {
+      "audioHash": "44070b8a5143ff13144fb025d774c17a68ba16773d3c7e106144f42cd5500c60",
+      "textHash": "3908ddebe7dae9ef6da2fe7a69662c700573ff2c0a9c961cd75a9ca5966553d2",
+      "seconds": 6.775,
+      "bytes": 325258,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/cup.wav": {
+      "audioHash": "b0bcd7f0d076125f6a9c448c1c5989747c75526c8e1890e65ca3280fcbcf8c52",
+      "textHash": "1fb9305ec9b158d14739b417ce47da7bb82e7273793b12d0ab4aaeb795561ea8",
+      "seconds": 1.076,
+      "bytes": 51692,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-cup.wav": {
+      "audioHash": "1cde9af6f85c69aea120a6bdd724d08b0ada65ebe77bc284cfcddb6a3388769b",
+      "textHash": "80fd0852461bab3e1b7a8d1d0939845c884a3bca781153742c9fccaad8438feb",
+      "seconds": 7.285,
+      "bytes": 349708,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/rain.wav": {
+      "audioHash": "01311971af0fbbd66642027a2c9b5b708f20a2153f76135f687155bfad111962",
+      "textHash": "a6d20aa6a4c73f0d2eb57088f6d57ff3e8ef6fa0c4e726b6a6b7d31a2e587662",
+      "seconds": 1.247,
+      "bytes": 59884,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-rain.wav": {
+      "audioHash": "a9a2b307b3026808288961e4f4194dc4532c94060aea318c05197be5c3bd501f",
+      "textHash": "165c8b69c8c4a6648b0da23bf6f85deb18a10c092a4cc64e14b0a709b3f07c41",
+      "seconds": 8.256,
+      "bytes": 396332,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/leaf.wav": {
+      "audioHash": "117e10843fa45425b96362bc7769d07044b9a31693ce0fcdeda262e8d5bf1684",
+      "textHash": "b83382a973db8ecae8dcf9e6a712895ab07adb074833dc4b823676c4716f8658",
+      "seconds": 1.183,
+      "bytes": 56812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-leaf.wav": {
+      "audioHash": "d81c5e395ef5f17ab2066a10fd976dbaa569cb050737744f544a48f95eeacd20",
+      "textHash": "c03a37ae371bad5965e2d22650f2181cab33df64a34b8ff1cae1f93c8e1b96ec",
+      "seconds": 9.739,
+      "bytes": 467532,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/cloud.wav": {
+      "audioHash": "7d49bfafc3f1afb88c987e8ee722a0714d1f10dc050c914bbfe38fb556a625fa",
+      "textHash": "b977b950c1ae31e5aeb9ef778cc20a66fc034eb81e738e0206104b677962c465",
+      "seconds": 1.247,
+      "bytes": 59884,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-cloud.wav": {
+      "audioHash": "19fb3e83c33cd8e1c13ed134aedc6ef1ae13024093ddd46884dce31e0257a5cb",
+      "textHash": "43bb72b35c8125a7784c316c2556ddf60563b6f776a5b944978eee3947694d34",
+      "seconds": 11.159,
+      "bytes": 535660,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/join-play.wav": {
+      "audioHash": "582cb72f090cd57ff9d26e2582f93b7f22a3bb6e164ce759e1fccb2f5332ec87",
+      "textHash": "7b00e26d1712d87ab94810668f668e4f00311c3e08e5727888ba4518810a7f43",
+      "seconds": 1.688,
+      "bytes": 81068,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-join-play.wav": {
+      "audioHash": "b6e85a1122da04cabe14f956668f6515731cc9fc78cf065f0457d73276a45d03",
+      "textHash": "573b07e91191c53c41b2ec0e3fa257cb8fef048cd54ef68bc2ee1aa8bbd8648e",
+      "seconds": 9.132,
+      "bytes": 438380,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/say-again.wav": {
+      "audioHash": "c343a47be2ffbb86c005753473e8ebf7762f84fd29ab64089462d6efa5fb0d79",
+      "textHash": "90c9dba0ca3348bab53b2a1e1de742b5989aa6e26adcc77a6c4d55c50a1b8308",
+      "seconds": 1.86,
+      "bytes": 89322,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-say-again.wav": {
+      "audioHash": "ccb8cc96169f420c94f8c26b4b81dabe9f0da8a4acd9f12888c3d4bf6c73beee",
+      "textHash": "550452f1212df9035611c049e99bac778fd79fd2f9ad19b7c2f1ea24f6bf7373",
+      "seconds": 11.948,
+      "bytes": 573548,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/need-break.wav": {
+      "audioHash": "52de09fd6a5453862a590638f76241cb790a4cad5b7c146581d12161a00014b1",
+      "textHash": "cf4ba07e9c802979dc91b80f2a56f7802ebbfe6f29bb7a1c4c941c74fb41e683",
+      "seconds": 1.752,
+      "bytes": 84140,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-need-break.wav": {
+      "audioHash": "58171f1917e9d473fbbfe2b2d4dc18f3abc6f8b19be36ccc5a6aaad91633e18f",
+      "textHash": "11852e5468458e37250b4a731c7ab2261611fbc7c35e3af46c0828954ba01389",
+      "seconds": 7.881,
+      "bytes": 378316,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-color-friends.wav": {
+      "audioHash": "a6812c7957d2f9e577efd412d8d8c16db4f586a657a60616b7f3e0f6f1ef5a2d",
+      "textHash": "787900adbeb6d15f4a2eb382046d0d722cc2c970620285047bf1714eb6f40415",
+      "seconds": 6.989,
+      "bytes": 335500,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-animal-neighbors.wav": {
+      "audioHash": "833d38c32ee1f9d56ed48d5b7449cbd17ee38a384672b689cb39a0b7248ba713",
+      "textHash": "4fea17de7961dbdd514a8ba90cc4a2dec39ae5bae43d91e582b5e313d1078e3f",
+      "seconds": 7.266,
+      "bytes": 348810,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-little-actions.wav": {
+      "audioHash": "e840d1c35317dac86fe5f46d807a32bb52fe4989df5091c82c99ed06e101e590",
+      "textHash": "39394d723017e785f61ff24ca1fc23359527f8abc2aa1e4d0341994dac219930",
+      "seconds": 7.181,
+      "bytes": 344716,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-feeling-words.wav": {
+      "audioHash": "a4f78d025ade20562a996fa102032c38bb9102f95aa6a76f4abd0d05d7ea82f2",
+      "textHash": "963bf8b15c0a66acd149bd0eee115e08b80c4f85b12173c943b361535282fc58",
+      "seconds": 7.181,
+      "bytes": 344716,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-around-home.wav": {
+      "audioHash": "80b18e8134145224400ab1e1e5fe9a4caf15487bc0c7d52e33c48034d8afe2b0",
+      "textHash": "1d426556186efc76085aa76173c28958d7965cf3009855f7fadfbe86c7335206",
+      "seconds": 7.128,
+      "bytes": 342188,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-outside-wonders.wav": {
+      "audioHash": "b47781183e0462e2b96997b39c0cdea81c5a5449e7c5822aade0d69f26afdafb",
+      "textHash": "d80b6507dabb5a0322276010dcd0cb5c7f4e5e3944021282c6a350a6fd64a861",
+      "seconds": 7.319,
+      "bytes": 351340,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-helpful-phrases.wav": {
+      "audioHash": "7ea64032c0054931eb670343bfdec8a4ae7b2ea4a927debe93517617237977b3",
+      "textHash": "78bb7ba2e3f13bc7d0eef7888d1cd7d7de7735430f77fc6cc025544f154f1893",
+      "seconds": 8.139,
+      "bytes": 390732,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-first-sounds.wav": {
+      "audioHash": "542108881670103a379983af414a9acd57d9bdb0d34450e40d85c229e11e7b3f",
+      "textHash": "0e7af8e3578791b49061fe8ba6cf934889910ac990559639353905c18722c79c",
+      "seconds": 6.892,
+      "bytes": 330860,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-first-sounds-moon-milk.wav": {
+      "audioHash": "2b3c3ac6fcf061957039f70778dde3e91b5a2021a0f40ce0cbc31f645f20306b",
+      "textHash": "7b1f14240af693dc910f4a2d59c1b494c1e1a41e5237a786dea433bfd113f6bc",
+      "seconds": 5.79,
+      "bytes": 277962,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-first-sounds-moon-milk.wav": {
+      "audioHash": "c7d57bb5e792baaf6a544ed5c72c645feef39a2ed67fb521796174838ce5fd4c",
+      "textHash": "a997ecfd583d4a4a0e0a2d9801222aecbf666fd856d80e51bdf1e99d64fdf84e",
+      "seconds": 4.662,
+      "bytes": 223820,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-first-sounds-sun-sock.wav": {
+      "audioHash": "ffb9e2d71da9a459aac09a1c328dc08d6081fe2288848851e371b0d6641f1e50",
+      "textHash": "5369b53843a82b98e44fa5f9ef990223fa050855d9ace0908242938752d6a24b",
+      "seconds": 5.855,
+      "bytes": 281098,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-first-sounds-sun-sock.wav": {
+      "audioHash": "b071c6c29a9d8137b8be59d2c519949d7dd817c41bca54da0d9bbda2fba09ec0",
+      "textHash": "360d5fa4ab678c4f27ebe38affb7e942f85f73984236f0fac279350453a25f0b",
+      "seconds": 2.789,
+      "bytes": 133900,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-first-sounds-fish-flower.wav": {
+      "audioHash": "635196ca9f17384a2cad66813d4cbecfaafc99622a207883cc7fba3f553294f0",
+      "textHash": "88ee9f5b19d2f631a05e68da836b4e74788fec9083b7569cbd7d37362689c093",
+      "seconds": 5.029,
+      "bytes": 241452,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-first-sounds-fish-flower.wav": {
+      "audioHash": "1da76b5c179dc6b71f2e20c8e2d1f8a7b8901b5b0bf32e2dcc87cfa221b0596c",
+      "textHash": "c730474b9219a40c06ee4af58a6b0e7e31e94820ee791ad475110f77387c54ae",
+      "seconds": 4.982,
+      "bytes": 239180,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-naming-words.wav": {
+      "audioHash": "27697b187931dbe88cccbab89e2b15aed953caf971deaa9e3e5a74b68340517a",
+      "textHash": "6d2419b9e2d306cb442b2607078ca6815dda4c7a44a746b8703090f6a0f405a5",
+      "seconds": 7.315,
+      "bytes": 351148,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-naming-words-thing.wav": {
+      "audioHash": "fd8b8483406ce798673982b6c34cb78e69b8fa6ed6a25c2eb99b66e708ca0a2a",
+      "textHash": "c5eb5d39b877cdc7fe96c4b263ef300a322fc0b6d3af11fbbd4c427e71ebef63",
+      "seconds": 4.339,
+      "bytes": 208330,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-naming-words-thing.wav": {
+      "audioHash": "3c95a472695ffae917b405006766820e0ad2217da3d57aa4cbc855e5d6af386d",
+      "textHash": "3d60227929e9746f2e9544d0c4cf84beff2ed53b6acf24b5e96d37357513f11c",
+      "seconds": 3.841,
+      "bytes": 184428,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-naming-words-person.wav": {
+      "audioHash": "06a4f58ed2ee1053325415d3eab67bb610f507196538c0d47e468f0f3a12614d",
+      "textHash": "eda6cde0ac8ee2250ffdd7b1a80150241db4f860942226dc19fecc65be32c44b",
+      "seconds": 4.769,
+      "bytes": 228940,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-naming-words-person.wav": {
+      "audioHash": "3217058902f64519326d5baaf28813ab9c32f6bda1e26f03f9d576293b93990a",
+      "textHash": "e668b1196e23eaf09d2f6ae855f67613e00f2ab5034ab0fb73f6b6d5b4a20c16",
+      "seconds": 3.405,
+      "bytes": 163466,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-naming-words-place.wav": {
+      "audioHash": "df1c943691e7de64abe428a7085f70d6211b8ca2e3d516650a7151c8d39d3302",
+      "textHash": "c03091d17561126a57bb4627cdc78115652ca6ca8a32b08a1052b719d643e764",
+      "seconds": 4.557,
+      "bytes": 218796,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-naming-words-place.wav": {
+      "audioHash": "feb3816d6a5571c98d9a0218b71cc63b727011b42f79d50c84388ac341ded92b",
+      "textHash": "74b8ea73cfed939244902ace6729431ca935e640ddad9e0ab1b56e279af1f3d1",
+      "seconds": 3.031,
+      "bytes": 145516,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-action-words.wav": {
+      "audioHash": "476b13d9227a93b8aa33723a48917f9180f3aa04349a7869214608639a02e6d2",
+      "textHash": "bb52e13398d7b8482959079ef62f4175448649a14692f0ab80c6a6584ace2c85",
+      "seconds": 6.475,
+      "bytes": 310860,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-action-words-run.wav": {
+      "audioHash": "1749acf9d454f3fad6a6d03ba5b2a49dccd3a669ccccd8953f31c97c5aea7f42",
+      "textHash": "02c9ae5722034033677960c717d4992b8fbb63b7fb2c36e1526ff1456cd0e523",
+      "seconds": 4.408,
+      "bytes": 211626,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-action-words-run.wav": {
+      "audioHash": "097d0b77c558f55a3b9c395287128bfe5da7dd3796173a2c5677658e620bc1eb",
+      "textHash": "5a7ec014d4d5b439ffab6f8598f4d5b17e2b726cbbe9f84d79b63f21c74091c9",
+      "seconds": 3.382,
+      "bytes": 162380,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-action-words-bird.wav": {
+      "audioHash": "e09c4b0e0278e02b1abdb0135c4d63e4b8bd0436f31c35474d064496b04ca1b7",
+      "textHash": "fb6072c27d05d85fd8d1bfa2e7898915775f664ac22f47514ae4e62ff8b4a2e0",
+      "seconds": 6.041,
+      "bytes": 289994,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-action-words-bird.wav": {
+      "audioHash": "df60dcb3046cdc0e6eff88adeccac228a5de6809438f9b1d77d50a17eb9f7579",
+      "textHash": "dd36bf31450eb4003e218f69aad39f7ee7076e5cc0f7f08fc253e99b1d3050ee",
+      "seconds": 2.531,
+      "bytes": 121548,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-action-words-draw.wav": {
+      "audioHash": "05ccba8111df119d29683e19ffd213261b10125a36c393b11210d15508592bff",
+      "textHash": "6570ae2eb1296302e14121183fccac340ff1b18d7348abf7f8c2dd7b32445d5f",
+      "seconds": 5.949,
+      "bytes": 285612,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-action-words-draw.wav": {
+      "audioHash": "5680f2aaad7fb02b0060656ac2084bf84c7dab25faf9b5870e1c64b1d0b86508",
+      "textHash": "b31fa53a7c0ebc595b2c245f24dca60df1f2ced40e53e2259f14e2fb85044910",
+      "seconds": 5.411,
+      "bytes": 259788,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-describing-words.wav": {
+      "audioHash": "3cdf189e26c1b3f821ba8cc8a71b9f564168b25e7792d88c207fd0aa4ff1b414",
+      "textHash": "8340a655b114c1a77cd21b8c63b7629ed46893ba65fb46293bedf3537b97d1dc",
+      "seconds": 7.043,
+      "bytes": 338092,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-describing-words-yellow.wav": {
+      "audioHash": "34b07d3a46a4beab9118c45b427e00f5229533eceba35de0f20668949295926c",
+      "textHash": "8cb7456949286ef9c9ad34653d6ba217fefe51756ed464871ed71759ca953288",
+      "seconds": 5.739,
+      "bytes": 275500,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-describing-words-yellow.wav": {
+      "audioHash": "6926972cc4ed6491ce99c2349259a02686bad9a02ad0105c18cc37ed5fd92c21",
+      "textHash": "08258f832cbb099701a91d358f08f05541a85733b9b1bbbe5a01ff9e5b2cf4d9",
+      "seconds": 3.712,
+      "bytes": 178220,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-describing-words-soft.wav": {
+      "audioHash": "90515df1b387d0d5c6e4b976b19d69c097a1ef3b98b7e33d577c0c812816784c",
+      "textHash": "be0b27a0c8ca635fa65e833bf1d5bffbb2a6884b5fda8764ed41621102f1181b",
+      "seconds": 5.831,
+      "bytes": 279948,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-describing-words-soft.wav": {
+      "audioHash": "5b9d758106aa3f665ef5b6743777335f554359d180d9d79daf23bd2d922a955f",
+      "textHash": "614e276b68e428da67bc5830f4ac91a71e901c582e70cdf4987e95eea32f4dbe",
+      "seconds": 2.595,
+      "bytes": 124620,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-describing-words-small.wav": {
+      "audioHash": "1bbf3eb7160757830e161da0a4790cb59db30fd83aa3ec1855ed755d02f210c1",
+      "textHash": "20e13c41ddfec039008c2114452d48f34b67ece2d54dab8b04d94c227877652a",
+      "seconds": 5.889,
+      "bytes": 282700,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-describing-words-small.wav": {
+      "audioHash": "a2c02f72ba2e64a0fb3e01cf5ef89d779523fa68077386c22e56531b6c819081",
+      "textHash": "c9069a881799220d54106bcf8322c07153e04e990e63d3bccaa7194afdc21833",
+      "seconds": 2.797,
+      "bytes": 134316,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-silent-letters.wav": {
+      "audioHash": "8b63718dbbbbcabab1f6c32915bc852c9742035053a05e8196319e9d42a1caae",
+      "textHash": "5616ce468b1d506048255333a802f2e36ab9dbe1f5641ddcb946e1e43b97e545",
+      "seconds": 7.511,
+      "bytes": 360556,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-silent-letters-knee.wav": {
+      "audioHash": "91a283fa3b6d8b3ba0693dae3bb76db71e7b057e267fcddd09a1cf353411f6af",
+      "textHash": "cd127ed28a29ce1647aad87500e58b74491b90957df34a4231184704d7420cbf",
+      "seconds": 4.55,
+      "bytes": 218444,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-silent-letters-knee.wav": {
+      "audioHash": "464aab437fa8d494983f9c6260088f099a062018f92eb0bdc6fa1904b3245cff",
+      "textHash": "7b7f8dbe874aa5039ed76af6bff2bb66c4fd58231db8dce98b685e6bf871a1d2",
+      "seconds": 4.451,
+      "bytes": 213708,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-silent-letters-write.wav": {
+      "audioHash": "a83738326bf00e519018b82b536100d693f3aadd2e19ef52d589c8c03be4acc6",
+      "textHash": "fe3da2a8f722e41205e7822456c4413194842e61b0e3a25acdd741a77f2cea6b",
+      "seconds": 4.971,
+      "bytes": 238636,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-silent-letters-write.wav": {
+      "audioHash": "b5904e141b6ad1bda7d56dad0f9afe5e9fffc12f5fcf56c562825c9c4e65ed84",
+      "textHash": "132d86bf13831dc4c8bf88e2c306f279082444265fd303b44926fe8f5095cb57",
+      "seconds": 6.199,
+      "bytes": 297610,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-silent-letters-thumb.wav": {
+      "audioHash": "ea97d3d0348e8e66a527c7d0327fdf048ce36ce712e8062a8becae785a6decbc",
+      "textHash": "b15df79e303d836a13abfa745a25dbca79981f008e19c150f019d2d4a2f0b00d",
+      "seconds": 4.86,
+      "bytes": 233324,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-silent-letters-thumb.wav": {
+      "audioHash": "963822fb09b4e5703834a0fe992861861c4c75420b966badefc7172a12419f8c",
+      "textHash": "f06d41b7c74be06aaa0afac30738d7ede01a9984a9948f71a22d285b869553dc",
+      "seconds": 2.489,
+      "bytes": 119500,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-little-grammar.wav": {
+      "audioHash": "c1b02e8873f3b5e89901b7556453e35240e48a409a248be8390d113309963555",
+      "textHash": "eb851312e28e53b455913c8887d09cdd5a3a8475156c325b12a8b8af4518c271",
+      "seconds": 7.565,
+      "bytes": 363146,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-little-grammar-is-are.wav": {
+      "audioHash": "cbe1e9f623b8395e41f8ccb79e0a2a132340f3d1a78c92efd30e40804f0ece56",
+      "textHash": "dcf69964226a844a8138cd1b24a0ade483a460d0f6d12b09aea4265a00fb582d",
+      "seconds": 5.015,
+      "bytes": 240748,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-little-grammar-is-are.wav": {
+      "audioHash": "ba4bd2438ac6c9c7c11ee1133933eddd62e6b09ae1e956f545046e25efcc42fa",
+      "textHash": "f473719e7e9a9a3976d7647fcf486ded8ea51f299af752825a0ffab3253138b6",
+      "seconds": 4.726,
+      "bytes": 226892,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-little-grammar-goes.wav": {
+      "audioHash": "5932066adc75c0120e48476e511bf711cac591ff5899d9fc03929d6d261367c9",
+      "textHash": "91a0c25d36fa53e5c1dffcff9c61868d123e73f7f607637a1959de707c596aed",
+      "seconds": 5.189,
+      "bytes": 249100,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-little-grammar-goes.wav": {
+      "audioHash": "f50cf2dfae365a63d1b5fe2461ce33c1243a34adff87f7f547ab23faeb93f249",
+      "textHash": "cd2e8e30291d489225feee2bc8c5ec271faa76b88248d6317319b732b35707ee",
+      "seconds": 5.891,
+      "bytes": 282796,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-little-grammar-past.wav": {
+      "audioHash": "44f3eeeee35faa6756ce47324eb5fc68a17b3739bcedc9b0c8e323bc84038319",
+      "textHash": "f613ed6b6e1864a3752f202b8ab0aaa291b31aa289212397b756f54f1c3b8333",
+      "seconds": 6.147,
+      "bytes": 295114,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-little-grammar-past.wav": {
+      "audioHash": "ffbc0cfb2a8664cc7e072d2b68503e872d06719d9b4d171ac88ded89deeec190",
+      "textHash": "faa78a875cffed19d61db71b95360d7ebcbef2deb011792edfd5d0ac8afb1aa5",
+      "seconds": 4.353,
+      "bytes": 209004,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-a-and-an.wav": {
+      "audioHash": "6dc320235c870942c5cbbb3c87e1e01693e1716348ea37c5ef4422147f1078e1",
+      "textHash": "5a550be33625aad71a24dd8d13635ecfa1f578a08dfa3b6d45c379ec024c6534",
+      "seconds": 8.502,
+      "bytes": 408140,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-a-and-an-apple.wav": {
+      "audioHash": "d0dce7c477421da2484657f9aa61715ca48b41bb796cf1e99d96c34f3e37ffcf",
+      "textHash": "661071eddfedbdbb57c9fe77105099f885b9541fe7b7c0745686dc9e7da4f7d3",
+      "seconds": 4.246,
+      "bytes": 203850,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-a-and-an-apple.wav": {
+      "audioHash": "463690f3ddeebd2eb4b21aaad508b3a4d3d1bf8860ed762e29810e489643b5b9",
+      "textHash": "b00c3c7d58b078bb7e1355c0953ce5f59d6b31632e9f90dc490b67c2373439a8",
+      "seconds": 3.447,
+      "bytes": 165514,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-a-and-an-banana.wav": {
+      "audioHash": "e029adec0d0b59ace4414cb9c52c21655e8fa1388ce7abb307db14d7d56421ac",
+      "textHash": "f29f33c307958e908f3ad6cf8df40b8e2a8ac1a00044e6a2db42319e6f218ba1",
+      "seconds": 4.358,
+      "bytes": 209228,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-a-and-an-banana.wav": {
+      "audioHash": "b2f2ab5f404149d7d7bb4042c2c8f7941f44e76533d2edec471243f19420597b",
+      "textHash": "63297ba45b4557cef01afc2b5878436d24c206f982f45cfdbd5ede1b7a8c8b9a",
+      "seconds": 3.897,
+      "bytes": 187084,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-a-and-an-hour.wav": {
+      "audioHash": "e7f2f10b7add04176f60dead07e1f8bdb7bfcd2a4456be6b3ddff186d1f57ea7",
+      "textHash": "f66bc7210ab8f748ee6ad302665dec2799a148a1e2fa40b8e9f64d0eb129cbef",
+      "seconds": 4.436,
+      "bytes": 212968,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-a-and-an-hour.wav": {
+      "audioHash": "6c5dc139e5afdb3666be3db33329b2f5e4f0fc318362e0eebb8e866f9dfabc7a",
+      "textHash": "8b4542bfd50be8a6ca131d4c8a4b7acf2ef8b9115cbdd3ba8a553bfe79c38a30",
+      "seconds": 7.931,
+      "bytes": 380716,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-sentence-builders.wav": {
+      "audioHash": "46225ecd6e9ddcde09fd6262588e490df7ddc3c2eaa688b648a1ae8da7f543b1",
+      "textHash": "037ece7fc300359f83103a05feba40f0f4fd0421e9926f3887181267adc0ab2c",
+      "seconds": 8.257,
+      "bytes": 396396,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-sentence-builders-dog.wav": {
+      "audioHash": "1e169e145099172918568091b1e5fa4a79872d606da29939d233c3d9ec4b4815",
+      "textHash": "495dc3f9f357c176963bb46005f4d910ac4119a14cb47e2d0cb25d5bf2143012",
+      "seconds": 2.84,
+      "bytes": 136364,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-sentence-builders-dog.wav": {
+      "audioHash": "d4fa0add3e30e7fe01470be79d720995224dc5b171e117ae517a83ea9a119ba0",
+      "textHash": "f8c37290dadad58a0affbc1dc6b94b41188c1ae023c90cf29612e9f40cd8e7a7",
+      "seconds": 5.316,
+      "bytes": 255210,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-sentence-builders-book.wav": {
+      "audioHash": "ad312ddfa2d727b482271f77495fea6fa8af7f1d91b0de478cb570a72ba07db1",
+      "textHash": "8d5142d5de81c868301c2bffaa23ae67ac36182b9c4afb4c08c7fb5f4df5bb6e",
+      "seconds": 2.755,
+      "bytes": 132268,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-sentence-builders-book.wav": {
+      "audioHash": "d83c1ffd5335785a4f22ce93229123d5b682d7e984627763c0ed37fd80f51c7d",
+      "textHash": "e2321055aacb6d57a9e1f332ef9f3992b6f8efd2d339870f73f8e07c6a7f7fa4",
+      "seconds": 4.824,
+      "bytes": 231596,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-sentence-builders-flowers.wav": {
+      "audioHash": "f4a27c983b28cb8e29eabca132b5450cc842929625bb9c4bca67a3fd4fb0e0e6",
+      "textHash": "e0b61dee69d20f784e7c6cd837a57e9cc1d6e200cf5c879ac0e8582767895bcd",
+      "seconds": 2.935,
+      "bytes": 140938,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-sentence-builders-flowers.wav": {
+      "audioHash": "16f9c28d08d73e10c43814f92bca146ad609b441d85676b2d5dd434631287d02",
+      "textHash": "8faadfe66f072bbe09f987bed7d21197fba7db83fb581c2591d22b302c0698e9",
+      "seconds": 4.076,
+      "bytes": 195692,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-english-words-in-the-world.wav": {
+      "audioHash": "df7acd58c1dfe4868a58831d5f6e142f90dcd669d88187f1deece87d97e738ba",
+      "textHash": "fb17ced714887ba2a7efe49a4b787000026ca6da65c3a26c357719031ac01107",
+      "seconds": 8.961,
+      "bytes": 430188,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-words-in-the-world-turn.wav": {
+      "audioHash": "df47ceac824f8e3b187c5a0db9982862968fe6eae46f36fc52c2a19ab2332c20",
+      "textHash": "d2ecf50b58efffea75292b56dee611a78d3f7aca80dde064fd5c6d7e5b7e672e",
+      "seconds": 8.593,
+      "bytes": 412524,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-words-in-the-world-turn.wav": {
+      "audioHash": "2e7c3b5faec7c8c19853f8fa937600605da537bf1f268612918032adb6d7634d",
+      "textHash": "9ceab47c9606b932a9d2f0daa0cb7801b2f446485b9b74ebe64652a0e86d39c2",
+      "seconds": 4.343,
+      "bytes": 208522,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-words-in-the-world-again.wav": {
+      "audioHash": "9f070f594e43961b415f290f8825ee6723286876bc1381e12de2470eff4031d2",
+      "textHash": "1c455c9a28f26bee92b2d27de66efad765ed95429a3366768f566046929f9b5f",
+      "seconds": 8.101,
+      "bytes": 388904,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-words-in-the-world-again.wav": {
+      "audioHash": "a3597b4c49cf4544588871dca678de62256fc23e424dd922a2274f3aa60b726b",
+      "textHash": "34abfd14aff162ec70b8cc51a445ce9ce381047455465112445aaa5f1ddf6ef4",
+      "seconds": 3.737,
+      "bytes": 179434,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-english-words-in-the-world-thanks.wav": {
+      "audioHash": "207b9a78e19ed2251612355545f4e2436911b39de7af897fb87e14e345270c1a",
+      "textHash": "e07fbd9a9145640823e89953307605012c4af5b67cb9e416421e61d838f4c9ac",
+      "seconds": 8.141,
+      "bytes": 390828,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-english-words-in-the-world-thanks.wav": {
+      "audioHash": "aea20ffc7a44dae997f56f9aa66a07431e61e6c1d65d524e1edb856cf8720834",
+      "textHash": "1b6536025506953e2c494ff1d2cf85578372897bef89c82b8d131e390a031d84",
+      "seconds": 5.335,
+      "bytes": 256108,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-math-shape-hunt.wav": {
+      "audioHash": "f36c784c233a7d199547775ba91c9b23c7a5089683d5726d05a984b43db4dad6",
+      "textHash": "042ec118dbb08954a55290db1120bb849758c8fdaa09801880224daf38196a03",
+      "seconds": 6.827,
+      "bytes": 327724,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-shape-hunt-circle.wav": {
+      "audioHash": "df334562727a1fd60f445220960af40544a8ff04b666f8e4fb365df674b4fefa",
+      "textHash": "064ffac7798e7f9e1a28c9eea73de0f584c65290235abd6a5879cc7804c276ae",
+      "seconds": 5.851,
+      "bytes": 280908,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-shape-hunt-circle.wav": {
+      "audioHash": "c0de514218be622cd4df1bc86af5bf108336c1af2bf9d4037573cddb1b3cb7fc",
+      "textHash": "c5b663041ef5e708ae2f88c40109f23c9898380c4c1bf14b618bcc4b1e776c88",
+      "seconds": 3.137,
+      "bytes": 150636,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-shape-hunt-triangle.wav": {
+      "audioHash": "f46b7d53796b2a6bbd490e84d9e5d8e7e23ae6023ffc3e6927ff3be6ac3cca2f",
+      "textHash": "480e2abf44fe5e03242be202603dea37b0013c637d6056c461de7328d08fdbc9",
+      "seconds": 5.604,
+      "bytes": 269036,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-shape-hunt-triangle.wav": {
+      "audioHash": "8042cd04b94c1d6ddf5a87fa2512711f86140cb471a1aa5db31bc829301f4b24",
+      "textHash": "3a310ebed6fb828da7f6b287d711d2aa23583fb6ce2e84c698df2434612d4249",
+      "seconds": 3.999,
+      "bytes": 192012,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-shape-hunt-square.wav": {
+      "audioHash": "652cb722d3ab74055ed331e90d6eb722be08352e2c6b37698b542c1b7490ea89",
+      "textHash": "7b0c84eb409f44a33018fff979fc07b2b31d072997c028aba2d5e28b6a924691",
+      "seconds": 7.228,
+      "bytes": 346988,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-shape-hunt-square.wav": {
+      "audioHash": "5ecf0c39918745bbbe22d4f3bbab1e0a2209dd37608e640c9ebaa454bfa19878",
+      "textHash": "6737ef6637d019129791a8f311502be83cff45a6137bdf1c752e49fa99a5ca06",
+      "seconds": 4.063,
+      "bytes": 195084,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-math-pattern-play.wav": {
+      "audioHash": "21327197803923e10a426248bb09cf8c01731389fa8f14a21c8e94c34395cb3a",
+      "textHash": "6b56ded1af2ff574382dadfaa7f37679ef13bb57bf6d64d84382d5025b37442d",
+      "seconds": 6.911,
+      "bytes": 331756,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-pattern-play-colors.wav": {
+      "audioHash": "4e6b6b275b08b564a3434e59d388854e884b8f1309910b3fe4c6c9e8a73ce43d",
+      "textHash": "81450f90cab65b4668b3304adb52f9c451a95c78418c4eae1fae9a37e2eb3b7c",
+      "seconds": 5.851,
+      "bytes": 280874,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-pattern-play-colors.wav": {
+      "audioHash": "f0b262d895a5d8cfcee191bb796e574806ad8501f6d11a3b5eaf01c16fe2c9a9",
+      "textHash": "7bbc5221c3a29389cf9fb9e6591b6d4d15604fb10e9683b30d247e9d80008c40",
+      "seconds": 3.947,
+      "bytes": 189484,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-pattern-play-animals.wav": {
+      "audioHash": "28694108ad489b1828c9ddba042e92bf1c9122ec8fec0a12e2ed2e714293a5c8",
+      "textHash": "23657bb7d6af9abda71a79531de3e03654bbbae8993699d27d94d6f52c12076f",
+      "seconds": 5.712,
+      "bytes": 274220,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-pattern-play-animals.wav": {
+      "audioHash": "5cba63e077ef9b31c8ddf2396d879d8c6cefd3c21d2b9e65bc03b188e500aa24",
+      "textHash": "138a8d6f00376e3ed6709bcf0870b0b13afe325e8c9cdd82c7372793ae0ecf1e",
+      "seconds": 4.053,
+      "bytes": 194604,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-pattern-play-double.wav": {
+      "audioHash": "335011ea3e44ee1f349f3b1c6a311a3c6b40d0bce9850b1ad2991cd0d70f62f9",
+      "textHash": "aad364884698c9317ebf02d074fe8d4f3b3d388c9b1ad15858de0ef80d528e1d",
+      "seconds": 6.659,
+      "bytes": 319660,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-pattern-play-double.wav": {
+      "audioHash": "19549099a2eaa822f5364b9910f2be98d9216b1bcd6cd1b04b720acec27282cf",
+      "textHash": "e580106bb9e27f71014396893bc1390b06f5d411d63924556eb07ee4021f3b58",
+      "seconds": 5.002,
+      "bytes": 240140,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-math-more-and-fewer.wav": {
+      "audioHash": "22d854195f01e75d43f76e0da16ec9925e19c40b822bef2db38cc228a78efec7",
+      "textHash": "a5a5a188004602da74a0a26f721e66ae2249f5efe340ddde194180fe55270b36",
+      "seconds": 5.079,
+      "bytes": 243820,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-more-and-fewer-more.wav": {
+      "audioHash": "0f81f93795d538b92072e234c77c6e48fa2e62ae4e2caf43cb40e116b2a711c6",
+      "textHash": "37b4c71b7994e4f24d9c4a96747926ac93c7361187853733e87987e2d03265d0",
+      "seconds": 6.415,
+      "bytes": 307948,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-more-and-fewer-more.wav": {
+      "audioHash": "2f6f7487ab3ba26b7fa43727be9532796d4724b070119495e57c74a355a184f7",
+      "textHash": "de75be61c810e1a2401ccee9aaa4a88d44d6be0d45bf3e0f42b298cd395d64a8",
+      "seconds": 2.072,
+      "bytes": 99500,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-more-and-fewer-fewer.wav": {
+      "audioHash": "0e208e6c54b4717c3bbe058af7d52efa6efdfe6d1f4fa2d1b07bcfce8d49ab47",
+      "textHash": "268987bd97704b3b7c144d23db94ee89101b0b05efc6944ea1b369fd32a42fb4",
+      "seconds": 6.103,
+      "bytes": 292972,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-more-and-fewer-fewer.wav": {
+      "audioHash": "bb9038e3b15e8371c72608116f59b31fa430749273fdb5c836cec956735fbe96",
+      "textHash": "bad16deaea938b8315ea86c10c69862d31c0e55c7684e176257c853a22eeeac8",
+      "seconds": 1.924,
+      "bytes": 92394,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-more-and-fewer-same.wav": {
+      "audioHash": "8bc2e4a4e95c526696457208f291dd585d78c4d546377c30af24a51e86c3d943",
+      "textHash": "82f6b1127defa37fa4f7415f07170e268edb8884a671f2899f0c8c08ea0d2b2e",
+      "seconds": 8.459,
+      "bytes": 406090,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-more-and-fewer-same.wav": {
+      "audioHash": "5789c2912fa1d3907cc8d6db83f4580df91508ba7cf25c1774125ebc34953b75",
+      "textHash": "483e42a4c3eac7cc5346c1dd58e7c355345c72a24d2a1a5086f1e7ca95fb8890",
+      "seconds": 3.415,
+      "bytes": 163948,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-math-first-addition.wav": {
+      "audioHash": "7cf63af606f87381756e675fda6f1975449f13062ef8e0662c9864634c816cfd",
+      "textHash": "19cc8c5b9dc11027ed2143e0495c1712b8889fa6b9496bb03efe583241384c61",
+      "seconds": 6.195,
+      "bytes": 297420,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-first-addition-sum-0.wav": {
+      "audioHash": "1ae1a234a4562d9347fe525d62ccabff0feb6cfd6fd10e76a373cd39b4223e8f",
+      "textHash": "2195d7cddcce47b0da414a5d0baba16fd612878f2373e66add408b57d563ed64",
+      "seconds": 3.953,
+      "bytes": 189772,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-first-addition-sum-0.wav": {
+      "audioHash": "b2c00bbb8f0d6888693a93bf63143259d6f562d76821376e21d9b50eb18b7fb9",
+      "textHash": "4c998ac278d0ffe8a9abeff409eff41d9699124ac331f41d2cde94f8ba4be6f9",
+      "seconds": 4.567,
+      "bytes": 219244,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-first-addition-sum-1.wav": {
+      "audioHash": "3ee62c0bad3a350cf6e3207a5b8b56faea6849ddbb4fcf7de8eaf7cc6f6f07d6",
+      "textHash": "44c6292d15d810d50e594f5ebb63922db7c261d579f958598559c2b05893b34c",
+      "seconds": 3.964,
+      "bytes": 190314,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-first-addition-sum-1.wav": {
+      "audioHash": "4628b320895ddae8cbb4bd933911ea17bbedd8998f28b372ed9919dcebb771fc",
+      "textHash": "d08412c31269438d679930ded2cc10db135cb59c85c352c1d9a4077210cc9a35",
+      "seconds": 4.642,
+      "bytes": 222858,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-first-addition-sum-2.wav": {
+      "audioHash": "242563c54b7999aa9dade3d7d58fdaa34e30d795fe362798b7b7cee0a8336c69",
+      "textHash": "bf0046a61af3b7fdb7c372b143d1c79bea39537bd96aa4981ff4afd5da7de77f",
+      "seconds": 4.022,
+      "bytes": 193100,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-first-addition-sum-2.wav": {
+      "audioHash": "2537f01b38570b0f603a1f5476083562fb10ca9d1d2485417777d3035da3f36b",
+      "textHash": "bc0f34681dc122607f85bce645150396a0728ad4c1d2e217b4fc141ae910e07b",
+      "seconds": 4.898,
+      "bytes": 235146,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-math-first-subtraction.wav": {
+      "audioHash": "a68e0982bc4b03e12462be1f26c2e5f5ed5554d63cd741fddb171341bb41a9d4",
+      "textHash": "1a01c6f0847e87a226d69f167e8e79d9ebb4b7d58002f54a14fa502918f445a3",
+      "seconds": 6.076,
+      "bytes": 291690,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-first-subtraction-sum-0.wav": {
+      "audioHash": "015ad60167d39c8d3e73f98431b4f8f74b8825955a88fa2ac9ee137f6d53de34",
+      "textHash": "272b454032c72375c555baf381614287931ac2c97269a94299110309d2441036",
+      "seconds": 4.157,
+      "bytes": 199596,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-first-subtraction-sum-0.wav": {
+      "audioHash": "d6d7934e7d79186da12decc102b2aa12912995dccf9fec946f142fc9bfbd8d54",
+      "textHash": "19392a6299ae0db660d6eb283f41431baf076ebf54ce1a09b95d6ba4f5418a81",
+      "seconds": 3.681,
+      "bytes": 176716,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-first-subtraction-sum-1.wav": {
+      "audioHash": "7650449c0ed5bdbc2dd664d51d09c0ed18f7c6a0094e291159e23a01a471f724",
+      "textHash": "5ca61a1ece4d6f02b303b1851e3a47f4399717925ecbae6970ed9816154760f2",
+      "seconds": 4.338,
+      "bytes": 208268,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-first-subtraction-sum-1.wav": {
+      "audioHash": "aae5f0342ef125538cc8014bb12dadf27e04fdbf2f9529bb403d05e3b810d813",
+      "textHash": "f037b179782e2fc46237b1ed7a34ad99f3e021fb8084b0ace55802f4b4a20318",
+      "seconds": 4.022,
+      "bytes": 193100,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-first-subtraction-sum-2.wav": {
+      "audioHash": "2d9abb9d9d21a8fae72ed1d1f2d80dedcdf5e539f14612fece4604c26f64fa97",
+      "textHash": "d5cc268a77702b6cac0f4ad76b1410967735b6573f60f130ca0004c210688b73",
+      "seconds": 4.399,
+      "bytes": 211210,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-first-subtraction-sum-2.wav": {
+      "audioHash": "dcce775b2520b4780666fad45a96d5706623a140c1f2f2afd55d9f8290d7f95a",
+      "textHash": "b0e520fa92c52742d4591dcef768fe18a894c72514673bb725bd0332f66a0207",
+      "seconds": 3.703,
+      "bytes": 177802,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-math-growing-patterns.wav": {
+      "audioHash": "cd6710bb2de3d7abea28760a7a4a8172b6ecc430d2a456254a2b8bd17f663b42",
+      "textHash": "45a34d2edd474b143b33be58053ccb72540f29f41589bdef29fee588db2055b3",
+      "seconds": 7.915,
+      "bytes": 379948,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-growing-patterns-twos.wav": {
+      "audioHash": "f9ea6123c8c7a07aa4bb04569104817b748d48d2741d609d1862101449ea396c",
+      "textHash": "c325b72a91e8b559d4db791f750b87336af2635d42e192e4834eeb9fa35b0174",
+      "seconds": 5.951,
+      "bytes": 285708,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-growing-patterns-twos.wav": {
+      "audioHash": "87b80f2ec57ea04294bf917a885604790e02a5a6d41b056902caffd78b6a3926",
+      "textHash": "abdadeb6562efd92cbd327c0151e7c61be613a01d0dd2b6ec3fb1a14e4b21b64",
+      "seconds": 3.308,
+      "bytes": 158828,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-growing-patterns-fives.wav": {
+      "audioHash": "e2a4c6e86a15674df6f1812c252d474696b0b12846b7048f043c1726f3904e3b",
+      "textHash": "2d98816a1b7292af41981fcf284f9df2f5641b855db4d8bd94b1ccd40ae5e07b",
+      "seconds": 7.001,
+      "bytes": 336074,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-growing-patterns-fives.wav": {
+      "audioHash": "30ae9df9fd7e8c1a8636cf05171789a93d89f67218d9c60760c8cbc32d4d5528",
+      "textHash": "de2578ea6a0a70c46c44c7046f3b875c774f68fc3af9c08dd0ceaa407ba54adf",
+      "seconds": 4.285,
+      "bytes": 205738,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-growing-patterns-abc.wav": {
+      "audioHash": "16739384b858efdd88e7ae4f0e1da5f5d8fc4874ca4f3bd7f1b3714c244b70fc",
+      "textHash": "c6ae857eab05fe637c2380279328249d8f2cf98648db5d08e6615c09bce2116f",
+      "seconds": 7.963,
+      "bytes": 382252,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-growing-patterns-abc.wav": {
+      "audioHash": "53031d59d31fb5d7bb2ea7cd50897155f73df084a0a5fd94d064b447161127ed",
+      "textHash": "157330436a03f835bb245cebe1236ffece0156b41d5733bb66178b192b7e56bf",
+      "seconds": 4.891,
+      "bytes": 234828,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-math-number-comparisons.wav": {
+      "audioHash": "483a3ae89034c12fce1672ca78d739239806944555930f602d372fe7df203746",
+      "textHash": "811ceeae67f880167f641b93d4606a79d9d9c202ad677941463a5f81c9ba4fef",
+      "seconds": 6.888,
+      "bytes": 330668,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-number-comparisons-larger.wav": {
+      "audioHash": "8d3af6dfa6f00ef743948d829ae645d5972f06b8c6f5a7ccc1c4f51faa6561d1",
+      "textHash": "4ca73403023cce7b766e342b0db40daa0c0760f024199cc08fc70ada152b9535",
+      "seconds": 6.107,
+      "bytes": 293196,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-number-comparisons-larger.wav": {
+      "audioHash": "1a9fdec94bad3b3c04e4ce90fd24242f0b9d00dce3f69ebf733878bc51aea4fe",
+      "textHash": "3b5b1c425da2806545ac4663f7f8b283c73639bd7b36b4a77945b08fbae59d80",
+      "seconds": 7.307,
+      "bytes": 350796,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-number-comparisons-smaller.wav": {
+      "audioHash": "f35f3a523c2a3ab282fee89ac2be6d0b59852d417bc2fb9f08773ac862f314bc",
+      "textHash": "a117361ed4c8d46d4cf460965e0addce44d22acee6b83220375c9ca839b45055",
+      "seconds": 4.945,
+      "bytes": 237418,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-number-comparisons-smaller.wav": {
+      "audioHash": "59b468b1d4101fa35fdd535c47e76f901f9b48a14ec2e39ce3542933be63c549",
+      "textHash": "98c65fe944ca9d51e0191f115975b5e027fda03c06421016c7797e6e8d54608e",
+      "seconds": 2.362,
+      "bytes": 113420,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-number-comparisons-equal.wav": {
+      "audioHash": "3c4102222a42da6f99cb6c88a9152bcd081ac098ff0d0c3f88abb1ec5f537548",
+      "textHash": "f3807bc8acc92957c38f4eb7810b29bb7357820af3f515a00847604a18be277d",
+      "seconds": 8.407,
+      "bytes": 403564,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-number-comparisons-equal.wav": {
+      "audioHash": "989c8b391c7922be3c55a3c1b4458f94240ec89d1dc49f44176e62f8b930487c",
+      "textHash": "995ebc8fde9767bd0e9e01f286656346337602de7366d11df5848e5a5f0c8d9d",
+      "seconds": 4.642,
+      "bytes": 222858,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-math-adding-to-twenty.wav": {
+      "audioHash": "bb063042c0ba1b65aabe1c1b204348fb5be37dc02472a0cfd489c43d82c55ca0",
+      "textHash": "2e1622a88fdaef2c597b28d1f8ba9210758bec2f2308cd1fae4fdf1d61d478c5",
+      "seconds": 6.538,
+      "bytes": 313868,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-adding-to-twenty-sum-0.wav": {
+      "audioHash": "9e8ee238e8848b731cc52234c16ce50bfcf122e26bece8559cb70327a2879a4f",
+      "textHash": "32c47ad5d74785b57be3eaf691028de28409a1207b65f9deb96ca7f20ae0f53d",
+      "seconds": 4.627,
+      "bytes": 222124,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-adding-to-twenty-sum-0.wav": {
+      "audioHash": "29c97ffc44f85022256df20c138bb3b157edbf946e71b5ee83d38f97e3ac721f",
+      "textHash": "a14c741f2f01364f0634e1d5bb42c9d97f2e962310b6bf58199ed7fd066377d6",
+      "seconds": 4.834,
+      "bytes": 232074,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-adding-to-twenty-sum-1.wav": {
+      "audioHash": "61409b57dad77892a3a77d8970aac70917d34cbd9cd3c1b1fb6dfe46ff1ceb4a",
+      "textHash": "b5fa4b0ca6116e78cbdeea574d655555354c3eabf78d1d4e57ab3df037eace19",
+      "seconds": 4.826,
+      "bytes": 231692,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-adding-to-twenty-sum-1.wav": {
+      "audioHash": "0ac3589c1eb2d3a312ed6f3dffb067f9a37fcd31ed531ed32c5848f0d8ab0eb6",
+      "textHash": "8bf8a2b39b488d8c37969d7cab544bcf19d68f373c0601239c2313760c3818d3",
+      "seconds": 5.335,
+      "bytes": 256108,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-adding-to-twenty-sum-2.wav": {
+      "audioHash": "ac81f33865940c1ad8bd773e75734e9ae5470fe1de97ee2feb9204b9f4128406",
+      "textHash": "b13c41fb6dbbed7f12a26dbbe7ec03966430aa4d35058f09b2012a39f9f9f664",
+      "seconds": 5.239,
+      "bytes": 251530,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-adding-to-twenty-sum-2.wav": {
+      "audioHash": "1ce020bbc20e08d57056efbe234e6feab669d86d1b4f2b0f4d37aaefded4ec97",
+      "textHash": "1e598757c9c6073f50680e0a346dfe3ece5c007578068ca8e913e762fd1e5273",
+      "seconds": 5.868,
+      "bytes": 281708,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-math-subtracting-to-twenty.wav": {
+      "audioHash": "c693febb42eaa1b51101862461b945f5f10b2478a7d3559e653b025fed3c1d78",
+      "textHash": "0d2ce0de9db55882103350c537fae5293e83eb456c7469c223ccfd0d29b377c3",
+      "seconds": 6.086,
+      "bytes": 292172,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-subtracting-to-twenty-sum-0.wav": {
+      "audioHash": "04b90a08f64781903baa4fb7ff09049fb03371eb238448a7f3e67fec605f63f9",
+      "textHash": "109d4283d0f5483bd5678d61e5781768ddb1990fec3773a41c97bea1092afa08",
+      "seconds": 4.107,
+      "bytes": 197196,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-subtracting-to-twenty-sum-0.wav": {
+      "audioHash": "5ba0aa9a0b76f4fc3b4be939d03fa9bc528ca83ebe67817a2399c9c0d5abf007",
+      "textHash": "86fe3dda12ec1246661a610e3244cb80132f08b3688bcb51dad6e55e9f242b7f",
+      "seconds": 3.863,
+      "bytes": 185452,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-subtracting-to-twenty-sum-1.wav": {
+      "audioHash": "c4e5c8155652a8c9e5e5d5f3c92d7226f813c20d76f66914348cdaaff8b322ab",
+      "textHash": "e565a75a9c748ccb9959f5994d1b8c5208827584980c849284df760a4ad0f4c9",
+      "seconds": 4.851,
+      "bytes": 232908,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-subtracting-to-twenty-sum-1.wav": {
+      "audioHash": "b888603d7b026c078466f0b342b74c954d14cc3823138853af74c6a0c3099308",
+      "textHash": "f4a135ac041ef9a6498df48003556bcf55a8456ec3f5d1c223bbe0c9d7de2648",
+      "seconds": 4.055,
+      "bytes": 194668,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-subtracting-to-twenty-sum-2.wav": {
+      "audioHash": "3228c4c1a165b68ade1aa8f83b3988ac868000b198a62e7b9f81fe7f0ed04d58",
+      "textHash": "47c8afd90e9ac3f632f2653ecf790bfb5836e75ee2d4d7ef4668b93cdb402b4c",
+      "seconds": 4.827,
+      "bytes": 231754,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-subtracting-to-twenty-sum-2.wav": {
+      "audioHash": "f4dfe557d08c29518030992f14e9dd4af1886596aaca2f1af8c15d82962c735b",
+      "textHash": "048cbe1f14366b3906ba67fc7566d7307336375d9ee702447b228ed4dc604c4e",
+      "seconds": 4.609,
+      "bytes": 221292,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-math-shape-clues.wav": {
+      "audioHash": "098a8371f0922e0021198189e1d6cf8ce89b737eceb22829c6069b9c40d1c88e",
+      "textHash": "1680de146e07e8df17d9ea8f6f07904f29e36f048cbb8a20407554d0c89c7fe6",
+      "seconds": 7.615,
+      "bytes": 365548,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-shape-clues-rectangle.wav": {
+      "audioHash": "ed7dbe494fadf36d064891697c78cf203c3cc9b837d4ffc3fa2e90ac312140c6",
+      "textHash": "21710f2fabc2b2e9c19dd930faf495f7e3b9aceac7ea8e247cbad35caa6a7411",
+      "seconds": 4.907,
+      "bytes": 235564,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-shape-clues-rectangle.wav": {
+      "audioHash": "f50b3b3b0919537bd291b3b52352c83dc9cf842d4218ddb90632d062dc980fc6",
+      "textHash": "d759c4623b833703ae56d9ed5d9e0270445b978f4576e57a4f5b69288141a349",
+      "seconds": 2.765,
+      "bytes": 132746,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-shape-clues-triangle.wav": {
+      "audioHash": "34eaadf3362bd0a2bbeba4a0c93b68a5eb13bf0f0cc58aa68dcd9ea5a1801074",
+      "textHash": "8b35a546fe6f98d362ec0981b2b555d0b9edd0bd7fcf39fbb15804a45ee031d9",
+      "seconds": 4.126,
+      "bytes": 198090,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-shape-clues-triangle.wav": {
+      "audioHash": "40918663c19a6fde70bea2fa7423cd72ec5c417e3c02d354b83dee3427da147b",
+      "textHash": "ecb045bd578d83e53749d2a4db52d85e22f9a8238b7839cdbd27f0ab37b13245",
+      "seconds": 3.711,
+      "bytes": 178156,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/learn-math-shape-clues-square.wav": {
+      "audioHash": "de0a0dc0a51eb8cc408066ae7784d634530f095146c6670917c60c8a4f4608b8",
+      "textHash": "c19f33a8b066e385536497fbd16a6d3aa99307284aeaa12a7aa7102e286db4c3",
+      "seconds": 8.364,
+      "bytes": 401516,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-math-shape-clues-square.wav": {
+      "audioHash": "ca866dcf18c404b3653733f3ff14b1f2e61c6367305cd83b2da023b4e45ef62c",
+      "textHash": "57288ba7f42af5cc32b3cd8f97f0755b04ddb91fdcbb235d53f3c652c7c843d2",
+      "seconds": 4.447,
+      "bytes": 213516,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-story-sunny-rainy-walk.wav": {
+      "audioHash": "16ec71b3537f6f26acb5da2e15055cd48bd7ce89baeb10c8a52044b5a8d0639a",
+      "textHash": "ebb10a36062d02e312191b0ad7503f310db7e02e9285d1c9ceceaab054e3d727",
+      "seconds": 7.616,
+      "bytes": 365612,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-sunny-rainy-walk-0.wav": {
+      "audioHash": "7694d1afbd9936bab034f6f7931738f4efd11cfd415395aaae4a4f2a37c5e661",
+      "textHash": "fb0340ee89b4e8537fe6625797a5c69254c8e9c1e072b71b269f61a4771f38c0",
+      "seconds": 7.977,
+      "bytes": 382956,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-sunny-rainy-walk-0.wav": {
+      "audioHash": "ffa338becb11feba9de30d864811435842dd4f4b09f683f723f2ae84da6d285d",
+      "textHash": "9624dd395c9f08d98f23e3763d9c3b1fecbd8fb9f0c3b3e1ab5fd55a90905bec",
+      "seconds": 3.685,
+      "bytes": 176940,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-sunny-rainy-walk-0.wav": {
+      "audioHash": "cb65c87bd96f3447e7c533450bc531c6acd20313c39ad74d394f5e4086f421ca",
+      "textHash": "61dbb8aab0ca42123d6687cc0c79b805d50088cfee35b8dd0e8d0ea892ac7ed7",
+      "seconds": 2.627,
+      "bytes": 126124,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-sunny-rainy-walk-1.wav": {
+      "audioHash": "e562309a83fda7722bcc1f6c5db1ed042c88e62662175a5d6d483891c5e7d80f",
+      "textHash": "7ecbfe6085dd6a75ac69b670e1ab73c7fc06e6edcfffab7e596a6241163b8cb6",
+      "seconds": 8.809,
+      "bytes": 422892,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-sunny-rainy-walk-1.wav": {
+      "audioHash": "64e224df128ca98e9eb7bebe9d21cc1b23b9f3ff1096ea13c31272184f77ed6f",
+      "textHash": "6d5a85b67a3b2ff016279b1b9d91e45eaf9657478eb53b889a320dc2bae47926",
+      "seconds": 3.707,
+      "bytes": 177964,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-sunny-rainy-walk-1.wav": {
+      "audioHash": "e60adac502bd02022351614bf5f86d07695d58f552659f0426266bd7d2675963",
+      "textHash": "e8000cd087993df94d53c65324b694ea5f503ffc1a461d357ab420f88616a13a",
+      "seconds": 2.264,
+      "bytes": 108716,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-sunny-rainy-walk-2.wav": {
+      "audioHash": "2f853ef0b646869454b261b137d9cf793526c05d305b6e0830e8640a3c29cca2",
+      "textHash": "46ba8ac1ca6de5e2d978d3e6376fdb1962b8eef1148edf7583e797b4eb494b7b",
+      "seconds": 10.251,
+      "bytes": 492104,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-sunny-rainy-walk-2.wav": {
+      "audioHash": "bea059c145f70da603852d208ea8aa1d6435c14f01d7a67ab477abd6e4695a7c",
+      "textHash": "10ce06a5445eb47726991ee6162488af12d6bc423eba23fb9a85b9cf3e35b74f",
+      "seconds": 4.16,
+      "bytes": 199724,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-sunny-rainy-walk-2.wav": {
+      "audioHash": "dec675b49d78e4c0bb0b9c2faf4307b3cee9ec72f2fe02aea581be8bd4bd24aa",
+      "textHash": "71063419af817d15b66f2e513b2c6ac3addd13d06faab85a4363e0859881abdf",
+      "seconds": 2.628,
+      "bytes": 126186,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-story-missing-paintbrush.wav": {
+      "audioHash": "e0019ad84bd733db0527cedab961b7cd5fea255792e4d326adb4d8f5ae30f71c",
+      "textHash": "22edce8204152fa9d67f593c1172abdeeffe2ca8ef28b0cc069a4a474062a639",
+      "seconds": 8.117,
+      "bytes": 389644,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-missing-paintbrush-0.wav": {
+      "audioHash": "c8f3d58bdc8f3526721360093a57025c05c8e0c9413673a1f1904070503f44cd",
+      "textHash": "a4e584f0157c3f5a91c657a547e493d9f300d2bd4e6082d95f97b339d9ee8551",
+      "seconds": 10.229,
+      "bytes": 491018,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-missing-paintbrush-0.wav": {
+      "audioHash": "8b1dceeaeda495697740897d2c30205bc652ad29db47d07be39478c34a93617e",
+      "textHash": "9567eabbc72d0f29b2de6f4dd776af46cdb276365304093d7c1fb637b62eeeaa",
+      "seconds": 4.786,
+      "bytes": 229772,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-missing-paintbrush-0.wav": {
+      "audioHash": "90196b97b79c0fe39bf75ecf7ece536e7bd4ba4f0ee9d7ae045ffb0fcfa27a11",
+      "textHash": "98e84cf17d3783ab8d895a9190087b30fa42bc3a98f60598c23ea63999dda40a",
+      "seconds": 2.883,
+      "bytes": 138412,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-missing-paintbrush-1.wav": {
+      "audioHash": "61f235012f8f04f4df3c98bdae387c7841a31899029f5c5277409ab6886a734d",
+      "textHash": "280d2f5a1f6ea344ebd2abb57aeedb64a1f59bda267b177439f000dcc46ecb47",
+      "seconds": 10.901,
+      "bytes": 523308,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-missing-paintbrush-1.wav": {
+      "audioHash": "0faa38c0a249d65f2c885a65a43f4677e512111bb3e08f8c64b976ba856261de",
+      "textHash": "e1f518331f7a7db6a5676f27379e7c425cac278d1fb133344e6fd8a7621530cd",
+      "seconds": 8.674,
+      "bytes": 416394,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-missing-paintbrush-1.wav": {
+      "audioHash": "5cded6982bf0786c5b739cd36b59acae3fb49c2fa39f41b0c94f3282aedf3d02",
+      "textHash": "bc0a5f09f4298f00f1e63dd42f2cbc86c10bc946c90b6b99ace9efe679eb251c",
+      "seconds": 4.235,
+      "bytes": 203340,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-missing-paintbrush-2.wav": {
+      "audioHash": "d55886201c7b7fc766d58fd053e5d4c29ed9d5cdc1565df7951e9b9deb6e35b3",
+      "textHash": "ccc43558c3e8498e751a114dde8851ec8c3a122bb6b7ea1a0110adfd743a082d",
+      "seconds": 11.637,
+      "bytes": 558604,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-missing-paintbrush-2.wav": {
+      "audioHash": "d2846dd6fbb7d332a0c5a4d749756167df0c036c37905b6eeab312e3a7d4ee91",
+      "textHash": "d0836c07db9edcdfe9a7f6e8a48897c6c9767fe7f1f6cd60b3657da3feabff70",
+      "seconds": 5.949,
+      "bytes": 285612,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-missing-paintbrush-2.wav": {
+      "audioHash": "b3207a3b7fbc0951d9d7b716d875514a0606e62dae8f473beb08d752a13b5a75",
+      "textHash": "33cf1483d6244fef814d0e3b137851973c142b2fdc1cef281b4ee014b580f21a",
+      "seconds": 3.652,
+      "bytes": 175338,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-story-bridge-of-ideas.wav": {
+      "audioHash": "38367185700ffc57b6b017dbf9ed18d6c0de10d9ae74d10d1ebf63e027ece0ab",
+      "textHash": "7427b33f79b6dc98913143f473b4ccc05a823c7313b2aa5c4db94f1c6350f8d5",
+      "seconds": 8.161,
+      "bytes": 391756,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-bridge-of-ideas-0.wav": {
+      "audioHash": "6ce6bf71d0e25b98f32d2882934311bf2b3fb42cb4dc8c0ef20261bd9f04555c",
+      "textHash": "7a13dc5e698a6f74a21476352bc0d9f434fc4efcdc065918a2932d5355b45acf",
+      "seconds": 13.163,
+      "bytes": 631852,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-bridge-of-ideas-0.wav": {
+      "audioHash": "f8b4af76a9efd4732dee38c535772818a193abcda6a0b809d4b50791497db9aa",
+      "textHash": "e3bdbbfacc4fde146e2ecdaa5611e989fb8e6eded830f630ef60e935031036da",
+      "seconds": 9.004,
+      "bytes": 432236,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-bridge-of-ideas-0.wav": {
+      "audioHash": "892f2738f8a7c533758c12e728f4128d73e38e3dd30ebd6b9b07e93e23b383b1",
+      "textHash": "98c895b177ae1be250b8c51a3ce94c2dacf0177a7c3ed677c51a24fee8d461d3",
+      "seconds": 5.238,
+      "bytes": 251468,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-bridge-of-ideas-1.wav": {
+      "audioHash": "408bb3bce5b6c19882f4e6173d61708d2ac7e27bce21fdf843efb9c815c55501",
+      "textHash": "b2c7004e9c67c2f00c7bddeb440ad9d4904b89f88e2bb9ff3d4e0c559945d60b",
+      "seconds": 12.787,
+      "bytes": 613834,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-bridge-of-ideas-1.wav": {
+      "audioHash": "1c020773ae2d93ea705d118331e834443e3347d89f2c97c29a9f8f621fb28f24",
+      "textHash": "9409e49856351b306e4a870ac2c47dfee96b71c9184908d518053ba60c50aeb6",
+      "seconds": 8.764,
+      "bytes": 420714,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-bridge-of-ideas-1.wav": {
+      "audioHash": "3c0f04928f534a25f7fb60b7b97990a0fc8baee523c61ae07779f6f76e7296fe",
+      "textHash": "87d991824fc7fa8b1a6b990b515632a6df3117ae980b043f720f04f0e36f62ad",
+      "seconds": 4.065,
+      "bytes": 195148,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-bridge-of-ideas-2.wav": {
+      "audioHash": "44c01120e88717ceb6a6b81a5f1130e95947a4f23b33592f0b3e54104b15047d",
+      "textHash": "87f0504676acb14c8b375cc4f1b089fbc1d12e6b5c88731f13b2e1f52f31e71b",
+      "seconds": 12.781,
+      "bytes": 613548,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-bridge-of-ideas-2.wav": {
+      "audioHash": "567c50e33292cd1b31cd3dd89e062cb50c4aa80cb1dd36dc1dbaedcd2304f175",
+      "textHash": "c8f1dfcd59aee86b9de2b94feefae02a0b8128f7edc617b4e89156c4b3ccd40f",
+      "seconds": 9.068,
+      "bytes": 435308,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-bridge-of-ideas-2.wav": {
+      "audioHash": "6ff1a648f78eb56ec3e5d790f2efd492170caa3600bf4f15f0f9d4f35df324b3",
+      "textHash": "04a4caf768636ae71a0569d3e43c2502621bfbb20317b4037930d86107b157b5",
+      "seconds": 3.543,
+      "bytes": 170092,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-bridge-of-ideas-3.wav": {
+      "audioHash": "284820b38cf958d6caa2493e1de7ca53ef1c752d4c88ded8db9b7990424036cb",
+      "textHash": "2a5ddfa0cbc0acd9e78ed3d895070de98bcd14c1ce65926c0924a04b3a207619",
+      "seconds": 15.892,
+      "bytes": 762860,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-bridge-of-ideas-3.wav": {
+      "audioHash": "06a4ef113eb63b6a99b041438fbaa8befd8e4de8b2b4cee612c20b895d64e25e",
+      "textHash": "c547685ea9ec674049e4b63d851256aec4a84f603ee14f32bb26d1c56a3e415d",
+      "seconds": 11.072,
+      "bytes": 531500,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-bridge-of-ideas-3.wav": {
+      "audioHash": "1cdb578d526f2d156497fe100894f21260293da5ae91359941d3e97fb4254fd9",
+      "textHash": "3ecd75a3e449f769c5e7690d2aa26071865c93f8e85261f6823e8381937b8bbf",
+      "seconds": 4.972,
+      "bytes": 238700,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/intro-story-library-clues.wav": {
+      "audioHash": "d68ef3f720749184c2ca44060ca256ec31e268511cf259f7fbb869ca099beb8c",
+      "textHash": "6df43a866d92820b66c91aead5bad3a3fa073603bff8a8496de703f96da5060b",
+      "seconds": 9.141,
+      "bytes": 438796,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-library-clues-0.wav": {
+      "audioHash": "49474b0fbec05af753e9c49f0346837ab8684862427598286adc0ee299db7a14",
+      "textHash": "76698959d8d52d82e5687f0059a174a2fae40b99c2bdff99f26ea77055c9427b",
+      "seconds": 14.217,
+      "bytes": 682476,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-library-clues-0.wav": {
+      "audioHash": "cd4c3d0f40033111e90d7a9db53bc323c4d5a345fb4cc3440188fade4f3f4794",
+      "textHash": "81fa4fa8a47f42a34801c3d16659a0930ca5b2214b7a6808edd2199a03bee5ab",
+      "seconds": 6.06,
+      "bytes": 290922,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-library-clues-0.wav": {
+      "audioHash": "cf115e5fe2a70d023d1cd7a282e72124664e85e28ce1101ef729e62883d02d0e",
+      "textHash": "acb388bdde8d9a40735111558fb048c760773209d0b06fd1f24faac85305155e",
+      "seconds": 4.588,
+      "bytes": 220268,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-library-clues-1.wav": {
+      "audioHash": "00552d2f14eb5fe5a62dce7b364d46ca07a2fd8b1dd9e128ef0dea13e22c558c",
+      "textHash": "2e412527179c74a4d97be186c519f0267acd1c503a7cab3e61b97491ac1dca32",
+      "seconds": 14.987,
+      "bytes": 719404,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-library-clues-1.wav": {
+      "audioHash": "3d6f8833eaac31e5dd21e8a7a5819e501737d8a707330bd7246c718bdaf22f98",
+      "textHash": "df171e1acbaca0ed15266a660b9b02bb074a177176951039f4cc7268290b8f2d",
+      "seconds": 7.349,
+      "bytes": 352780,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-library-clues-1.wav": {
+      "audioHash": "f9bf5f79cf05e8b501212f0992757c1a938087bf87614391fba5213d34730534",
+      "textHash": "b68a5fd10b77de7559e18d18a20992bca1d0947643e377a0a0f264ebee97bcda",
+      "seconds": 3.82,
+      "bytes": 183404,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/read-story-library-clues-2.wav": {
+      "audioHash": "990c76eccd685e677fd30fce5366a94d82abc5c30785d21e67b5ef57bec2ebf6",
+      "textHash": "964afd64f7cc3c3cb0dcc89fa945bf0e83189e11de74977b4a60324dfbf9a97e",
+      "seconds": 12.247,
+      "bytes": 587884,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ask-story-library-clues-2.wav": {
+      "audioHash": "8d5ad44da3d08b6e5a3d0c72f83c238a61f7ddf3ee8d2cb7447d9618e6beba4e",
+      "textHash": "cf263f5fda8cac5525c991c259bb5244c986d2eb7d1cded9f037ef19926faa42",
+      "seconds": 9.207,
+      "bytes": 441994,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/explain-story-library-clues-2.wav": {
+      "audioHash": "ac963dbf7e2a6665b236ebf93190d65f10e7d53c7bacbe9ca47eea124b158a45",
+      "textHash": "f796f3601ecd79563bebdf96d8d78b22bdc2696dbcd87c6e9aa8ed5a42d28c95",
+      "seconds": 3.81,
+      "bytes": 182922,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    }
+  },
+  "auditionOnly": false,
+  "totalSeconds": 3117.023,
+  "generationSeconds": 1728.203
+}

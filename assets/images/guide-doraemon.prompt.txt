@@ -1,0 +1,8 @@
+Built-in ImageGen. Transparent background. Project asset: guide-doraemon.png
+
+Use case: stylized-concept
+Asset type: transparent selectable character guide for a private children's educational app.
+Primary request: Doraemon, the recognizable friendly round blue robotic cat with a white face and belly, bright red round nose, small golden bell on red collar, wide friendly smile, white rounded paws and belly pocket, standing and raising one rounded hand to wave hello.
+Style/medium: polished soft 3D clay-style illustration, matte tactile surface, rounded forms, gentle studio lighting, premium children's app art. Cheerful and reassuring.
+Composition/framing: centered full body including both feet, fills 80% of square canvas, clean silhouette and transparent margins, character alone.
+Constraints: actual transparent background; no gadgets, no other objects, no backdrop, no lettering, logos or watermarks; suitable for ages 2–9.

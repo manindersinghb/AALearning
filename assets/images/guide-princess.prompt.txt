@@ -1,0 +1,9 @@
+Built-in ImageGen. Transparent background. Project asset: guide-princess.png
+
+Use case: stylized-concept
+Asset type: transparent selectable princess guide for a private children's educational app.
+Primary request: Princess Luna, an original friendly storybook princess with warm brown skin, big kind eyes, curly dark brown hair, a tiny gold crown, a modest lavender and peach full-length dress, small shoes, one hand waving hello. Child-friendly fairy-tale character, no resemblance to a real person.
+Style/medium: exquisite soft 3D clay-style illustration, matte tactile textures, rounded shapes, gentle studio lighting, modern premium preschool app art. Same soft visual world as a butter-yellow clay star mascot.
+Composition/framing: centered full body visible, uncropped crown and shoes, fills 80% of square canvas, character alone.
+Color palette: pastel lavender, peach, butter gold, mint detail.
+Constraints: genuine transparent background; no text, logos, watermark, backdrop or other objects; warm and welcoming, appropriate for ages 2–9.

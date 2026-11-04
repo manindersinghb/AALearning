@@ -1,0 +1,82 @@
+{
+  "provider": "kokoro-local",
+  "model": "Kokoro-82M-v1.0-onnx",
+  "locale": "en-US",
+  "voices": {
+    "us-male": "am_fenrir",
+    "us-female": "af_heart"
+  },
+  "speed": 0.94,
+  "modelChecksums": {
+    "kokoro-v1.0.onnx": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "createdAt": "2026-10-29T22:00:10Z",
+  "files": {
+    "us-male/apple.wav": {
+      "audioHash": "80a27ae9610e4e25a0d59f89a44e55d4e34ab67e725bd92dda9e61dc0f681f56",
+      "textHash": "f223faa96f22916294922b171a2696d868fd1f9129302eb41a45b2a2ea2ebbfd",
+      "seconds": 1.01,
+      "bytes": 48524,
+      "voice": "am_fenrir",
+      "sampleRate": 24000
+    },
+    "us-male/hello.wav": {
+      "audioHash": "fd37fbe96c37ce8c0c4308ffff3327510867f2593815d28da232f6c93f30e92a",
+      "textHash": "3d662ccecdf8f87dc181733f4835f677332560dae2f47d7dbac5060ebb3a39df",
+      "seconds": 1.3,
+      "bytes": 62444,
+      "voice": "am_fenrir",
+      "sampleRate": 24000
+    },
+    "us-male/use-apple.wav": {
+      "audioHash": "1666feb43b82ca229c4e7c10a1eef24f0bc746aa0aa06e8b7d868eb977ea4d20",
+      "textHash": "7fc26f2040027b7b9fe85ecafc422b4daf8c772ca489550fe10054e0c0359e58",
+      "seconds": 4.399,
+      "bytes": 211210,
+      "voice": "am_fenrir",
+      "sampleRate": 24000
+    },
+    "us-male/story-0.wav": {
+      "audioHash": "1deca44a4fcf9c4b20ceb6137fb7768bf07eb3e055dcc8c1d8265eb8b24dddae",
+      "textHash": "2facc6c863b1f0ffbdd6e9c3beb3e3ea6a7d4626ee0e023613e0f24692e5d27d",
+      "seconds": 7.021,
+      "bytes": 337036,
+      "voice": "am_fenrir",
+      "sampleRate": 24000
+    },
+    "us-female/apple.wav": {
+      "audioHash": "7b904c437f2b5294e629ea3aa3b80383a349ea203fa5b17570002eabc70dd755",
+      "textHash": "f223faa96f22916294922b171a2696d868fd1f9129302eb41a45b2a2ea2ebbfd",
+      "seconds": 1.119,
+      "bytes": 53740,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/hello.wav": {
+      "audioHash": "de40b81c9d7967101e619e8e0c6712c4ba8414563a32dc0eb88cb8b9eeb992fe",
+      "textHash": "3d662ccecdf8f87dc181733f4835f677332560dae2f47d7dbac5060ebb3a39df",
+      "seconds": 1.396,
+      "bytes": 67052,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-apple.wav": {
+      "audioHash": "6784039a1fd8a58bc05678fed427a631465636804abf21e49bf1f75c0cb33cd0",
+      "textHash": "7fc26f2040027b7b9fe85ecafc422b4daf8c772ca489550fe10054e0c0359e58",
+      "seconds": 4.525,
+      "bytes": 217228,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-0.wav": {
+      "audioHash": "36321c03d17e1d03a1649c3e320628ddc33c963e98d6667bd8c512e38705c7b5",
+      "textHash": "2facc6c863b1f0ffbdd6e9c3beb3e3ea6a7d4626ee0e023613e0f24692e5d27d",
+      "seconds": 6.885,
+      "bytes": 330538,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    }
+  },
+  "auditionOnly": true
+}

@@ -1,0 +1,19 @@
+# AA Learning workspace rules
+
+- The sole project write boundary is this checkout: `D:\Maninder\ManiWealthEngine\GPT\Projects\AALearning\AALearningApp`.
+- Keep source, assets, dependencies, package caches, temporary files, logs and build output inside this checkout. Minimum read-only access to installed runtimes and system files is permitted.
+- Do not install global packages, write sibling projects, expand permissions, push GitHub changes, register a hosted Site, deploy, or change a live Supabase project without the user's applicable authorization.
+- Use the project runner for builds and preview commands. Validate resolved paths and reject `..`, symbolic-link and junction escapes for project-managed writes.
+- Written rules and project scripts are defense in depth, not an operating-system security boundary. Respect the active sandbox; do not claim these rules restrict all computer access.
+- Android is primary; share the React Native/Expo codebase with a local web preview. Use TypeScript, bundled content, SQLite on native and IndexedDB on web.
+- On 4 November 2026 the user deferred physical-device testing and asked to keep adding features and testing in the browser. Continue the local browser workflow; device validation remains a later release checkpoint and must not block feature development.
+- Children use local profiles, with no ads, purchases, social feeds, open browsing, public uploads or unrestricted AI. Obtain parent consent before requesting microphone permission. Recordings remain local and can be deleted.
+- Provide General American English references without judging a child's home accent. Never invent speech recognition or accent scores.
+- The selected narration backend is free local Kokoro, generated during development and bundled as audio. Keep model weights, Python environments and caches under `.cache/tts/`; do not ship those weights in the app. Hosted speech generation is optional, and a provider account is not required for the selected local route.
+- After comparing samples, the user selected Michael (`am_michael`, male) and Heart (`af_heart`, female), speed `0.82`, active pack `kokoro-334d8d91cff9ea14`. Keep these as the default delivery settings while continuing development. This acceptance covers the overall sound; individual-word pronunciation and real-device behavior still need review.
+- Support the user's requested selectable guides (Labrador, Paw Patrol, princess, Doraemon and K-pop) as well as the original Pip star. Save the choice per child. Use natural General American English narration: male voices for male guides, female voices for female guides, with explicit defaults for original characters. Generate reviewed reference audio during development and bundle it for offline playback. Do not clone franchise actors or performers. Teach age-appropriate grammar, pronunciation and when/how to use words. Use accessible controls, gentle scripted feedback, short sessions and reduced-motion support. Do not add pressure-based streaks.
+- The six-priority browser expansion is implemented: three age paths, 30 added lessons, expanded English/math/stories/revision, parent plans/summaries/notes and complete guide artwork/reactions. State schema 3 migrates older local data. See docs/FEATURE_ROADMAP.md and docs/VERIFICATION.md for scope and verification limits.
+- Read `docs/PROJECT_REQUIREMENTS.md` and `docs/IMPLEMENTATION_PLAN.md` when extending the app. The user's latest instructions take priority over older planning material.
+
+
+- On 4 November 2026 the user authorized v1.0.0, pushing main to https://github.com/manindersinghb/AALearning.git and Vercel deployment. Preserve remote history and visibility; do not force-push or move an existing release tag. Confirm the Vercel destination from connected access or the user. This does not authorize live Supabase changes. Web output is dist/web; only publish that directory.

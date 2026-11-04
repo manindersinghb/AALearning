@@ -1,0 +1,14 @@
+{
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "locale": "en-US",
+  "outputFormat": "mp3_44100_128",
+  "voiceIdEnvironment": {
+    "us-male": "ELEVENLABS_VOICE_MALE_ID",
+    "us-female": "ELEVENLABS_VOICE_FEMALE_ID"
+  },
+  "voiceSettings": { "speed": 0.95 },
+  "auditionKeys": ["apple", "hello", "use-apple", "story-0"],
+  "pronunciationDictionaryLocators": [],
+  "deliveryBrief": "Natural, warm General American English. Friendly adult learning companion for ages 2–9. Clear complete words, natural sentence stress, unhurried pauses. Avoid exaggerated cartoon pitches, whispering, filler words, music and sound effects. Use an American English educational/narration voice for each gender; audition before choosing final IDs."
+}

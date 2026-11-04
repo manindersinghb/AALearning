@@ -1,0 +1,60 @@
+{
+  "name": "aa-learning",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "24.x" },
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "node scripts/run.mjs start",
+    "web": "node scripts/run.mjs web",
+    "phone": "node scripts/run.mjs phone",
+    "voices:local": "node scripts/run-local-tts.mjs",
+    "curriculum:sync": "node --experimental-strip-types scripts/sync-curriculum.mjs",
+    "android": "node scripts/run.mjs android",
+    "build:web": "node scripts/run.mjs build",
+    "build:android": "node scripts/run.mjs buildAndroid",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --runInBand",
+    "guardrails": "node scripts/check-boundary.mjs",
+    "release:check": "node scripts/verify-web-release.mjs"
+  },
+  "dependencies": {
+    "expo": "~58.0.21",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-web": "~0.21.4",
+    "expo-router": "~58.0.28",
+    "expo-linking": "~58.0.15",
+    "expo-constants": "~58.0.14",
+    "expo-status-bar": "~58.0.4",
+    "expo-font": "~58.0.11",
+    "expo-audio": "~58.0.0",
+    "expo-sqlite": "~58.0.0",
+    "expo-speech": "~58.0.0",
+    "expo-file-system": "~58.0.0",
+    "expo-crypto": "~58.0.0",
+    "expo-linear-gradient": "~58.0.0",
+    "react-native-safe-area-context": "~5.10.1",
+    "react-native-screens": "~4.30.0",
+    "react-native-reanimated": "4.7.1",
+    "react-native-worklets": "0.13.0",
+    "react-native-svg": "15.16.0",
+    "@expo-google-fonts/nunito": "^0.4.0"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "@types/react": "~19.3.0",
+    "jest": "^30.5.2",
+    "jest-expo": "~58.0.0",
+    "@types/jest": "^30.0.0",
+    "@testing-library/react-native": "^14.1.0",
+    "test-renderer": "^1.0.0",
+    "react-test-renderer": "19.3.0"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "testMatch": ["**/__tests__/**/*.test.ts?(x)"],
+    "cacheDirectory": "<rootDir>/.cache/jest"
+  }
+}

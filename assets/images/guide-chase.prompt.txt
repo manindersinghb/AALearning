@@ -1,0 +1,11 @@
+Built-in ImageGen. Transparent background. Project asset: guide-chase.png
+Generated 4 November 2026 for the AA Learning character selection and guide UI.
+
+Use case: stylized-concept
+Asset type: transparent selectable Chase learning guide for the AA Learning children's app.
+Primary request: Chase, the friendly German shepherd puppy from PAW Patrol, as a warm, reassuring learning companion wearing his familiar blue rescue/police vest and blue cap. Cheerful kind brown eyes, black nose, tan-and-brown fur, ears visible, a soft open smile, sitting upright and lifting one front paw in a gentle hello wave. His other front paw, hind paws and tail are fully visible.
+Style/medium: polished soft 3D clay-style children's illustration, rounded proportions, matte tactile materials, delicately textured fur, subtle warm studio shading. Match the welcoming premium preschool illustration world of a golden Labrador puppy wearing a mint bandana and a storybook princess in lavender.
+Composition/framing: one character alone, centered full body on a square canvas, fills about 80 percent of the canvas with generous transparent margins. Uncropped cap, ears, raised paw, feet and tail. Clean silhouette that remains legible as a small guide icon.
+Lighting/mood: soft, calm, friendly and welcoming, suitable for children ages 2–9.
+Color palette: warm tan and chocolate brown fur, muted royal-blue cap and vest, small gold accent details.
+Constraints: genuine transparent alpha background. No floor, scene, backdrop, other characters, words, lettering, watermark or extra objects. No weapons, realistic police equipment, harsh expression or dramatic action. Keep the character unmistakably a puppy with anatomically coherent paws.

@@ -1,0 +1,9 @@
+{
+  "provider": "kokoro-local",
+  "model": "Kokoro-82M-v1.0-onnx",
+  "locale": "en-US",
+  "voices": { "us-male": "am_michael", "us-female": "af_heart" },
+  "speed": 0.82,
+  "auditionKeys": ["apple", "hello", "use-apple", "story-0"],
+  "deliveryBrief": "Friendly adult US English learning voices. Clear words, natural sentence stress and moderate pace. No pitch shifting or imitation of actors. Listen carefully for artifacts on very short prompts."
+}

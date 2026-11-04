@@ -1,0 +1,51 @@
+# Android review checkpoint
+
+**Deferred on 4 November 2026:** the user requested browser testing while features are developed. Keep this checklist for the later Android review; it is not a prerequisite for current feature work. The session QR/link below is historical and may require a fresh server/address when testing resumes.
+
+Reported device software: Android 17 / Samsung One UI 9.0. The exact model is not yet recorded. The user accepted the overall sound of the local Kokoro voices; this does not mark the physical-device checks below complete.
+
+## Review handoff — 4 November 2026
+
+The web preview was restarted at http://127.0.0.1:8081/. The phone preview was restarted on port 8082; its Android manifest is reachable through the computer's Wi-Fi address and reports Expo SDK 58. The current phone link is `exp://192.168.1.7:8082`.
+
+Connect the Samsung and computer to the same Wi-Fi, open a compatible Expo Go app, and scan [this QR code](previews/samsung-expo-go-2026-11-04.png). Keep the computer and phone preview running. The link/QR is specific to this review session; regenerate it if the computer's Wi-Fi address changes. Expo documents the [QR and same-network workflow](https://docs.expo.dev/get-started/start-developing/).
+
+Start with this short pass:
+
+1. Select Sunny and play **Say hello**, **apple**, its usage example and a story page. Confirm Michael is heard and note any pronunciation or pace issue.
+2. Select Princess Luna and repeat the same prompts. Confirm Heart is heard. Switch profiles and confirm each guide choice is remembered.
+3. Complete one English or counting activity, reopen the project, and confirm progress remains separate for the two profiles.
+4. Before granting parent consent, tap recording and confirm no microphone permission prompt appears. Then use a private parent PIN and test consent, device permission denial, recording/replay and deletion using the full list below.
+5. Check the 15-second recording limit, background interruption, large system text and reduced motion.
+
+Report the device model, guide, activity/word, expected result and actual result. A short text report is enough; keep child recordings and the parent PIN on the device. All physical-device results remain unverified until this pass is performed.
+
+## Expo Go review
+
+Keep the phone and development computer on the same Wi-Fi, start `npm run phone`, and open AA Learning in Expo Go using the current QR code. Reload the project to use the accepted voice pack.
+
+- [ ] Choose Sunny or Doraemon and hear Michael; choose Princess Luna or Nova and hear Heart.
+- [ ] Try an isolated word, its usage/grammar example, a number prompt and a story page. Note any word that sounds wrong or rushed.
+- [ ] Complete an activity, close and reopen the project, and check saved progress.
+- [ ] Switch profiles and check that progress and guide choices stay separate.
+- [ ] Before parent consent, tap recording and confirm no device microphone prompt appears.
+- [ ] In the parent area, choose a private PIN on the device and enable recording for one child. Do not send the PIN in chat.
+- [ ] Decline the device microphone prompt and check that listening and tap activities still work.
+- [ ] Allow the microphone through the device's Expo Go permissions, then record, stop and replay a short practice clip.
+- [ ] Reopen the project and replay the saved clip; delete that test recording from the parent area.
+- [ ] Check the 15-second limit and that recording stops when the app backgrounds.
+- [ ] Check parent PIN delay after repeated wrong attempts, background closure and inactivity timeout.
+- [ ] Check touch targets, text size, safe areas, headphone volume and reduced motion.
+
+Record the activity/word, chosen guide, expected behavior and actual behavior for any problem. Screenshots are useful for layout issues, but avoid sharing child recordings or private PINs.
+
+## Standalone build review
+
+Expo Go depends on the development server and is not the offline cold-start test. After preparing an installable standalone build:
+
+- [ ] Install and open the app once.
+- [ ] Enable airplane mode and cold-start it.
+- [ ] Check packaged voices, artwork, English, counting and stories.
+- [ ] Check profile/progress persistence, recording, replay after restart and deletion.
+
+An installable APK and the standalone checks have not yet been completed. See `VERIFICATION.md` for checks already performed on the framework.

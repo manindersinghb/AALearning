@@ -1,0 +1,15 @@
+.git/
+.cache/
+.expo/
+.local/
+.sites-runtime/
+.vercel/
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.env.*
+android/
+ios/
+docs/previews/

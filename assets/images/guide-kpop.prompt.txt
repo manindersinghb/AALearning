@@ -1,0 +1,9 @@
+Built-in ImageGen. Transparent background. Project asset: guide-kpop.png
+
+Use case: stylized-concept
+Asset type: transparent selectable K-pop-inspired guide for a private children's educational app.
+Primary request: Nova, an original friendly cartoon K-pop performer with a pastel lavender bob haircut, warm light-medium skin, kind expressive eyes, a modest mint varsity jacket over a peach shirt, lilac loose trousers, colorful rounded sneakers, holding a small toy microphone and making a cheerful welcoming wave. No resemblance to any real performer or existing character.
+Style/medium: exquisite soft 3D clay-style illustration, matte textures, rounded proportions, gentle studio lighting, tasteful premium preschool learning app art.
+Composition/framing: full body including feet and hair completely visible, centered, fills 80% of square canvas, character alone with transparent margins.
+Color palette: muted mint, lavender, peach, butter yellow details.
+Constraints: actual transparent background; no lettering, logos, watermark, backdrop or other objects; gentle, fully clothed, child-friendly for ages 2–9.

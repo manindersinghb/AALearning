@@ -1,0 +1,868 @@
+{
+  "provider": "kokoro-local",
+  "model": "Kokoro-82M-v1.0-onnx",
+  "locale": "en-US",
+  "voices": {
+    "us-male": "am_michael",
+    "us-female": "af_heart"
+  },
+  "speed": 0.82,
+  "modelChecksums": {
+    "kokoro-v1.0.onnx": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "createdAt": "2026-10-29T23:12:46Z",
+  "files": {
+    "us-male/apple.wav": {
+      "audioHash": "81193c48c81aceee15b6e3af10ca11f9f1fe90027fcd724f6be204397e5986e6",
+      "textHash": "f223faa96f22916294922b171a2696d868fd1f9129302eb41a45b2a2ea2ebbfd",
+      "seconds": 1.297,
+      "bytes": 62282,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/sun.wav": {
+      "audioHash": "efdc7cccbbb6fc0ea043b8eed5d666642995b7b7642b623ea01a63b0c46f7ff7",
+      "textHash": "db18f17fe532007616d0d0fcc303281c35aafc940b13e6af55e63f8fed304718",
+      "seconds": 1.169,
+      "bytes": 56138,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/cat.wav": {
+      "audioHash": "c15338eda12933aa388a62aadb2979002fa414b1f9335e1574567473f879e840",
+      "textHash": "48735c4fae42d1501164976afec76730b9e5fe467f680bdd8daff4bb77674045",
+      "seconds": 1.133,
+      "bytes": 54444,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/ball.wav": {
+      "audioHash": "51cf933b3eb83f35409c6fac32caa5ac321f2acf94683076439c6e1d0f138378",
+      "textHash": "ae5859eceacb8896e342285cc697d159a0107f1347a2fb94382029f2226d5444",
+      "seconds": 1.234,
+      "bytes": 59276,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/tree.wav": {
+      "audioHash": "31a7fb8a5db3ab2227ef00f700a7740c972dec3a266581e2d4e7a8b0a4e08c3e",
+      "textHash": "b85f5fabf97d3b18eab12b1746fcff04590986982ae5f205a171880c5c21202b",
+      "seconds": 1.211,
+      "bytes": 58186,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/bird.wav": {
+      "audioHash": "b0253764d6c204a3aee3c461848775e596205a1048b30927ba4cce587d5360dc",
+      "textHash": "68b515e1903e6d629eeb25b886b6f90bb791121e70c5ea72793220dd7f70e70d",
+      "seconds": 1.243,
+      "bytes": 59692,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/fish.wav": {
+      "audioHash": "dd97028011caabb3a1e60c9675c92d4399d8375287118df0ca1e15616d947d46",
+      "textHash": "3f3f8baad08c9ccc4a3e02a17d042b76a1b75162b22bdf00f7273efd896fd5d0",
+      "seconds": 1.197,
+      "bytes": 57516,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/book.wav": {
+      "audioHash": "148f133e642e258c23f74596c5a5971dc94f8cd27a3c622832b2f6a3de50c4ce",
+      "textHash": "909cb81127c5e1944b16dc5944ade59facb822c7a3f250d1f0256293bfd3c055",
+      "seconds": 1.143,
+      "bytes": 54922,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/moon.wav": {
+      "audioHash": "ad37e9976db7e37a9324e9df0f2022e844c6a5c05060f3bb39a13b6c6fd336c4",
+      "textHash": "5fc165254f4f817ba6f8b6f80c08b3174c0fea225398b5b84c17c0af975feacf",
+      "seconds": 1.275,
+      "bytes": 61258,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/flower.wav": {
+      "audioHash": "069a2597d04efebd11555e33adb68e8be0bd3c5ac6f47652254dcac2c004f239",
+      "textHash": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
+      "seconds": 1.298,
+      "bytes": 62348,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/hello.wav": {
+      "audioHash": "1771d44b75b7e8b22729d5b8d8adc672ecbb92fd4032aad42b909c22281ffa36",
+      "textHash": "3d662ccecdf8f87dc181733f4835f677332560dae2f47d7dbac5060ebb3a39df",
+      "seconds": 1.737,
+      "bytes": 83436,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/please.wav": {
+      "audioHash": "6d81efbd706857fdc18b6eaa38efa3531e632e85aa7901e2d763f505f2115d6c",
+      "textHash": "875f390449b06ee4a313d2a2c541d90896f9b97ad01858ad5fb82c1497f465d9",
+      "seconds": 2.036,
+      "bytes": 97772,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/red-apple.wav": {
+      "audioHash": "529ae6065f219f1f0e72225278cb9237b6fd5a64cf44a5338729ceffb271b6d0",
+      "textHash": "672a9a185292ed4cc336f2efd8e4432c2b77e4b428b0a8d5f973980c6cb94b94",
+      "seconds": 2.185,
+      "bytes": 104940,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/my-turn.wav": {
+      "audioHash": "f3b754bbcaca857451d191ed3d234701cb2ff62115059f376f2de0319c9a18bb",
+      "textHash": "ed0663b8fb0945ebd1fa3e7b1e029b4e8d74fb4af5f3d5af8ab6c25f364f2c96",
+      "seconds": 1.993,
+      "bytes": 95724,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/help.wav": {
+      "audioHash": "9f40123be7be9c095533e2a60bb8cad4ceed1e1532ec85e6510734080d59833d",
+      "textHash": "f34917cdc9849d93dc744deab27c36c67262119cb968b2279360af78ff9adf5d",
+      "seconds": 1.737,
+      "bytes": 83436,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/welcome.wav": {
+      "audioHash": "8a4f063cb2d95a39cf04f2f0c6a514e2b17809569cb7b98a16044c947308535c",
+      "textHash": "7f8a4b772e620b779d478cfc9d069c219a73daa00f15b001a7f94c0828068e1f",
+      "seconds": 10.635,
+      "bytes": 510540,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-prompt.wav": {
+      "audioHash": "08f499febdced3f796d81b62d1b72fdf872ef375d43a1c2d9cb289226dd7734c",
+      "textHash": "7c87d9d11a7c384b21b4faaeeee160bf79b830537435fb4727fbea6a1bba41d9",
+      "seconds": 5.705,
+      "bytes": 273900,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/encouragement.wav": {
+      "audioHash": "0a4b06ea1a73d6eecc945673371b83cd038faf61be9274c2d09df8def6697453",
+      "textHash": "64a9bfeead796334c2550d9c2bb195627c09bc92270a02f6a4953a09637a7cb7",
+      "seconds": 4.383,
+      "bytes": 210412,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-0.wav": {
+      "audioHash": "f8d4a3731e3c88603cfb9ac5ab5febc01006f230220dffe43c2b8fd947da2faf",
+      "textHash": "2facc6c863b1f0ffbdd6e9c3beb3e3ea6a7d4626ee0e023613e0f24692e5d27d",
+      "seconds": 8.489,
+      "bytes": 407532,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-1.wav": {
+      "audioHash": "ca3fb10b7fdd3f2fff845d08992be95616636009cab918a316989139a9b10269",
+      "textHash": "9c251375086906f96212336e49b432682e85578edee7ec66e1b65cd18c790eb4",
+      "seconds": 8.351,
+      "bytes": 400908,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-2.wav": {
+      "audioHash": "cfa2033a02a70c9669e013371273ee508fb61f664abcf61b11d4ea5354e8773d",
+      "textHash": "09cc1288fb629219cc5b82a5d9ad3e28ee59e53503259658ac60c1a3faa97852",
+      "seconds": 7.762,
+      "bytes": 372620,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-3.wav": {
+      "audioHash": "cb2b8db0d7184cc211008da87e439818376135dce0b874847d836df8a0833fd5",
+      "textHash": "5ef4d5ebf1142dccec946d728f58dc473d190976ee53a0ab91139d89b2d0534a",
+      "seconds": 10.605,
+      "bytes": 509100,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-question-0.wav": {
+      "audioHash": "4499692264616207cf6143b7eac156ee1be868778de26284573444b26f213bd9",
+      "textHash": "ee5b199d5d422f835808d2b32f534df7cbbb3e2a4c2894b3e1faf8eef28db1b0",
+      "seconds": 4.169,
+      "bytes": 200172,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-question-1.wav": {
+      "audioHash": "8e2c43bcc754bcce4d3d6807c5d4a51411ac5872ec2216b5784f0ceee5400e12",
+      "textHash": "49cf3348f1404fb01e1e7deebf533fc1101ea176ad28dbcc273fe9fed6fe0283",
+      "seconds": 4.656,
+      "bytes": 223532,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-question-2.wav": {
+      "audioHash": "aca2b41e8c176aeaf0290790988622ebe0a0eca5e4603d8ef54dfadf68500a3c",
+      "textHash": "bb46e8c26d75a01371c241b5488627eec2985efeb0e2df75a45e6c529cd07627",
+      "seconds": 4.032,
+      "bytes": 193580,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/story-question-3.wav": {
+      "audioHash": "2955f95f0d81fb6bba23a260d062d53dfccbfdd4503a46063e55835a9877eedd",
+      "textHash": "f7c724c72fd6f9130d6646b64797a42f75facceb0a602293a64c2a2c384e6f7f",
+      "seconds": 4.228,
+      "bytes": 202988,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/recap-apple.wav": {
+      "audioHash": "57d65e2a40c6be615ed1ea2e1958510169554e21e864120d926ef6a64de5a844",
+      "textHash": "2be511ef3de3d0ec81d10f9995ca2bef805deb6080817c72b1a3af0bfdc5078a",
+      "seconds": 2.527,
+      "bytes": 121324,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/recap-count.wav": {
+      "audioHash": "f91a07524b77836b3d9ae76971daad28b4e5aab4ee7e0bb379a02f66771e0b43",
+      "textHash": "54ebbb9701cee27128dcd6b805b0f92698fa122503c5ecf7ea0709b61db8a21d",
+      "seconds": 2.74,
+      "bytes": 131564,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-apple.wav": {
+      "audioHash": "3419619201233b2cba7749cc13fc69391206a6c8232f7c68f6ca276fadb98ffb",
+      "textHash": "7fc26f2040027b7b9fe85ecafc422b4daf8c772ca489550fe10054e0c0359e58",
+      "seconds": 5.859,
+      "bytes": 281292,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-sun.wav": {
+      "audioHash": "bd77a308aade6b5099b40833ee2420ed7d89759e08e760598903d4fdf3c00f41",
+      "textHash": "088adb4402d56981cf78204110048599083d9a4e2ded8791273781a4a7cadb79",
+      "seconds": 6.004,
+      "bytes": 288236,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-cat.wav": {
+      "audioHash": "498c46b03ee5236da3f7deffa7592bf6b4ac2ce6c7989c0930ef829dbbeb5daa",
+      "textHash": "bda01b0b323a1e7a0e3d2fada56a881472e201c12546218d7e35ad8ba64f0f7a",
+      "seconds": 5.407,
+      "bytes": 259564,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-ball.wav": {
+      "audioHash": "ee8afe5895eb7ee7678b16f6d7f33b6a3ea00f336a18cb5a421814c41b311d63",
+      "textHash": "aab9eac9f20b77fb50a5bd3e424c77309f7ff4dcbe34f5e05d0ec19095291c66",
+      "seconds": 10.425,
+      "bytes": 500460,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-tree.wav": {
+      "audioHash": "17976cf8d280e296e7e2e5e3af1cf6594f8fa08c1505db934dd8694eb3b41a54",
+      "textHash": "bae86aaacd912fe29f9a2db5f466ba7cc77f92b0954f0938df2c895d46991407",
+      "seconds": 6.9,
+      "bytes": 331244,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-bird.wav": {
+      "audioHash": "a91015cbd785ae72f5f7eecbffe3d6a33c3ea6574aa42fb2eafead84fbbe950e",
+      "textHash": "214a2e2379714054cb89b20c8ed562b3a806ee23493cc79686f0901c91a5e89e",
+      "seconds": 5.492,
+      "bytes": 263660,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-fish.wav": {
+      "audioHash": "eb2ba68e69e181520b1bd177643fabd09177eee16e2526b49cee86580dba41b0",
+      "textHash": "488762c0c3429037b7bdb0e73e0c9b0e62ae937d424f8c8f9019f31ff133ba57",
+      "seconds": 8.573,
+      "bytes": 411532,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-book.wav": {
+      "audioHash": "36e601faf0a2222864e97e8d8400c24c35883925a5571afff385f66d8aeb9297",
+      "textHash": "3eff1ae7ff6b002b3967928331151b8333f6dda4083e62b070a90a7943398c31",
+      "seconds": 5.333,
+      "bytes": 256044,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-moon.wav": {
+      "audioHash": "c01b371c643fb1f1b995528d5c2b2aaf244c16369f8c7275751fa4544a48f475",
+      "textHash": "9273ee3d72fba706805f00090ac59c74ae52022b487d42b1c2e5f6c301f8414e",
+      "seconds": 5.748,
+      "bytes": 275948,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-flower.wav": {
+      "audioHash": "15a0220f4c753e82afdcebeaf1986395ced877c2e9c5fe44cb62364fa421e08b",
+      "textHash": "2bb92e6c74fc8931f330ddf41f3609417d038eab1ad8d47cf3c6d886fc6e3853",
+      "seconds": 6.836,
+      "bytes": 328172,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-hello.wav": {
+      "audioHash": "938f2de9cd7eb18cc8849c9b2ab724e69e5068522e0086108a75f1d52f87b0e5",
+      "textHash": "8ca2bc21e372e6dea596828d36a76095addf3290e873dfbe172236d5868030a0",
+      "seconds": 6.972,
+      "bytes": 334700,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-please.wav": {
+      "audioHash": "e07186b9bdd8cdcc968b2c1d9e993f59ceacd90bfd55b61e078aced55a448198",
+      "textHash": "ded66e87af69b40a137dc3e40719b68bd4e873788161b0e55fb312d20f7e657c",
+      "seconds": 13.095,
+      "bytes": 628588,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-red-apple.wav": {
+      "audioHash": "3aff8e6b63dabb022f3dba2d9bf71fd8b5dca5a4951832eb3e2e8179632515f5",
+      "textHash": "07ada4c518d7dab45441f02c547e3347428ed245538c45666d58ea612cdb6757",
+      "seconds": 7.607,
+      "bytes": 365194,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-my-turn.wav": {
+      "audioHash": "a271471f2d0c9813775dfa7d8536ec0ba7931ec8d54df16523df2b476a8de652",
+      "textHash": "e0c7288de668fa4ae33c44cb3892ed28c4f637f96acf717a8baea6d4369a5d22",
+      "seconds": 10.042,
+      "bytes": 482060,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/use-help.wav": {
+      "audioHash": "525fd7b29438bc01645f568d2b4d17c634570df885490f2d7eace3a579f28e25",
+      "textHash": "df897de86e981a963579beb84163f2953eee6996ff4cb52634d9d1d67489a0bf",
+      "seconds": 10.899,
+      "bytes": 523212,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-1.wav": {
+      "audioHash": "e0c6ca1c001802f9863eb00605d7d04765a08bba76564ddcfbd49854848e55bd",
+      "textHash": "8b12507783d5becacbf2ebe5b01a60024d8728a8f86dcc818bce699e8b3320bc",
+      "seconds": 1.146,
+      "bytes": 55052,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-2.wav": {
+      "audioHash": "5ad234db374dddbb9ef5da3975c372d04e08bbe5b4264301fd107f4ca1ec921f",
+      "textHash": "94a72c074cfe574742c9e99e863322f73feff82981d065ff65a0308f44f19f62",
+      "seconds": 1.156,
+      "bytes": 55530,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-3.wav": {
+      "audioHash": "7cd01ffe0b5e7ccc711d3a8aaf3f5996627b661510ab8d01f7fadb9a62f345d2",
+      "textHash": "926f52d1c1e19c0c58a7d39bf234a0d239352f5acfa26c73989d9c3845614999",
+      "seconds": 1.233,
+      "bytes": 59210,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-4.wav": {
+      "audioHash": "aa0e2dc4e1d6cd23418d744be8b4256cd40c25ed8db80a52392f8461732bd05f",
+      "textHash": "12f5aedc5d39035cfd80b4569a521de7b4b577cf206326a6fced1572006c4b04",
+      "seconds": 1.245,
+      "bytes": 59818,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-5.wav": {
+      "audioHash": "8b3c5c00fa77cccb5502702fb63fe6e7be25a209aa1411af467eee8a2e5cfce2",
+      "textHash": "6ab523c52d1407cc4de015423091d1a76995f01d32d6c4b36616df23da744a0e",
+      "seconds": 1.285,
+      "bytes": 61740,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-6.wav": {
+      "audioHash": "5012edd90a2d463cd7698f614afe4a517ae97c6f17b4c8056c8e0b157441da2c",
+      "textHash": "58ea8edc90ea4f1e39f30ab1a1962f28d21d57a6105c59145cd227334022ccb2",
+      "seconds": 1.207,
+      "bytes": 57994,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-7.wav": {
+      "audioHash": "cafb5985c17a5fdc4f83675ad3fd1bd68f5d4a2641b76c5e19a0339e63754eef",
+      "textHash": "9092f169630f2d453e0e56ea1eec773b7dc3996ea2fcf311e00a26b6bffddc4d",
+      "seconds": 1.287,
+      "bytes": 61804,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-8.wav": {
+      "audioHash": "118eea87ac051fcb454a0c2340a27544f879a4187a7edfabe89786cf0028a695",
+      "textHash": "7f9966f44789da6cedfc5ae2e63a0475be88d12144788bffad72a13209f50efd",
+      "seconds": 1.187,
+      "bytes": 57036,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-9.wav": {
+      "audioHash": "6fbda52d855de06ae770eb152df27bda2bee0e517694f13e8f945a78a13f6b0b",
+      "textHash": "13f6538146b61811a725846bd21c206630da885293a8ea3cdc36c2d8c759477d",
+      "seconds": 1.287,
+      "bytes": 61804,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-male/count-10.wav": {
+      "audioHash": "a6a49e38b621ef2b7e16e133b187a5d105ff1ae79e3c11265f8531bb9ae99591",
+      "textHash": "91617f4849abe274fbd0c4f4c3b3b6e68a99e40e077f2c51aa9428689926a058",
+      "seconds": 1.19,
+      "bytes": 57162,
+      "voice": "am_michael",
+      "sampleRate": 24000
+    },
+    "us-female/apple.wav": {
+      "audioHash": "4bffaa860d5c119948a5e1cfdab59c2aef17cf5d26401f01fd79a8ff8b03e54a",
+      "textHash": "f223faa96f22916294922b171a2696d868fd1f9129302eb41a45b2a2ea2ebbfd",
+      "seconds": 1.247,
+      "bytes": 59884,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/sun.wav": {
+      "audioHash": "b3240374081d40c57c70e453abcb8938b1736fbf9997804d8b6517e6784bcbc3",
+      "textHash": "db18f17fe532007616d0d0fcc303281c35aafc940b13e6af55e63f8fed304718",
+      "seconds": 1.119,
+      "bytes": 53740,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/cat.wav": {
+      "audioHash": "691af501e500e322e51b307e3a9f00052d8e458d685a85ded6a2f27e31c10e91",
+      "textHash": "48735c4fae42d1501164976afec76730b9e5fe467f680bdd8daff4bb77674045",
+      "seconds": 1.119,
+      "bytes": 53740,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/ball.wav": {
+      "audioHash": "ab773dd80a443b07d0fc964872882afac73564bde053af67321ad914430ebb67",
+      "textHash": "ae5859eceacb8896e342285cc697d159a0107f1347a2fb94382029f2226d5444",
+      "seconds": 1.183,
+      "bytes": 56812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/tree.wav": {
+      "audioHash": "2c5c7ed320561f5ca24339f898ed9514e127b08f74a0f327c9a5930406f057c4",
+      "textHash": "b85f5fabf97d3b18eab12b1746fcff04590986982ae5f205a171880c5c21202b",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/bird.wav": {
+      "audioHash": "3250ace53f342e4b2a92a70bc01a03552115165917cf2b98f8b922b7cb3d030b",
+      "textHash": "68b515e1903e6d629eeb25b886b6f90bb791121e70c5ea72793220dd7f70e70d",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/fish.wav": {
+      "audioHash": "c8d54e2af7f2229571707a22895c327d998cefd6c3232b718ab216da02b12a57",
+      "textHash": "3f3f8baad08c9ccc4a3e02a17d042b76a1b75162b22bdf00f7273efd896fd5d0",
+      "seconds": 1.183,
+      "bytes": 56812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/book.wav": {
+      "audioHash": "0d248bf492034669164db4986d2f9ffe34214b8413c41f7014bd6d60faa4887e",
+      "textHash": "909cb81127c5e1944b16dc5944ade59facb822c7a3f250d1f0256293bfd3c055",
+      "seconds": 1.097,
+      "bytes": 52716,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/moon.wav": {
+      "audioHash": "ae10ea122d73f1060e2749d8e4d9debe3948114a2c0e8d4339f089c40533b401",
+      "textHash": "5fc165254f4f817ba6f8b6f80c08b3174c0fea225398b5b84c17c0af975feacf",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/flower.wav": {
+      "audioHash": "11a0db87d570641094e5d7ab9c270eae511c22a0d7098a77bed988d0dc20de4e",
+      "textHash": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
+      "seconds": 1.268,
+      "bytes": 60908,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/hello.wav": {
+      "audioHash": "e9bcfbb1a1771577fcd8e6e076fbd136038c9f042eb1dfbc9f8aab68f2c973a6",
+      "textHash": "3d662ccecdf8f87dc181733f4835f677332560dae2f47d7dbac5060ebb3a39df",
+      "seconds": 1.567,
+      "bytes": 75244,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/please.wav": {
+      "audioHash": "ba1df50ca9e63edd396bc907734b543d5a8988bb596c59ce80ffb2b2c8d4ebbd",
+      "textHash": "875f390449b06ee4a313d2a2c541d90896f9b97ad01858ad5fb82c1497f465d9",
+      "seconds": 1.775,
+      "bytes": 85226,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/red-apple.wav": {
+      "audioHash": "f091c634e2857cf5a3e56b4cc8b6104a1fe8075021015245c653be85e83563d0",
+      "textHash": "672a9a185292ed4cc336f2efd8e4432c2b77e4b428b0a8d5f973980c6cb94b94",
+      "seconds": 1.837,
+      "bytes": 88236,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/my-turn.wav": {
+      "audioHash": "c668312871506835bd6f8ca8db7b2c2b308c085ab6b7231875b085487bdf22a3",
+      "textHash": "ed0663b8fb0945ebd1fa3e7b1e029b4e8d74fb4af5f3d5af8ab6c25f364f2c96",
+      "seconds": 1.652,
+      "bytes": 79340,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/help.wav": {
+      "audioHash": "afc6cafe8b7a417536c23ed5d8ae80248d1d31cc7e591cfb922c823cfc7626a9",
+      "textHash": "f34917cdc9849d93dc744deab27c36c67262119cb968b2279360af78ff9adf5d",
+      "seconds": 1.539,
+      "bytes": 73900,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/welcome.wav": {
+      "audioHash": "e3055f70633c6647d8cd8cb18482f1fa75f09985a175f31900ef7efeb463ec55",
+      "textHash": "7f8a4b772e620b779d478cfc9d069c219a73daa00f15b001a7f94c0828068e1f",
+      "seconds": 9.39,
+      "bytes": 450764,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-prompt.wav": {
+      "audioHash": "18e8d9466224a4580c1b7d9e72f09a0107a1d94b0c5c21ba00ab5bcb1e79bc70",
+      "textHash": "7c87d9d11a7c384b21b4faaeeee160bf79b830537435fb4727fbea6a1bba41d9",
+      "seconds": 5.036,
+      "bytes": 241772,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/encouragement.wav": {
+      "audioHash": "7f7b23e84af42bd7fce342c800ac6a9de17cbd432ed3fb59913b02d029767188",
+      "textHash": "64a9bfeead796334c2550d9c2bb195627c09bc92270a02f6a4953a09637a7cb7",
+      "seconds": 3.853,
+      "bytes": 184970,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-0.wav": {
+      "audioHash": "f1993bbf5490041b4946775231787b4fd79f59f372b350ec71eacef735bc98fe",
+      "textHash": "2facc6c863b1f0ffbdd6e9c3beb3e3ea6a7d4626ee0e023613e0f24692e5d27d",
+      "seconds": 7.676,
+      "bytes": 368492,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-1.wav": {
+      "audioHash": "d166944027abc9f5fedb9116cc5272b969c3ad4992b3c7bcea0398b7a2874f3f",
+      "textHash": "9c251375086906f96212336e49b432682e85578edee7ec66e1b65cd18c790eb4",
+      "seconds": 7.346,
+      "bytes": 352652,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-2.wav": {
+      "audioHash": "291bdd5190d2e0a3e623e59b97f5ee668e172656aeb174a7a9c9e0d8fd1015be",
+      "textHash": "09cc1288fb629219cc5b82a5d9ad3e28ee59e53503259658ac60c1a3faa97852",
+      "seconds": 6.901,
+      "bytes": 331276,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-3.wav": {
+      "audioHash": "5b1dacb010c149ad9b8b617a0b858fc4ed1fd57c145f1b8078f68dc1549ec707",
+      "textHash": "5ef4d5ebf1142dccec946d728f58dc473d190976ee53a0ab91139d89b2d0534a",
+      "seconds": 9.532,
+      "bytes": 457580,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-question-0.wav": {
+      "audioHash": "68681d7bbba356213885abc36147505e67ef09b003a1e3a7171e8f1154b88783",
+      "textHash": "ee5b199d5d422f835808d2b32f534df7cbbb3e2a4c2894b3e1faf8eef28db1b0",
+      "seconds": 3.687,
+      "bytes": 177002,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-question-1.wav": {
+      "audioHash": "fd6fb2b1d2bff50cd6d3322e02fa71b43cb32c6285c21ecf9ec351cf8b5203df",
+      "textHash": "49cf3348f1404fb01e1e7deebf533fc1101ea176ad28dbcc273fe9fed6fe0283",
+      "seconds": 4.085,
+      "bytes": 196106,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-question-2.wav": {
+      "audioHash": "cc2d9bd603a8093e99b555ef5d20e87fa8a9ee0ce6593239d82521b318cfbd69",
+      "textHash": "bb46e8c26d75a01371c241b5488627eec2985efeb0e2df75a45e6c529cd07627",
+      "seconds": 3.335,
+      "bytes": 160140,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/story-question-3.wav": {
+      "audioHash": "039d9b58e9fabb4a4d2f86a25f14a000af3b06de0242374e099fd56f7615d434",
+      "textHash": "f7c724c72fd6f9130d6646b64797a42f75facceb0a602293a64c2a2c384e6f7f",
+      "seconds": 3.613,
+      "bytes": 173452,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/recap-apple.wav": {
+      "audioHash": "3d4570790cd324dcb2e2156340757af92ebc77e3792b35983d3dcb7d5c6326a9",
+      "textHash": "2be511ef3de3d0ec81d10f9995ca2bef805deb6080817c72b1a3af0bfdc5078a",
+      "seconds": 2.19,
+      "bytes": 105164,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/recap-count.wav": {
+      "audioHash": "9f9c76608b0c368381a91a41e2aad0eb4a27cbc5dc78d895841be4e15f848b20",
+      "textHash": "54ebbb9701cee27128dcd6b805b0f92698fa122503c5ecf7ea0709b61db8a21d",
+      "seconds": 2.308,
+      "bytes": 110826,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-apple.wav": {
+      "audioHash": "7b3bc89c87779ca2ca34b7cdfbb27a3a71351d081522082782df35c1d44ddb3d",
+      "textHash": "7fc26f2040027b7b9fe85ecafc422b4daf8c772ca489550fe10054e0c0359e58",
+      "seconds": 4.955,
+      "bytes": 237900,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-sun.wav": {
+      "audioHash": "9be1015748d550c4b7c5ed7b96cb5827474622240a2b3f7a2148f52cfe4bad99",
+      "textHash": "088adb4402d56981cf78204110048599083d9a4e2ded8791273781a4a7cadb79",
+      "seconds": 5.036,
+      "bytes": 241772,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-cat.wav": {
+      "audioHash": "ca2d687cee604b9f40647593231932fe28970c75cf337bf4fe6ff3425d622741",
+      "textHash": "bda01b0b323a1e7a0e3d2fada56a881472e201c12546218d7e35ad8ba64f0f7a",
+      "seconds": 4.493,
+      "bytes": 215690,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-ball.wav": {
+      "audioHash": "2b42e3e18360e22439527b048c38a621d3fd61daded6dd9f31a9107d710bc2e1",
+      "textHash": "aab9eac9f20b77fb50a5bd3e424c77309f7ff4dcbe34f5e05d0ec19095291c66",
+      "seconds": 9.015,
+      "bytes": 432778,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-tree.wav": {
+      "audioHash": "b5280adc883372437fe674fcf80cbe4036cca67a3c81630be80442213a2a7b83",
+      "textHash": "bae86aaacd912fe29f9a2db5f466ba7cc77f92b0954f0938df2c895d46991407",
+      "seconds": 6.116,
+      "bytes": 293612,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-bird.wav": {
+      "audioHash": "3470d5793d37e8aeb6caa366c98782c8f427a1983cd2edf396952447d2ba697e",
+      "textHash": "214a2e2379714054cb89b20c8ed562b3a806ee23493cc79686f0901c91a5e89e",
+      "seconds": 4.757,
+      "bytes": 228396,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-fish.wav": {
+      "audioHash": "36be4f65f447f9b7d6a6147fcdff1e5573a25231d4cd581f8cceef987eaac93a",
+      "textHash": "488762c0c3429037b7bdb0e73e0c9b0e62ae937d424f8c8f9019f31ff133ba57",
+      "seconds": 7.489,
+      "bytes": 359532,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-book.wav": {
+      "audioHash": "2dc095a015d1f584124be4d670ad1a0904de0c32f8246cf285050d951a215470",
+      "textHash": "3eff1ae7ff6b002b3967928331151b8333f6dda4083e62b070a90a7943398c31",
+      "seconds": 4.856,
+      "bytes": 233130,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-moon.wav": {
+      "audioHash": "da185331d13f90b1e2677dc809ecac160aa4a9a597770a240d99b843045a187d",
+      "textHash": "9273ee3d72fba706805f00090ac59c74ae52022b487d42b1c2e5f6c301f8414e",
+      "seconds": 5.013,
+      "bytes": 240684,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-flower.wav": {
+      "audioHash": "63c010b5f6007223cdd0c1df26cbf95fb5df870f9b2658c917eb25a13c9ba1f9",
+      "textHash": "2bb92e6c74fc8931f330ddf41f3609417d038eab1ad8d47cf3c6d886fc6e3853",
+      "seconds": 5.731,
+      "bytes": 275148,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-hello.wav": {
+      "audioHash": "75913aa1a5b803fa6739d8ecfb462484f0c79b28e68f50c5f0801b7f37e59291",
+      "textHash": "8ca2bc21e372e6dea596828d36a76095addf3290e873dfbe172236d5868030a0",
+      "seconds": 6.397,
+      "bytes": 307116,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-please.wav": {
+      "audioHash": "4c76329dac374bd88ae3a70b9cc51f7c1b9e9daba3134090fff55368de0f0729",
+      "textHash": "ded66e87af69b40a137dc3e40719b68bd4e873788161b0e55fb312d20f7e657c",
+      "seconds": 11.515,
+      "bytes": 552748,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-red-apple.wav": {
+      "audioHash": "a82bfeb36cb1bd3018cb11d78ff30e950c041a963a5a85a3214cd053310082be",
+      "textHash": "07ada4c518d7dab45441f02c547e3347428ed245538c45666d58ea612cdb6757",
+      "seconds": 6.838,
+      "bytes": 328268,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-my-turn.wav": {
+      "audioHash": "eb7e0fdebab1992e2a545020294f48e9fc686b154affb4ac94f752f602bd6513",
+      "textHash": "e0c7288de668fa4ae33c44cb3892ed28c4f637f96acf717a8baea6d4369a5d22",
+      "seconds": 8.717,
+      "bytes": 418442,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/use-help.wav": {
+      "audioHash": "d3a406b4d91772988cd7444aa9ad0b1a4824b27232f229aef23c7db5d90db634",
+      "textHash": "df897de86e981a963579beb84163f2953eee6996ff4cb52634d9d1d67489a0bf",
+      "seconds": 9.482,
+      "bytes": 455180,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-1.wav": {
+      "audioHash": "cd41bc0f3ff9374e27a64a96cf76e2dac8caf9d30b2c93133b416c77272e40cc",
+      "textHash": "8b12507783d5becacbf2ebe5b01a60024d8728a8f86dcc818bce699e8b3320bc",
+      "seconds": 1.076,
+      "bytes": 51692,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-2.wav": {
+      "audioHash": "4a6f289e6c035c4e1c3ae743297d176c7e43c94d5ed821e2a58cfbd4ae5a2964",
+      "textHash": "94a72c074cfe574742c9e99e863322f73feff82981d065ff65a0308f44f19f62",
+      "seconds": 1.097,
+      "bytes": 52716,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-3.wav": {
+      "audioHash": "6b28bbb4b6f822a654b05edc0fdbe5cacb2c6ae74d5ff77111b033f22548d03f",
+      "textHash": "926f52d1c1e19c0c58a7d39bf234a0d239352f5acfa26c73989d9c3845614999",
+      "seconds": 1.183,
+      "bytes": 56812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-4.wav": {
+      "audioHash": "72266867b51edce1f3ac76b695b43d52c59badf99b7a10f42e97c006bc4b1fdf",
+      "textHash": "12f5aedc5d39035cfd80b4569a521de7b4b577cf206326a6fced1572006c4b04",
+      "seconds": 1.14,
+      "bytes": 54764,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-5.wav": {
+      "audioHash": "b36a11f04a4a44eb8b719090fd87fa737c39c299421b0ccc11f4f78bb522911b",
+      "textHash": "6ab523c52d1407cc4de015423091d1a76995f01d32d6c4b36616df23da744a0e",
+      "seconds": 1.247,
+      "bytes": 59884,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-6.wav": {
+      "audioHash": "dc2d879190e242901bc02de4af2d3472cea614b746dccee4daf233118c235b8c",
+      "textHash": "58ea8edc90ea4f1e39f30ab1a1962f28d21d57a6105c59145cd227334022ccb2",
+      "seconds": 1.161,
+      "bytes": 55788,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-7.wav": {
+      "audioHash": "c9ffd5d0ac23b9165b1c34cf1f121373e36b403b8281127bd125c202e0d95e90",
+      "textHash": "9092f169630f2d453e0e56ea1eec773b7dc3996ea2fcf311e00a26b6bffddc4d",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-8.wav": {
+      "audioHash": "f2496122ab88bef2b3e0fe0c49510a78ad7b2c1479382ea549dbef1b07968fa1",
+      "textHash": "7f9966f44789da6cedfc5ae2e63a0475be88d12144788bffad72a13209f50efd",
+      "seconds": 1.161,
+      "bytes": 55788,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-9.wav": {
+      "audioHash": "a72ec7c8c62876bf15f90ee772f65abfdb1de880b1970d8998d47da252bae341",
+      "textHash": "13f6538146b61811a725846bd21c206630da885293a8ea3cdc36c2d8c759477d",
+      "seconds": 1.204,
+      "bytes": 57836,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    },
+    "us-female/count-10.wav": {
+      "audioHash": "fb69f751abc2e904fccf2573a6acd6a9ec9bd85de73f10001b24e0bc709cdef8",
+      "textHash": "91617f4849abe274fbd0c4f4c3b3b6e68a99e40e077f2c51aa9428689926a058",
+      "seconds": 1.183,
+      "bytes": 56812,
+      "voice": "af_heart",
+      "sampleRate": 24000
+    }
+  },
+  "auditionOnly": false,
+  "totalSeconds": 428.801,
+  "generationSeconds": 264.218
+}

@@ -1,0 +1,9 @@
+Built-in ImageGen. Transparent background. Project asset: guide-labrador.png
+
+Use case: stylized-concept
+Asset type: transparent selectable original Labrador learning guide in a private children's educational app.
+Primary request: Sunny, an original adorable golden Labrador puppy with soft floppy ears, a rounded muzzle, kind dark brown eyes, a black nose, a friendly open smile, soft golden-cream fur, and a simple mint-green bandana with no markings. Sitting upright and raising one front paw to wave hello, tail visible. No uniform, hat, badges or accessories beyond the bandana. This is an original dog character, not an existing fictional character.
+Style/medium: exquisite soft 3D clay-style illustration, rounded forms, subtle matte tactile textures, soft studio shading, premium preschool learning app artwork. Warm, gentle and reassuring.
+Composition/framing: centered full body completely visible including ears, paws and tail, fills 80% of a square canvas, clean silhouette, generous transparent margins. Character alone.
+Color palette: warm golden cream fur, muted mint bandana, tiny peach inner ears.
+Constraints: genuine transparent background, no words, lettering, logos, watermark, backdrop or other objects; appropriate for children ages 2–9.
