@@ -15,6 +15,10 @@ Do the voice milestone before doing more level work. Preserve the local level dr
 5. Update the checklist and evidence log before ending the run. Mark **verified** only when the acceptance checks pass; otherwise mark **in progress** or **blocked**, record the missing check and leave the next concrete action. Keep completed evidence; do not repeat it unless later edits affect it.
 6. Compare what's implemented with the whole checklist on each run and resume from the next unchecked item. Tell Maninder when a completed milestone is ready to try or when a decision or test genuinely needs him. If the PC is unavailable, prepare non-sensitive content or tests offline, then reconcile with this file when the checkout is reachable. Finish the recurring work only when every required milestone is verified or Maninder stops it.
 
+### Multi-agent ownership
+
+For independent tasks in the active milestone, assign separate owners and inputs; for the voice milestone, separate the playback-routing audit from offline generation and asset-size review. The integration owner reconciles both findings, limits each write to its assigned files, and runs the final acceptance checks. Only the integration owner checks off completed items. Use this same playbook on the next scheduled run rather than starting a duplicate loop or assuming a previous worker is still running. Dependent milestones stay in order.
+
 ## Git checkpoint after every verified change
 
 Make a focused local commit for the verified files. Review staged paths and exclude unrelated work, the held level draft, child data, real recordings, credentials, model weights, caches and build output. Never force-push.
