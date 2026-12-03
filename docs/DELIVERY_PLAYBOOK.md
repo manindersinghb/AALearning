@@ -60,6 +60,8 @@ Maninder requested a GitHub push after verified milestones. The existing origin 
 
 ## Family handoff after each testable iteration
 
+Plan each work day around a piece that can be verified by Toronto evening. Proceed on reversible work while Maninder is at his weekday job. If a larger piece cannot be completed in one day, state the verified progress, blocker and next action by evening; do not mark unfinished work done.
+
 Send one update after an iteration passes its checks. Include what changed, what passed or is still unverified, one short activity to try with the children, and one suggested improvement with its learning purpose. Do not send raw agent reports or repeat the same suggestion without new evidence. Ask for observations that will change the next iteration, not for grades or comparisons between children.
 
 Keep a proposal backlog, not an automatic feature commitment. For early play, use simple pictures, naming feelings and choices with immediate consequences. For age five and up, build reasoning through clues and retelling, creativity through alternate endings or designs, healthy habits through sleep/movement/kindness stories, and money habits through age-appropriate choices about saving, spending and sharing. Avoid shaming, ranking, speed pressure, purchasing, advertising or promises about wealth. Suggest changes in this backlog once the current milestone is ready to review.
@@ -73,3 +75,4 @@ Keep a proposal backlog, not an automatic feature commitment. For early play, us
 | 2026-12-03 | Voice gap confirmed | Guided picnic has a six-voice bank; the general lesson narrator mapping still shares Michael and Heart. Start with a six-voice same-line audition. |
 | 2026-12-03 | Six audition clips verified | scripts/audition-guide-voices.py produced six independent 24 kHz mono WAVs; each had a distinct hash and served on the private 8087 preview. Family listening and app-wide rollout remain pending. |
 | 2026-12-03 | Owner approved the listening comparison | Heard each guide in the PC preview. Use the approved candidates in the shared lesson bank; do not repeat the same audition. |
+| 2026-12-03 | Voice integration in progress | Six compressed pilot clips passed hash, decoding and size checks. Guide selector passed TypeScript and targeted tests with routing not activated. Full local generation launched for 1,908 clips, stdout at .cache/tts/aa-guide-bank-full.out.log. Before another launch, verify the named process and resume only if stopped. Verify the full bank, then connect and test it in the app. |
