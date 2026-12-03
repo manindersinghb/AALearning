@@ -31,7 +31,7 @@ Maninder requested a GitHub push after verified milestones. The existing origin 
 - [x] **Verified by automated behavior tests:** A Picnic with Mia records one completed session for the active learner, feeds their weekly story summary, and leaves the other learner's summary unchanged. This does not imply spoken-answer recognition.
 
 ### 1. Individual guide voices — active
-- [ ] **In progress:** Generate a same-line audition for Pip, Sunny, Chase, Doraemon, Princess and K-pop. Use natural General American narration, gentle pacing and distinct synthetic voices. No performer imitation. Review clarity and comfort with a sample containing a pronoun, a verb and an adjective.
+- [x] **Verified:** Generated a same-line audition for Pip, Sunny, Chase, Doraemon, Princess and K-pop. Use natural General American narration, gentle pacing and distinct synthetic voices. No performer imitation. Review clarity and comfort with a sample containing a pronoun, a verb and an adjective.
 - [ ] **Pending:** Confirm the six preferred voices. Preserve the liked pilot voices where suitable; don't assume the pilot has the right tone for every lesson.
 - [ ] **Pending:** Apply each approved voice consistently to shared words, phrases, lessons, stories, questions, hints and corrections. Inventory every audio path so character selection cannot silently revert normal lessons to a shared default. No network speech calls or model weights in the app.
 - [ ] **Pending:** Verify all six guide paths with real playback, sound-off behavior, coverage tests, asset checks, download/install size, and family listening. Record any deliberate fallback and don't count it as distinct.
@@ -42,6 +42,8 @@ Maninder requested a GitHub push after verified milestones. The existing origin 
 - [ ] **Pending:** Check practice and mastery across all three levels with two older test profiles and a toddler. Verify failed attempts don't unlock, a successful retry does, refresh retains only the right learner's passes, and toddler play is unchanged.
 - [ ] **Pending:** Verify that reading and grammar grow in difficulty: naming/describing/action words and pronouns in sentences, then connections and inference, then multiple clues and clearer language. Listen to the narration and make sure the check teaches through explanations without revealing answers before scoring.
 
+- [ ] **Pending, feasible:** Embed a virtual teacher inside a level. Prototype one narrated grammar lesson where the selected guide turns or gestures while a soft animated pointer and spoken cue highlight the exact word, picture or line being taught. Start with “Mia rolls the red ball. It rolls past the little box.” Point to red when describing the adjective, rolls when explaining the verb, and it when explaining what the pronoun replaces. Keep it scripted, offline and replayable; no live generative teacher or microphone is required for this. Pair cue IDs with short bundled clips so voice speeds cannot drift from the pointer. Support pause, replay, mute, reduced motion with a static outline and a screen-reader-friendly explanation. Verify sync, pointer placement and contrast on narrow and wide screens before expanding.
+
 ### 3. Spoken interaction — after voices and mastery
 - [ ] **Pending:** Prototype parent-approved push-to-talk with a small set of expected answers; use adult or synthetic audio first. No always-on mic, cloud speech, accent scoring, or speech gate for level progression.
 - [ ] **Pending:** Confirm offline recognition on the target Android device, then show a helpful response when the app heard a supported answer. Always give a touch fallback for denial, uncertainty or failure. Store neither test recordings nor transcripts by default.
@@ -49,7 +51,7 @@ Maninder requested a GitHub push after verified milestones. The existing origin 
 
 ### 4. Family-ready validation
 - [ ] **Pending:** Verify grade-appropriate content, narration across all six guides, independent profiles and parent reports, accessible touch targets and screen-reader flow, and progression/end-to-end restart in the browser.
-- [ ] **Pending:** Verify installed Android on a real family device, including cold launch in airplane mode. Browser and native exports are not proof. Ask for one supervised device test when ready.
+- [ ] **Pending:** Verify installed Android on a real family device, including cold launch in airplane mode. Begin the installable family-device build after Maninder confirms the local experience. Browser and native exports are not proof. Do not publish to an app store. Ask for one supervised device test when ready.
 - [ ] **Pending:** Summarize verified coverage, known limitations and remaining decisions. A public release is a separate decision.
 
 ## Evidence log
@@ -59,3 +61,4 @@ Maninder requested a GitHub push after verified milestones. The existing origin 
 | 2026-12-03 | First older story verified locally | Browser completed five scenes, tested a wrong answer and observed saved progress after refresh. Tutor progress and profile isolation are covered by tests. |
 | 2026-12-03 | Mastery levels drafted locally; held | TypeScript, 68 tests, and local web build passed. Older profile unlock flow still needs a full browser walkthrough after voices. |
 | 2026-12-03 | Voice gap confirmed | Guided picnic has a six-voice bank; the general lesson narrator mapping still shares Michael and Heart. Start with a six-voice same-line audition. |
+| 2026-12-03 | Six audition clips verified | scripts/audition-guide-voices.py produced six independent 24 kHz mono WAVs; each had a distinct hash and served on the private 8087 preview. Family listening and app-wide rollout remain pending. |
