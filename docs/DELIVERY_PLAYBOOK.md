@@ -58,6 +58,12 @@ Maninder requested a GitHub push after verified milestones. The existing origin 
 - [ ] **Pending:** Verify installed Android on a real family device, including cold launch in airplane mode. Begin the installable family-device build after Maninder confirms the local experience. Browser and native exports are not proof. Do not publish to an app store. Ask for one supervised device test when ready.
 - [ ] **Pending:** Summarize verified coverage, known limitations and remaining decisions. A public release is a separate decision.
 
+## Family handoff after each testable iteration
+
+Send one update after an iteration passes its checks. Include what changed, what passed or is still unverified, one short activity to try with the children, and one suggested improvement with its learning purpose. Do not send raw agent reports or repeat the same suggestion without new evidence. Ask for observations that will change the next iteration, not for grades or comparisons between children.
+
+Keep a proposal backlog, not an automatic feature commitment. For early play, use simple pictures, naming feelings and choices with immediate consequences. For age five and up, build reasoning through clues and retelling, creativity through alternate endings or designs, healthy habits through sleep/movement/kindness stories, and money habits through age-appropriate choices about saving, spending and sharing. Avoid shaming, ranking, speed pressure, purchasing, advertising or promises about wealth. Suggest changes in this backlog once the current milestone is ready to review.
+
 ## Evidence log
 
 | Date | Result | Evidence / next action |
