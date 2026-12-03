@@ -32,8 +32,8 @@ Maninder requested a GitHub push after verified milestones. The existing origin 
 
 ### 1. Individual guide voices — active
 - [x] **Verified:** Generated a same-line audition for Pip, Sunny, Chase, Doraemon, Princess and K-pop. Use natural General American narration, gentle pacing and distinct synthetic voices. No performer imitation. Review clarity and comfort with a sample containing a pronoun, a verb and an adjective.
-- [ ] **Pending:** Confirm the six preferred voices. Preserve the liked pilot voices where suitable; don't assume the pilot has the right tone for every lesson.
-- [ ] **Pending:** Apply each approved voice consistently to shared words, phrases, lessons, stories, questions, hints and corrections. Inventory every audio path so character selection cannot silently revert normal lessons to a shared default. No network speech calls or model weights in the app.
+- [x] **Owner listening check complete:** Maninder heard all six candidates, said they sounded different and the samples looked good, and singled out Doraemon positively. Use these six candidates for the lesson-wide integration. This is not yet playback verification inside the app.
+- [ ] **In progress:** Apply each approved voice consistently to shared words, phrases, lessons, stories, questions, hints and corrections. Inventory every audio path so character selection cannot silently revert normal lessons to a shared default. No network speech calls or model weights in the app.
 - [ ] **Pending:** Verify all six guide paths with real playback, sound-off behavior, coverage tests, asset checks, download/install size, and family listening. Record any deliberate fallback and don't count it as distinct.
 - [ ] **Pending:** Mark this milestone verified and obtainable for family review before resuming further level work.
 
@@ -62,3 +62,4 @@ Maninder requested a GitHub push after verified milestones. The existing origin 
 | 2026-12-03 | Mastery levels drafted locally; held | TypeScript, 68 tests, and local web build passed. Older profile unlock flow still needs a full browser walkthrough after voices. |
 | 2026-12-03 | Voice gap confirmed | Guided picnic has a six-voice bank; the general lesson narrator mapping still shares Michael and Heart. Start with a six-voice same-line audition. |
 | 2026-12-03 | Six audition clips verified | scripts/audition-guide-voices.py produced six independent 24 kHz mono WAVs; each had a distinct hash and served on the private 8087 preview. Family listening and app-wide rollout remain pending. |
+| 2026-12-03 | Owner approved the listening comparison | Heard each guide in the PC preview. Use the approved candidates in the shared lesson bank; do not repeat the same audition. |
