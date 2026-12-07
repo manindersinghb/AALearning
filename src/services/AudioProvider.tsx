@@ -1,45 +1,63 @@
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { AppState } from 'react-native';
+import type { AudioSource } from 'expo-audio';
 import { useAudioPlayer, useAudioPlayerStatus, setAudioModeAsync } from 'expo-audio';
 import { AudioKey, audio } from '../data/content';
 import { naturalNarration, naturalNarrationReady } from '../data/generatedNarration';
-import { narratorForGuide, resolveNarration } from '../data/voiceProfiles';
-import type { NarratorId } from '../data/voiceProfiles';
+import { guideBank } from '../data/generatedGuideBank';
+import { resolveGuideNarration } from '../data/voiceProfiles';
 import type { GuideId } from '../data/model';
 import { useLearning } from '../state/AppProvider';
 import { releaseRecordingUrl } from './recordings';
-const Context = createContext<{ play: (key: AudioKey, guideOverride?: GuideId) => void; playUri: (uri: string) => void; stop: () => void; error: string | null; isPlaying: boolean }>({ play: () => {}, playUri: () => {}, stop: () => {}, error: null, isPlaying: false });
+const soundOffMessage = 'Sound is off. Tap the sound button to listen.';
+const Context = createContext<{ play: (key: AudioKey, guideOverride?: GuideId) => void; playCue: (key: string, guideOverride: GuideId, fallback?: AudioSource) => void; playSource: (source: AudioSource, guideOverride?: GuideId) => void; playUri: (uri: string) => void; stop: () => void; error: string | null; isPlaying: boolean }>({ play: () => {}, playCue: () => {}, playSource: () => {}, playUri: () => {}, stop: () => {}, error: null, isPlaying: false });
 export function AudioProvider({ children }: { children: React.ReactNode }) {
   const { state } = useLearning();
   const guideId = state.profiles.find(profile => profile.id === state.activeProfileId)?.guideId;
-  const narrator = narratorForGuide(guideId);
+  const activeGuide = guideId ?? 'pip';
+  const current = useRef({ activeGuide, profileId: state.activeProfileId, sound: state.settings.sound });
+  current.current = { activeGuide, profileId: state.activeProfileId, sound: state.settings.sound };
   const player = useAudioPlayer(null);
   const status = useAudioPlayerStatus(player);
   const [error, setError] = useState<string | null>(null);
   const objectUrl = useRef<string | null>(null);
-  const playbackNarrator = useRef<NarratorId | null>(null);
+  const playbackGuide = useRef<GuideId | null>(null);
   const playbackProfile = useRef<string | null>(null);
-  const stop = () => { player.pause(); playbackNarrator.current = null; playbackProfile.current = null; if (objectUrl.current) { releaseRecordingUrl(objectUrl.current); objectUrl.current = null; } };
-  const play = (key: AudioKey, guideOverride?: GuideId) => {
-    if (!state.settings.sound) { setError('Sound is off. Tap the sound button to listen.'); return; }
+  const stop = () => { player.pause(); playbackGuide.current = null; playbackProfile.current = null; if (objectUrl.current) { releaseRecordingUrl(objectUrl.current); objectUrl.current = null; } };
+  const playSource = (source: AudioSource, speaker: GuideId = activeGuide) => {
+    if (!state.settings.sound) { setError(soundOffMessage); return; }
     try {
-      stop(); setError(null);
-      const selectedNarrator = guideOverride ? narratorForGuide(guideOverride) : narrator;
-      const selected = resolveNarration(key, selectedNarrator, naturalNarrationReady ? naturalNarration : {}, audio);
-      if (selected.source === undefined) { setError('This listening example is unavailable.'); return; }
-      playbackNarrator.current = selectedNarrator; playbackProfile.current = state.activeProfileId;
-      player.replace(selected.source); player.play();
+      stop();
+      setError(null);
+      playbackGuide.current = speaker;
+      playbackProfile.current = state.activeProfileId;
+      player.replace(source);
+      player.play();
+    } catch { setError('Tap the speaker to try playback again.'); }
+  };
+  const play = (key: string, guideOverride?: GuideId, fallback?: AudioSource) => {
+    if (!state.settings.sound) { setError(soundOffMessage); return; }
+    try {
+      const selected = resolveGuideNarration<AudioSource>(key, { activeGuide, guideOverride, guideBank, sharedBank: naturalNarrationReady ? naturalNarration : {}, prototype: audio });
+      if (__DEV__ && selected.kind !== 'guide') console.warn('[AA Learning] narration fallback', guideOverride ?? activeGuide, key, selected.kind);
+      if (selected.source === undefined && fallback !== undefined) { playSource(fallback, guideOverride ?? activeGuide); return; }
+      if (selected.source === undefined) { stop(); setError('This listening example is unavailable.'); return; }
+      playSource(selected.source, guideOverride ?? activeGuide);
     } catch { setError('Tap the speaker to try playback again.'); }
   };
   const playUri = (uri: string) => {
-    if (!state.settings.sound) { releaseRecordingUrl(uri); setError('Sound is off. Tap the sound button to listen.'); return; }
-    try { stop(); setError(null); objectUrl.current = uri; player.replace({ uri }); player.play(); } catch { setError('This recording could not be played.'); }
+    if (state.activeProfileId !== current.current.profileId || activeGuide !== current.current.activeGuide) { releaseRecordingUrl(uri); return; }
+    if (!current.current.sound) { releaseRecordingUrl(uri); setError(soundOffMessage); return; }
+    try { stop(); setError(null); objectUrl.current = uri; playbackGuide.current = activeGuide; playbackProfile.current = state.activeProfileId; player.replace({ uri }); player.play(); } catch { setError('This recording could not be played.'); }
   };
   useEffect(() => { void setAudioModeAsync({ playsInSilentMode: true }).catch(() => {}); }, []);
   useEffect(() => { if (status.error) setError('Playback was unavailable. Tap the speaker to try again.'); }, [status.error]);
-  useEffect(() => { if (!state.settings.sound) stop(); }, [state.settings.sound]);
-  useEffect(() => { if (playbackNarrator.current !== narrator || playbackProfile.current !== state.activeProfileId) stop(); }, [narrator, state.activeProfileId]);
+  useEffect(() => {
+    if (!state.settings.sound) stop();
+    else setError(previous => previous === soundOffMessage ? null : previous);
+  }, [state.settings.sound]);
+  useEffect(() => { if (playbackProfile.current !== state.activeProfileId || playbackGuide.current !== activeGuide) stop(); }, [activeGuide, state.activeProfileId]);
   useEffect(() => { const subscription = AppState.addEventListener('change', next => { if (next !== 'active') stop(); }); return () => { subscription.remove(); if (objectUrl.current) releaseRecordingUrl(objectUrl.current); }; }, [player]);
-  return <Context.Provider value={{ play, playUri, stop, error, isPlaying: status.playing }}>{children}</Context.Provider>;
+  return <Context.Provider value={{ play, playCue: play, playSource, playUri, stop, error, isPlaying: status.playing }}>{children}</Context.Provider>;
 }
 export function useLessonAudio() { return useContext(Context); }
