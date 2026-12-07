@@ -49,3 +49,13 @@ Expo Go depends on the development server and is not the offline cold-start test
 - [ ] Check profile/progress persistence, recording, replay after restart and deletion.
 
 An installable APK and the standalone checks have not yet been completed. See `VERIFICATION.md` for checks already performed on the framework.
+
+## Offline spoken-answer pilot (not enabled)
+
+Start with one optional Level 1 practice prompt, "Which word describes the ball?", with the present tap response left available. Verify with adults or synthetic samples first. Do not enable on the family device until the checks below pass.
+
+- Parent approval is per learner and specifically for spoken-answer recognition, separate from saving a practice recording. Before approval, keep the microphone idle and continue to offer taps.
+- On Android 12 (API 31) and newer, use only the dedicated on-device recognizer. Require an available recognizer and a verified locally installed US English model before starting a session; a request to prefer offline is not proof. If capability cannot be verified, offer taps. Do not fall back to the default recognizer or download a model automatically. See [SpeechRecognizer](https://developer.android.com/reference/android/speech/SpeechRecognizer).
+- Use one explicit press-to-start with a visible listening state, a stop/cancel control and a deadline. Stop and discard late results on dialog exit, timeout, app background, learner switch, or consent removal. Denial, unavailable model, and uncertainty all keep the tap route usable.
+- Evaluate only the agreed word (or a short, exact accepted phrase); never carry the transcript out of the native recognizer, save it, log it, send it, or use it for scoring/accent evaluation. Show a neutral "Try tapping an answer" if recognition is uncertain. Only the confirmed practice outcome may change the current screen; level checks remain touch-only.
+- Verify cold launch in airplane mode in a standalone test build, not Expo Go. Exercise accepted word, wrong word, silence, no installed model, permission denial, consent revoked, close during listening, and rapid profile switch. Confirm no captured audio or text is retained and the quiet/unsupported path never records. Report device and OS, never the PIN or a recording.
