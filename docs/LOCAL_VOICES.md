@@ -44,3 +44,37 @@ npm run voices:local -- --generate   # both complete banks, then activation
 `scripts/local-voices.config.json` selects voices and pace. Content/settings/model hashes identify each generated pack, so changing a voice or script creates another pack without destroying the prior one. Audio is 24 kHz mono PCM-16 WAV. The two complete banks are activated together only after all 106 files pass hash checks. Parent recordings and progress are untouched.
 
 Generation has no speech API calls. Technical checks cover files, integrity, format, non-silence and clipping; they do not establish human-level naturalness or pronunciation accuracy. The user accepted the overall male/female voice quality and approved continuing with this setup. Keep checking individual-word pronunciation as lessons expand.
+
+## Guided picnic pilot
+
+Open the local home screen and choose **Try a guided lesson**. Each guide reads its own introduction, prompts, hints, examples and closing line. The child answers with picture taps and chooses when to move on.
+
+The Kokoro pilot voices are Pip/Michael, Sunny/Puck, Doraemon/Fenrir, Princess Luna/Heart and Nova/Bella. Chase uses the reference-based pack described below. Run `npm run voices:local -- --tutor` to rebuild the original Kokoro bank from `src/data/tutorLesson.json`.
+
+For family review, compare guide introductions, then listen to the same apple question in a few voices. Mark any words that sound clipped, flat or unclear. Use the preferred voices and timing for a story with interactive pauses before expanding to the remaining lessons.
+
+### Chase picnic and drawer story
+
+In the guided lesson picker, Chase reads the picnic introduction. **Hear the original sample** plays the WAV the user preferred and **Play the drawer story** opens the two-turn listening exercise using cuts from that recording. The source dialogue matches Qwen's Voice Design demo example. The WAV contains no stock speaker ID.
+
+Chase's 11 picnic clips use PocketTTS INT8 with the original top-drawer cue as the synthetic voice reference. Each clip's caption and hash are recorded in the pack manifest. A local transcription check covered all 11 lines, accepting the spelling variants of *pear* that sound the same. Family listening is the check for warmth and delivery.
+
+For development, install `sherpa-onnx==2.0.1` and its core dependency together into the shared Sherpa runtime at `.cache/tts/chase-zipvoice/runtime` using the project Python environment. Put the seven PocketTTS model files from the [official CPU example](https://k2-fsa.github.io/sherpa/onnx/tts/pocket.html) in `.cache/tts/chase-pocket/models`. Generate the pack with `npm run voices:local -- --chase` or use `--chase --sample` for three review clips in the cache. Use `--chase --reuse <pack-id>` to copy clips whose text and generation settings match a prior pack. Authored overrides live in `src/data/chasePicnicScript.json`.
+
+
+## Interactive picnic story - 20 November 2026
+
+Open **Try a guided lesson**, choose **Chase** or **Doraemon**, then **Play Mia's picnic story**. Three picture scenes practice under/on, a polite request and helping a friend. Each answer triggers a short scripted response; the child chooses when to continue. Spoken choice previews, replay, hints and a say-it-with-me example support the conversation. This pilot does not request a microphone, assess speech or save curriculum progress.
+
+Each guide has 13 bundled clips. Chase uses the approved synthetic reference with local PocketTTS INT8; Doraemon keeps Kokoro Fenrir at speed 0.97. Scripted turns live in src/data/tutorStory.json. Regenerate using npm run voices:local -- --story --guide chase or --guide doraemon. Unchanged verified clips are reused; --retry-cue <cue-id> regenerates one line. Runtime environments and weights remain under .cache/tts/.
+
+All 26 active clips passed hash, PCM format, duration, non-silence and clipping checks and are present in the web export. A local developer transcription review matched the lines, allowing the natural contraction Here is/Here's in Chase's response. These checks support content review; family listening still determines warmth, pronunciation and pacing.
+
+
+## Narrated grammar teacher - 7 December 2026
+
+Level 1's Follow your guide uses four teacher:* cues: the whole sentence, adjective, verb and pronoun. The visible word outline and its narration share one cue ID. Each explanation stays on the chosen word until the learner chooses another; no estimated duration controls the pointer. All six approved guide profiles have the same four authored scripts in their own voices. Pause/resume keeps the existing player source, replay starts the same cue, and mute retains the explanation. Closing practice, switching learner/guide and muting cancel the old paused session.
+
+Teacher scripts and word positions live in src/data/teacherLesson.json. Rebuild with the existing project Python scripts/generate-guide-bank.py --full and verify with --verify-full. The bank contains 1,934 distinct MP3 files, with 24 teacher clips adding 601,560 bytes; the prior 1,910 guide/cue records are unchanged. Full local integrity/decoding and export SHA-256 checks passed. Family listening to the new lines and native playback remain separate checks.
+
+Use npm run build:web followed by npm run preview:web -- --port 8081 for a loopback-only preview of dist/web. Expo development preview remains npm run web. No publishing occurs in either command.

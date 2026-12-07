@@ -92,3 +92,33 @@ The web preview has no service worker; offline browser cold start is outside thi
 ## v1.0.0 browser release preparation — 4 November 2026
 
 TypeScript, guardrails, 58 tests across 12 suites and the dedicated production web export pass. The release-output check reports 644 files, 609 WAV assets (556 current references plus 53 legacy fallbacks), 164.67 MiB and zero model weights. Web output is isolated in dist/web, separate from dist/android. Package, lockfile and Expo app versions match 1.0.0. GitHub/Vercel publication is recorded separately in DEPLOYMENT.md after confirmed success; no physical Android validation is implied.
+
+## Hosted v1 check — 4 November 2026
+
+https://aalearning.vercel.app/ returns HTTP 200 from Vercel. GitHub reports successful Vercel deployment for source commit bb34fbbf31f3eeaf156c5d3af7baa70111f6eb7a, which is tagged v1.0.0. GitHub verification run 41876435546 passed on Linux, including install, guardrails, TypeScript, all 58 tests, web export and release-output checks.
+
+A fresh browser profile showed the three age paths. Color friends usage narration entered the listening state; all three vocabulary steps completed, the activity saved and its one-discovery count survived a full refresh. Both hosted Michael and Heart apple references match the local release files by SHA-256. The browser recorded no warnings/errors during the review. This is technical playback/availability evidence, not a new pronunciation evaluation. No microphone or parent-PIN testing was performed. Screenshots remain local and ignored by Git.
+
+
+## Interactive picnic story browser iteration - 20 November 2026
+
+TypeScript, guardrails and all 62 tests across 13 suites pass. Four story behavior tests cover hints without advancement, separate guide narration, spoken-choice previews, rehearsal, completion, muted operation and stopping audio on close/back.
+
+Browser review completed Chase's three scenes, including incorrect-answer hints, a spoken-choice preview, the polite-request rehearsal and the ending. Doraemon's introduction, first question, hint and replay also entered playback. The 390 x 844 phone viewport had a document width of 390 pixels and reachable story controls. The final checked browser session reported no warnings or errors. Screenshots: docs/previews/mia-story-browser.jpg and docs/previews/mia-story-phone.jpg (local and ignored).
+
+The production web export and release-output check pass: 750 files, 715 WAV assets, 178.99 MiB and zero model weights. All 26 active story clips match their manifests and are present in the export by SHA-256. Audio integrity and local developer transcription checks pass, allowing one natural contraction in Chase's script. Family listening and physical Android validation remain pending. This iteration is available in the local preview; it has not been published.
+
+
+## Reading levels and recorded grammar teacher - 7 December 2026
+
+Existing synthetic-learner browser evidence confirms failed checks, exact 4/5 retries, all three level passes, reload persistence, a second older learner and toddler exclusion. New behavior tests cover explanation timing, clean retry, duplicate prevention and separate parent summaries. One Level 3 rewrite prompt now explicitly requires naming the carrier and the object.
+
+Level 1 practice now shares the sentence and word positions in teacherLesson.json with four recorded teacher cues per guide. All 1,934 guide-bank MP3s passed full integrity/decoding and web-export SHA-256 checks; existing 1,910 entries are unchanged. New teacher assets total 601,560 bytes. TypeScript, 86 tests / 18 suites, guardrails and web release-output checks passed. The final wording-only fix also passed six focused teacher tests.
+
+Browser checks used generic Big Explorer data on localhost. Verified Chase's three explanations, whole-sentence audio, pause/resume, replay, reset, muted reading and transition into the unanswered check. Princess Luna also played and paused the new sentence/explanation clips. Final desktop and 390 x 844 layouts show the pointer on the intended word, readable explanations and reachable scrollable controls; phone document width equals 390 pixels. Final console review showed no warnings or errors. Screenshots remain local under docs/previews/grammar-teacher-desktop.jpg and grammar-teacher-phone.jpg. No PIN or microphone permissions were changed.
+
+Expo's development bundle caused repeated browser timeouts during QA. A project-runner static preview now serves only the verified dist/web export on loopback. Syntax and 21 HTTP checks cover HTML/HEAD, asset MIME, audio byte ranges, invalid requests and traversal rejection. Run npm run preview:web -- --port 8081 to keep the established review address. npm run web still starts Expo development mode.
+
+Final web output: 2,705 files, 1,934 MP3s, 736 legacy WAVs, 244.81 MiB and no model weights. This is a web export size, not an Android install measurement. Family listening to the new lines, native offline/recording/backup behavior and release approval remain open. These local changes have not been pushed or deployed.
+
+The focused teacher module/audio/preview checkpoint is local main commit a5a0873c4c9ad5306b346addbb345d3c66bdf599. Story and mastery integration drafts remain preserved separately in the working checkout; this checkpoint is not a new release.
