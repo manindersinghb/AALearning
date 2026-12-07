@@ -1,0 +1,106 @@
+{
+  "guides": {
+    "pip": {
+      "voice": "am_michael",
+      "speed": 0.98,
+      "intro": "Hey, explorer! I’m packing a picnic. Want to help?"
+    },
+    "labrador": {
+      "voice": "am_puck",
+      "speed": 1,
+      "intro": "Oh, a picnic! Can you help me find the fruit?"
+    },
+    "chase": {
+      "voice": "am_onyx",
+      "speed": 0.95,
+      "intro": "Hey, teammate! I could use a hand packing our picnic."
+    },
+    "doraemon": {
+      "voice": "am_fenrir",
+      "speed": 0.97,
+      "intro": "Hmm, what should go in our picnic basket? Let’s find out!"
+    },
+    "princess": {
+      "voice": "af_heart",
+      "speed": 0.95,
+      "intro": "Hello, friend. Come help me choose some fruit for our picnic."
+    },
+    "kpop": {
+      "voice": "af_bella",
+      "speed": 1,
+      "intro": "Hey, friend! I’ve got the picnic basket. Will you pick the fruit?"
+    }
+  },
+  "rounds": {
+    "apple": {
+      "prompt": "Can you find the red apple?",
+      "hint": "Look for the apple that’s the color of a strawberry.",
+      "correct": "There it is! The apple is red. Can you say that with me?",
+      "answer": "red-apple",
+      "options": [
+        {
+          "id": "green-apple",
+          "label": "Green apple",
+          "emoji": "🍏"
+        },
+        {
+          "id": "red-apple",
+          "label": "Red apple",
+          "emoji": "🍎"
+        },
+        {
+          "id": "grapes",
+          "label": "Purple grapes",
+          "emoji": "🍇"
+        }
+      ]
+    },
+    "banana": {
+      "prompt": "Now we need a yellow banana. Which one is it?",
+      "hint": "Look for the long, curved fruit. A banana is yellow.",
+      "correct": "You found it! The banana is yellow.",
+      "answer": "banana",
+      "options": [
+        {
+          "id": "banana",
+          "label": "Yellow banana",
+          "emoji": "🍌"
+        },
+        {
+          "id": "pear",
+          "label": "Green pear",
+          "emoji": "🍐"
+        },
+        {
+          "id": "blueberries",
+          "label": "Blueberries",
+          "emoji": "🫐"
+        }
+      ]
+    },
+    "pear": {
+      "prompt": "One more for our picnic. Where’s the green pear?",
+      "hint": "Look for the green fruit with a wide bottom.",
+      "correct": "Yes! The pear is green. In it goes!",
+      "answer": "pear",
+      "options": [
+        {
+          "id": "red-apple",
+          "label": "Red apple",
+          "emoji": "🍎"
+        },
+        {
+          "id": "banana",
+          "label": "Yellow banana",
+          "emoji": "🍌"
+        },
+        {
+          "id": "pear",
+          "label": "Green pear",
+          "emoji": "🍐"
+        }
+      ]
+    }
+  },
+  "finish": "Our basket is ready! Thanks for helping me pack our picnic."
+}

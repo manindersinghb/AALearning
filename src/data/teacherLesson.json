@@ -1,0 +1,41 @@
+{
+  "id": "level-one-word-jobs",
+  "sentence": "Mia rolls the red ball. It rolls past the little box.",
+  "sentenceCue": "teacher:sentence",
+  "words": [
+    "Mia",
+    "rolls",
+    "the",
+    "red",
+    "ball.",
+    "It",
+    "rolls",
+    "past",
+    "the",
+    "little",
+    "box."
+  ],
+  "clues": [
+    {
+      "id": "adjective",
+      "cue": "teacher:adjective",
+      "wordIndex": 3,
+      "word": "red",
+      "text": "Red describes the ball. A describing word like red is an adjective."
+    },
+    {
+      "id": "verb",
+      "cue": "teacher:verb",
+      "wordIndex": 1,
+      "word": "rolls",
+      "text": "Rolls tells what Mia does. An action word like rolls is a verb."
+    },
+    {
+      "id": "pronoun",
+      "cue": "teacher:pronoun",
+      "wordIndex": 5,
+      "word": "it",
+      "text": "It stands for the ball, so we do not have to repeat the ball. A word like it is a pronoun."
+    }
+  ]
+}

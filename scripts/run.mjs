@@ -14,12 +14,13 @@ const env = {
 };
 const mode = process.argv[2] ?? 'start';
 const commands = {
+  preview: [],
   start: ['start'], web: ['start', '--web', '--port', '8081'],
   phone: ['start', '--go', '--lan', '--port', '8082'],
   android: ['start', '--android'], build: ['export', '--platform', 'web', '--output-dir', 'dist/web'],
   buildAndroid: ['export', '--platform', 'android', '--output-dir', 'dist/android'],
 };
-if (!commands[mode]) throw new Error('Use start, web, phone, android, build or buildAndroid.');
+if (!commands[mode]) throw new Error('Use start, web, phone, android, build, buildAndroid or preview.');
 const args = [...commands[mode], ...process.argv.slice(3)];
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--output-dir') {
@@ -27,6 +28,7 @@ for (let i = 0; i < args.length; i++) {
     projectPath(args[++i]);
   } else if (args[i].startsWith('--output-dir=')) projectPath(args[i].slice('--output-dir='.length));
 }
-const child = spawn(process.execPath, [join(root, 'node_modules', 'expo', 'bin', 'cli'), ...args], { cwd: root, env, stdio: 'inherit' });
+const entry = mode === 'preview' ? projectPath('scripts/preview-web.mjs') : join(root, 'node_modules', 'expo', 'bin', 'cli');
+const child = spawn(process.execPath, [entry, ...args], { cwd: root, env, stdio: 'inherit' });
 child.on('exit', code => process.exit(code ?? 1));
 for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => child.kill(signal));

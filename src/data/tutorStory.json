@@ -1,0 +1,75 @@
+{
+  "id": "tutor-mia-picnic",
+  "title": "A picnic with Mia",
+  "intro": "Let's help our friend get ready for a picnic.",
+  "finish": "Our picnic is ready! Thanks for helping.",
+  "practice": "Can I have the ball, please?",
+  "direct": "Give it here!",
+  "scenes": [
+    {
+      "id": "bench",
+      "picture": "bench",
+      "description": "A red ball is under a wooden bench.",
+      "prompt": "Oh! The ball rolled under the bench. Where is it?",
+      "hint": "Look below the seat. The ball is under the bench.",
+      "correct": "Yes! The ball is under the bench.",
+      "answer": "under",
+      "options": [
+        {
+          "id": "on",
+          "label": "On the bench",
+          "emoji": "⬆️"
+        },
+        {
+          "id": "under",
+          "label": "Under the bench",
+          "emoji": "⬇️"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "picture": "ask",
+      "description": "Mia is holding the red ball.",
+      "prompt": "Mia has the ball. What can we say?",
+      "hint": "Try asking with please.",
+      "correct": "That was a kind question. Here is the ball.",
+      "answer": "please",
+      "options": [
+        {
+          "id": "please",
+          "label": "Can I have the ball, please?",
+          "emoji": "💬",
+          "audio": "practice"
+        },
+        {
+          "id": "demand",
+          "label": "Give it here!",
+          "emoji": "💬",
+          "audio": "direct"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "picture": "help",
+      "description": "Mia's cup is lying on the grass.",
+      "prompt": "Oh! Mia dropped her cup. What could we do?",
+      "hint": "Mia needs her cup. Let's help her.",
+      "correct": "You picked up the cup. That was kind.",
+      "answer": "help",
+      "options": [
+        {
+          "id": "walk",
+          "label": "Keep walking",
+          "emoji": "🚶"
+        },
+        {
+          "id": "help",
+          "label": "Pick up the cup",
+          "emoji": "🤝"
+        }
+      ]
+    }
+  ]
+}

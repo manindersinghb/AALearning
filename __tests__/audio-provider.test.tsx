@@ -4,15 +4,16 @@ import { fireEvent, render, screen } from '@testing-library/react-native';
 import { initialState, type AppState } from '../src/data/model';
 import { AudioProvider, useLessonAudio } from '../src/services/AudioProvider';
 
-const mockPlayer = { replace: jest.fn(), play: jest.fn(), pause: jest.fn() };
+const mockPlayer = { replace: jest.fn(), play: jest.fn(), pause: jest.fn(), playing: false };
 const mockRelease = jest.fn();
 let mockState: AppState;
+let delayedResume: ReturnType<typeof useLessonAudio>['resume'];
 let delayedReplay: ReturnType<typeof useLessonAudio>['playUri'];
 const syntheticUri = 'blob:qa-synthetic-clip';
 
 jest.mock('expo-audio', () => ({
   useAudioPlayer: () => mockPlayer,
-  useAudioPlayerStatus: () => ({ playing: false }),
+  useAudioPlayerStatus: () => ({ playing: mockPlayer.playing }),
   setAudioModeAsync: jest.fn().mockResolvedValue(undefined),
 }));
 jest.mock('../src/state/AppProvider', () => ({ useLearning: () => ({ state: mockState }) }));
@@ -35,6 +36,11 @@ function Controls() {
     <Pressable accessibilityRole="button" onPress={() => a.playUri(syntheticUri)}><Text>Replay</Text></Pressable>
     <Pressable accessibilityRole="button" onPress={() => { delayedReplay = a.playUri; }}><Text>Capture replay</Text></Pressable>
     <Pressable accessibilityRole="button" onPress={() => delayedReplay('blob:qa-delayed-clip')}><Text>Late replay</Text></Pressable>
+    <Pressable accessibilityRole="button" onPress={a.pause}><Text>Pause</Text></Pressable>
+    <Pressable accessibilityRole="button" onPress={a.resume}><Text>Resume</Text></Pressable>
+    <Pressable accessibilityRole="button" onPress={() => { delayedResume = a.resume; }}><Text>Capture resume</Text></Pressable>
+    <Pressable accessibilityRole="button" onPress={() => delayedResume()}><Text>Late resume</Text></Pressable>
+    {a.isPaused && <Text>Paused</Text>}
     {a.error && <Text>{a.error}</Text>}
   </>;
 }
@@ -44,6 +50,9 @@ const press = (name: string) => fireEvent.press(screen.getByRole('button', { nam
 
 beforeEach(() => {
   jest.clearAllMocks();
+  mockPlayer.playing = false;
+  mockPlayer.play.mockImplementation(() => { mockPlayer.playing = true; });
+  mockPlayer.pause.mockImplementation(() => { mockPlayer.playing = false; });
   mockState = structuredClone(initialState);
   mockState.activeProfileId = mockState.profiles[0]!.id;
   mockState.profiles[0]!.guideId = 'pip';
@@ -105,4 +114,45 @@ test('profile switching releases local replay and rejects a late replay from the
   expect(mockRelease).toHaveBeenLastCalledWith('blob:qa-delayed-clip');
   expect(mockPlayer.replace).not.toHaveBeenCalled();
   expect(mockPlayer.play).not.toHaveBeenCalled();
+});
+
+test('pause resumes the same source, while mute cancels the paused session', async () => {
+  const result = await render(view());
+  await press('Word');
+  await press('Pause');
+  expect(screen.getByText('Paused')).toBeOnTheScreen();
+  mockPlayer.play.mockClear();
+  mockPlayer.replace.mockClear();
+  await press('Resume');
+  expect(mockPlayer.play).toHaveBeenCalledTimes(1);
+  expect(mockPlayer.replace).not.toHaveBeenCalled();
+  expect(screen.queryByText('Paused')).not.toBeOnTheScreen();
+  await press('Pause');
+  mockPlayer.play.mockClear();
+  mockState = { ...mockState, settings: { ...mockState.settings, sound: false } };
+  await result.rerender(view());
+  await press('Resume');
+  expect(mockPlayer.play).not.toHaveBeenCalled();
+  expect(screen.queryByText('Paused')).not.toBeOnTheScreen();
+  mockState = { ...mockState, settings: { ...mockState.settings, sound: true } };
+  await result.rerender(view());
+  await press('Resume');
+  expect(mockPlayer.play).not.toHaveBeenCalled();
+});
+
+test('a delayed resume from a previous learner cannot restart the new learner audio', async () => {
+  const result = await render(view());
+  await press('Word');
+  await press('Pause');
+  await press('Capture resume');
+  mockState.profiles[1]!.guideId = 'pip';
+  mockState = { ...mockState, activeProfileId: mockState.profiles[1]!.id };
+  await result.rerender(view());
+  await press('Word');
+  await press('Pause');
+  mockPlayer.play.mockClear();
+  await press('Late resume');
+  expect(mockPlayer.play).not.toHaveBeenCalled();
+  await press('Resume');
+  expect(mockPlayer.play).toHaveBeenCalledTimes(1);
 });

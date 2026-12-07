@@ -7,6 +7,7 @@
   "scripts": {
     "start": "node scripts/run.mjs start",
     "web": "node scripts/run.mjs web",
+    "preview:web": "node scripts/run.mjs preview",
     "phone": "node scripts/run.mjs phone",
     "voices:local": "node scripts/run-local-tts.mjs",
     "curriculum:sync": "node --experimental-strip-types scripts/sync-curriculum.mjs",
