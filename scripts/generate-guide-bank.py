@@ -81,7 +81,7 @@ def catalogs():
     regular = read_json(ROOT / "scripts/narration-scripts.json")
     tutor = read_json(ROOT / "src/data/tutorLesson.json")
     story = read_json(ROOT / "src/data/tutorStory.json")
-    teacher = read_json(ROOT / "src/data/teacherLesson.json")
+    teachers = [read_json(ROOT / "src/data" / name) for name in ("teacherLesson.json", "teacherLevelTwo.json")]
     profiles = tutor["guides"]
     if set(profiles) != set(GUIDES):
         raise ValueError("The authored tutor guide list differs from the six-guide contract.")
@@ -102,15 +102,16 @@ def catalogs():
     for scene in story["scenes"]:
         for kind in ("prompt", "hint", "correct"):
             add(common, f"story:{scene['id']}-{kind}", scene[kind])
-    if " ".join(teacher["words"]) != teacher["sentence"]:
-        raise ValueError("Teacher tokens do not match the narrated sentence.")
-    add(common, teacher["sentenceCue"], teacher["sentence"])
-    for clue in teacher["clues"]:
-        if not isinstance(clue["wordIndex"], int) or not 0 <= clue["wordIndex"] < len(teacher["words"]):
-            raise ValueError("Teacher word position is invalid.")
-        if teacher["words"][clue["wordIndex"]].lower().rstrip(".") != clue["word"].lower():
-            raise ValueError("Teacher clue does not point at its authored word.")
-        add(common, clue["cue"], clue["text"])
+    for teacher in teachers:
+        if " ".join(teacher["words"]) != teacher["sentence"]:
+            raise ValueError("Teacher tokens do not match the narrated sentence.")
+        add(common, teacher["sentenceCue"], teacher["sentence"])
+        for clue in teacher["clues"]:
+            if not isinstance(clue["wordIndex"], int) or not 0 <= clue["wordIndex"] < len(teacher["words"]):
+                raise ValueError("Teacher word position is invalid.")
+            if teacher["words"][clue["wordIndex"]].lower().rstrip(".") != clue["word"].lower():
+                raise ValueError("Teacher clue does not point at its authored word.")
+            add(common, clue["cue"], clue["text"])
     full = {}
     for guide in GUIDES:
         by_guide = common.copy()

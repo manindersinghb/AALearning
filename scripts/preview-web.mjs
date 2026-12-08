@@ -31,10 +31,37 @@ function rangeFor(header, size) {
   return first < size && first <= end ? { start: first, end } : false;
 }
 
+function previewDirectoryName(value) {
+  const match = typeof value === 'string' ? value.match(/^dist\/(web|qa-six-voices-[\w-]+)$/) : null;
+  if (!match || match[0] !== value) throw new Error('Use dist/web or a dedicated dist/qa-six-voices-* export.');
+  return value;
+}
+
+export function parsePreviewOptions(args) {
+  const options = { port: 8087, directory: 'dist/web' };
+  const seen = new Set();
+  for (let i = 0; i < args.length; i += 2) {
+    const flag = args[i], value = args[i + 1];
+    if (!['--port', '--directory'].includes(flag) || seen.has(flag) || typeof value !== 'string' || value.startsWith('--')) {
+      throw new Error('Use npm run preview:web -- --port 8087 --directory dist/qa-six-voices-review.');
+    }
+    seen.add(flag);
+    if (flag === '--directory') options.directory = previewDirectoryName(value);
+    else {
+      if (!/^\d+$/.test(value)) throw new Error('Port must be between 1 and 65535.');
+      options.port = Number(value);
+      if (!Number.isInteger(options.port) || options.port < 1 || options.port > 65535) throw new Error('Port must be between 1 and 65535.');
+    }
+  }
+  return options;
+}
+
 /** Serve this export only. Importing the helper does not open a listening socket. */
-export function createPreviewServer() {
-  const directory = projectPath('dist/web');
+export function createPreviewServer(directoryName = 'dist/web') {
+  const directory = projectPath(previewDirectoryName(directoryName));
   const base = realpathSync(directory);
+  const dist = realpathSync(projectPath('dist'));
+  if (base === dist || !inside(dist, base)) throw new Error('Preview export must resolve inside dist.');
   const index = realpathSync(projectPath(join(directory, 'index.html')));
   if (!inside(base, index) || !statSync(index).isFile()) throw new Error('Run npm run build:web before previewing.');
   return createServer((request, response) => {
@@ -78,13 +105,8 @@ export function createPreviewServer() {
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const args = process.argv.slice(2);
-  if (args.length && (args.length !== 2 || args[0] !== '--port' || !/^\d+$/.test(args[1]))) {
-    throw new Error('Use npm run preview:web -- --port 8087.');
-  }
-  const port = args.length ? Number(args[1]) : 8087;
-  if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Port must be between 1 and 65535.');
-  const server = createPreviewServer();
+  const { port, directory } = parsePreviewOptions(process.argv.slice(2));
+  const server = createPreviewServer(directory);
   server.on('error', error => { console.error('Local preview could not start:', error.code ?? error.message); process.exitCode = 1; });
   server.listen(port, '127.0.0.1', () => console.log('Local web export: http://127.0.0.1:' + port + '/'));
 }

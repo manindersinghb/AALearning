@@ -1,5 +1,5 @@
 {
-  "bytes": 49780680,
+  "bytes": 50481480,
   "codec": {
     "bitrate_mode": "CONSTANT",
     "compression_level": 0.8,
@@ -1889,6 +1889,34 @@
         "kbps": 40.0,
         "seconds": 0.816,
         "sha256": "cf20e25bfe625655bf69090008e51c785a78418aeb7ebae123e14d9e1fb3131c"
+      },
+      "teacher-two:pronoun": {
+        "bytes": 24360,
+        "file": "clips/722014b519656f3d18cf26071a9937cb4bdc6e21ef3a1a5cf7620e8bf8ff6a46.mp3",
+        "kbps": 40.0,
+        "seconds": 4.872,
+        "sha256": "d106b0686cecd888dd0f59e0466d16eb4b8a52cdc77a60a1f8b49695d824e3b3"
+      },
+      "teacher-two:reason": {
+        "bytes": 31800,
+        "file": "clips/b03446f3287b102de8e9cc79d6f20aba7ec61d9ef33dd5a3644b2b376849f84c.mp3",
+        "kbps": 40.0,
+        "seconds": 6.36,
+        "sha256": "f82516de2121a61c17865d76202a7bc691b833895840dacf3daad6d5e7ec58d5"
+      },
+      "teacher-two:result": {
+        "bytes": 30240,
+        "file": "clips/0a75b0618d2aafa863141beca60546dd9695fceb1318017ca949f0b3a704cb03.mp3",
+        "kbps": 40.0,
+        "seconds": 6.048,
+        "sha256": "81f1cd99e07d388801d1126ef45e41e1e6968d845a61e78b58af6ff9217d6d13"
+      },
+      "teacher-two:sentence": {
+        "bytes": 34200,
+        "file": "clips/71db1321468c45069e0fac12979f1105a15df4d2d6853727e2dd9639691a078d.mp3",
+        "kbps": 40.0,
+        "seconds": 6.84,
+        "sha256": "d0158a531382b70836026f3cf96b3986c0d9b0953d51407216e695261c7647e7"
       },
       "teacher:adjective": {
         "bytes": 26880,
@@ -4146,6 +4174,34 @@
         "seconds": 0.792,
         "sha256": "0919ca044e36266ba34e713010f1bc4093464b203ccc306a6188758966a09d2d"
       },
+      "teacher-two:pronoun": {
+        "bytes": 21240,
+        "file": "clips/02c09e7e5bfc8a632f75a1e3fc416d35fcfaf4d6194e1e2e46cc486f251500d1.mp3",
+        "kbps": 40.0,
+        "seconds": 4.248,
+        "sha256": "771b2b89544d58d0e56992cbaffd77ec865311c0c6005fb374531919388d5dd6"
+      },
+      "teacher-two:reason": {
+        "bytes": 32280,
+        "file": "clips/63eed86b36c4157900f64ea53b3c6b2fcbdd00111068eed5c7a2a0dbc17a7696.mp3",
+        "kbps": 40.0,
+        "seconds": 6.456,
+        "sha256": "527dd31d8b6e3b6408e0abf987aca1f7c4d7df116d494dd309fd72db6cb6c0b2"
+      },
+      "teacher-two:result": {
+        "bytes": 29040,
+        "file": "clips/a8a96d81b89d17eeee288670e7a6d0e85052d99ded9c4905ef00d75da9bbfc5a.mp3",
+        "kbps": 40.0,
+        "seconds": 5.808,
+        "sha256": "3463e505ad04099dc7356859a40346a4444d9d3f0c7c2c02240d1e8a0c9a6d61"
+      },
+      "teacher-two:sentence": {
+        "bytes": 32160,
+        "file": "clips/00c29214fc7b7af5c481bbd17b9eb88e3bfb3e0f535957a99157c77aa9110172.mp3",
+        "kbps": 40.0,
+        "seconds": 6.432,
+        "sha256": "dc8d3de1c5e86fc3169a9693f4cf8a10bb1cb81e761c3986c5103c93f61d8a62"
+      },
       "teacher:adjective": {
         "bytes": 24240,
         "file": "clips/711d9b15f158e353dddb7ff380dbdfa64569007792c480d96c01666e32e2b9bc.mp3",
@@ -6401,6 +6457,34 @@
         "kbps": 40.0,
         "seconds": 0.936,
         "sha256": "0d74ccf641c10eaf497f4ba5564a9b69152e60433a801099d81f3a92d50b0736"
+      },
+      "teacher-two:pronoun": {
+        "bytes": 21240,
+        "file": "clips/1b0f65c6006fa037df96ca8a4f651884f02fc27139a4e8bfdcd4ae39ee6f4182.mp3",
+        "kbps": 40.0,
+        "seconds": 4.248,
+        "sha256": "8b900763815300c1da9b4a19ce5ca0acba8124b8e88b61948b3f1153f4e0698a"
+      },
+      "teacher-two:reason": {
+        "bytes": 31920,
+        "file": "clips/21192931f3e07a73a0e16d9e3b2f3f8834a6fa1dcdb75677770ace4fea82400d.mp3",
+        "kbps": 40.0,
+        "seconds": 6.384,
+        "sha256": "28a05cd9e78ebd25c7c34ec89e4a84fa7d5f6120a764222996c347a53fdac25a"
+      },
+      "teacher-two:result": {
+        "bytes": 29280,
+        "file": "clips/98790c79e18d8a42f9e769d9ee1d0d8b1b87a4767c14fe072fbc457f4a2bfdc2.mp3",
+        "kbps": 40.0,
+        "seconds": 5.856,
+        "sha256": "971863862e84e9eb182a998216e67f03ae898777cc2216d76b5bd48386097334"
+      },
+      "teacher-two:sentence": {
+        "bytes": 32400,
+        "file": "clips/98c11c56c2bdc26e2d3cb8fce35c4df2d73a7a604e11a7bb5738b1216ca6afb1.mp3",
+        "kbps": 40.0,
+        "seconds": 6.48,
+        "sha256": "d948feaf4cee665aa3f8547fb7b83006098e7dd06b3a518f343edcf39ea23803"
       },
       "teacher:adjective": {
         "bytes": 25320,
@@ -8658,6 +8742,34 @@
         "seconds": 0.84,
         "sha256": "98b13e44c405d4733196e50e333e91939b658202acafdcb348efa92cd2b6b5e9"
       },
+      "teacher-two:pronoun": {
+        "bytes": 21480,
+        "file": "clips/34a4263ad5eaf84f403e834295c0bc2e6b2ddcb2ca6fc3c74594f6a2200625e0.mp3",
+        "kbps": 40.0,
+        "seconds": 4.296,
+        "sha256": "ffd3aca1f3e3b80d44695d8e76d714bb0e7ed7f53eefabfd55be459903388024"
+      },
+      "teacher-two:reason": {
+        "bytes": 31320,
+        "file": "clips/eca2971d779d3a244e1baec1db84be73b91121babcdf5a4b6b9ccbbe59dd45f8.mp3",
+        "kbps": 40.0,
+        "seconds": 6.264,
+        "sha256": "8c8b6cb2404b426390a2286fac46e7ddfad31a0b77dee2a23808f9b3764f4d4d"
+      },
+      "teacher-two:result": {
+        "bytes": 28800,
+        "file": "clips/0192c88bfef0afcd061fbd3f505886209885875dc8952ff3d75401de0b46fc8c.mp3",
+        "kbps": 40.0,
+        "seconds": 5.76,
+        "sha256": "e52c6f9520daec6e35b75575a30402cf4f69da4bb6962772d8c2ba7bd5df6011"
+      },
+      "teacher-two:sentence": {
+        "bytes": 32880,
+        "file": "clips/d404115504e78f5415b37bd9f93640a3b957122cb8ca0f61d7f3f2ecb59eaba7.mp3",
+        "kbps": 40.0,
+        "seconds": 6.576,
+        "sha256": "dd02559930533338983b9b96d69315d3d6bda606bf4d2de5b93772aec77345a2"
+      },
       "teacher:adjective": {
         "bytes": 24000,
         "file": "clips/5e419267ce5e816f222f6bc26acc9cdaee3b41d2329c5ebfe09bedc10509f536.mp3",
@@ -10913,6 +11025,34 @@
         "kbps": 40.0,
         "seconds": 1.008,
         "sha256": "bdcd79d26b6ddd2e0372614280257a7aafced8dd8656de81c46fb7aee1dcc1fc"
+      },
+      "teacher-two:pronoun": {
+        "bytes": 22800,
+        "file": "clips/8f1625e4a888c0643e53eadeda098176e73a586d50e4faedc8718f910ab6a7b9.mp3",
+        "kbps": 40.0,
+        "seconds": 4.56,
+        "sha256": "2a33f39ac8307bb07b8b7e88d8ac74d6260d5fd1aa17e2dae73767f56678d246"
+      },
+      "teacher-two:reason": {
+        "bytes": 34560,
+        "file": "clips/f24da7da29b8fe365092488da6ac06d1fed5c5373b81eb7df9efadc1426bfb99.mp3",
+        "kbps": 40.0,
+        "seconds": 6.912,
+        "sha256": "922ca11e014ced610ff7ac5e108f96e55e69f20e917cfc5298ec66ece7f81af7"
+      },
+      "teacher-two:result": {
+        "bytes": 31560,
+        "file": "clips/bd0debeac8fa480488af265e96e42dafd7cd493bef01236e862cea9cc4868b7c.mp3",
+        "kbps": 40.0,
+        "seconds": 6.312,
+        "sha256": "352b9307124c2f11f47fd182ed6a780243abf219b68ad1aa3fa9088321768e03"
+      },
+      "teacher-two:sentence": {
+        "bytes": 35640,
+        "file": "clips/3db9e8c625b468a435649e71b76bdf70f6d00be44dab312dfa6a418a7cb84a5c.mp3",
+        "kbps": 40.0,
+        "seconds": 7.128,
+        "sha256": "650131b6239a4893c88b3744e3446351ac0ec07c3e819a8a3c09fe650e884d94"
       },
       "teacher:adjective": {
         "bytes": 27360,
@@ -13170,6 +13310,34 @@
         "seconds": 1.008,
         "sha256": "7765128bb635f7b9e8e556883058e80f9524e6f23db17a2017afe108d1e250ed"
       },
+      "teacher-two:pronoun": {
+        "bytes": 20520,
+        "file": "clips/1974fe2b44721a6ac82f6f4d1001f758df47953ce9523665ff50542e5805b2cd.mp3",
+        "kbps": 40.0,
+        "seconds": 4.104,
+        "sha256": "33d2e37d21bbf6a109ba97a86a1b866cd2eceb3bb7898681c095028757a3bd3c"
+      },
+      "teacher-two:reason": {
+        "bytes": 30840,
+        "file": "clips/559dc92f75737ee71ac38fbfbb82fb33fcaac8fb76c323d7d7f5596339d8dd4e.mp3",
+        "kbps": 40.0,
+        "seconds": 6.168,
+        "sha256": "06670b4b44915fd730f5dc70b23017dac2bff30b97c9f1663eb726abc9b4d288"
+      },
+      "teacher-two:result": {
+        "bytes": 28200,
+        "file": "clips/fef39005f6688e5486eb1f3c9941b724c32be9e464b3dedaf485f0256f14c65b.mp3",
+        "kbps": 40.0,
+        "seconds": 5.64,
+        "sha256": "8a3d653b564dec7654558924b47ded81cb7c3d996aaeb304fb24fd792a562c53"
+      },
+      "teacher-two:sentence": {
+        "bytes": 32040,
+        "file": "clips/22ffd1b78b0b9553818f43406db4170d31e97dcad77983f165f9b858bb188c8a.mp3",
+        "kbps": 40.0,
+        "seconds": 6.408,
+        "sha256": "18a114593a2620a52815760b5aece5adb7d828ecdcaf351e3a5eec791ee2b85e"
+      },
       "teacher:adjective": {
         "bytes": 24360,
         "file": "clips/e7478036707ed99116414fdb03fc53b41d2acd3cc5e7184e1881a6842e0316ed.mp3",
@@ -13568,7 +13736,7 @@
   "schema": 1,
   "soundfile": "0.13.1",
   "speed": 0.92,
-  "unique_files": 1934,
+  "unique_files": 1958,
   "voices": {
     "chase": "am_onyx",
     "doraemon": "am_fenrir",

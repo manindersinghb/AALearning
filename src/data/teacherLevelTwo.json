@@ -1,0 +1,52 @@
+{
+  "id": "level-two-connections",
+  "sentence": "Luna saw rain, so she put her book in her bag. She kept it there because the rain could make it wet.",
+  "sentenceCue": "teacher-two:sentence",
+  "words": [
+    "Luna",
+    "saw",
+    "rain,",
+    "so",
+    "she",
+    "put",
+    "her",
+    "book",
+    "in",
+    "her",
+    "bag.",
+    "She",
+    "kept",
+    "it",
+    "there",
+    "because",
+    "the",
+    "rain",
+    "could",
+    "make",
+    "it",
+    "wet."
+  ],
+  "clues": [
+    {
+      "id": "pronoun",
+      "cue": "teacher-two:pronoun",
+      "wordIndex": 4,
+      "word": "she",
+      "text": "She stands for Luna. Luna is the one putting the book in her bag."
+    },
+    {
+      "id": "result",
+      "cue": "teacher-two:result",
+      "wordIndex": 3,
+      "word": "so",
+      "text": "So connects the rain with Luna's action. She saw rain, so she put her book in her bag."
+    },
+    {
+      "id": "reason",
+      "cue": "teacher-two:reason",
+      "wordIndex": 15,
+      "word": "because",
+      "text": "Because introduces a reason. Luna kept the book in her bag because the rain could make it wet."
+    }
+  ]
+}
