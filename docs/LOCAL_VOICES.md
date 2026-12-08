@@ -78,3 +78,12 @@ Level 1's Follow your guide uses four teacher:* cues: the whole sentence, adject
 Teacher scripts and word positions live in src/data/teacherLesson.json. Rebuild with the existing project Python scripts/generate-guide-bank.py --full and verify with --verify-full. The bank contains 1,934 distinct MP3 files, with 24 teacher clips adding 601,560 bytes; the prior 1,910 guide/cue records are unchanged. Full local integrity/decoding and export SHA-256 checks passed. Family listening to the new lines and native playback remain separate checks.
 
 Use npm run build:web followed by npm run preview:web -- --port 8081 for a loopback-only preview of dist/web. Expo development preview remains npm run web. No publishing occurs in either command.
+
+
+## Level 2 connections teacher - 7 December 2026
+
+Level 2 uses teacherLevelTwo.json for the Luna/book/rain passage, pronoun she, result word so and reason word because. The shared GuidedWordTeacher renders the selected word and requests its exact teacher-two:* cue; it has the same pause/resume, replay, reset, mute and reduced-motion behavior as Level 1. No timing estimate advances the child or changes the highlighted word.
+
+The six approved profiles keep their existing settings. Four cues each add 24 MP3s (700,800 bytes, 140.16 seconds total). Full verification passed for 1,958 MP3s; all prior 1,934 records remain unchanged. New clip hashes differ between guides. Generate and verify through scripts/generate-guide-bank.py --full / --verify-full using the existing project Python environment. Family listening to these authored lines remains open.
+
+Private review exports can use npm run preview:web -- --port 8099 --directory dist/qa-six-voices-level-two-dec7. The helper only accepts dist/web or the dedicated dist/qa-six-voices-* names and stays on loopback. The stable 8095 review address was updated only after the separate browser pass, retaining prior bundles and existing browser storage.

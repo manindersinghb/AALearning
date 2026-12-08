@@ -122,3 +122,16 @@ Expo's development bundle caused repeated browser timeouts during QA. A project-
 Final web output: 2,705 files, 1,934 MP3s, 736 legacy WAVs, 244.81 MiB and no model weights. This is a web export size, not an Android install measurement. Family listening to the new lines, native offline/recording/backup behavior and release approval remain open. These local changes have not been pushed or deployed.
 
 The focused teacher module/audio/preview checkpoint is local main commit a5a0873c4c9ad5306b346addbb345d3c66bdf599. Story and mastery integration drafts remain preserved separately in the working checkout; this checkpoint is not a new release.
+
+
+## Level 2 narrated connections - 7 December 2026
+
+Added a narrated Luna/book/rain practice with she, so and because targets. The first teacher now uses the same reusable renderer; Level 1 regression passes. Three standalone Level 2 tests and one actual mastery-entry test cover cue routing, word positions, child-controlled steps, pause/replay/reset, muted/static reading, no practice completion and withholding explanations until quiz scoring. TypeScript, all 125 tests and guardrails passed; after the test-file split, all 10 targeted teacher/integration tests passed. The directory-scoped preview helper passed syntax plus 44 parser/allowlist/default-server checks.
+
+Full local audio decoding/hash verification passed for 1,958 MP3s, with 24 new clips and all prior 1,934 records unchanged. Clean separate web export: 2,729 files, 1,958 MP3s, 736 fallback WAVs, 245.49 MiB, zero weights. Every approved MP3 hash was present in that export.
+
+Browser used fresh synthetic starter profiles on 127.0.0.1:8099. A deliberate 4/5 Level 1 result unlocked Level 2 normally. Story, she/so/because narration, pause/resume, reset, muted teaching and quiz entry passed. Practice did not unlock Level 3; refresh retained the Level 1 pass. The 390 x 844 viewport had a 390px document width and readable, scrollable controls; desktop review also passed. Browser console had no warnings/errors. Screenshots: docs/previews/level-two-teacher-desktop.jpg and level-two-teacher-phone.jpg. No parent PIN, microphone or real learner data was used. Family listening and native Android checks remain separate.
+
+After browser acceptance, dist/web retained old bundles and received 27 new files plus an atomic index update. Stable output release checks passed: 2,734 files, 1,958 approved MP3s, 736 WAVs, 250.13 MiB including retained bundles, zero weights. The existing 8095 URL served the verified index and all three referenced scripts by SHA-256. Origins and browser storage were preserved. No public push/deployment or Android pilot activation occurred.
+
+The focused Level 2 teacher checkpoint is local main commit 0c9b261b4f557e4a2cc31d5824db290bdd27b293. It preserves the separate mastery entry/integration drafts and unrelated Android changes. This is a local review milestone, not a public release.
