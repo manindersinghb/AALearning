@@ -30,9 +30,11 @@ private const val EXPECTED_ANSWER = "red"
 private const val FALLBACK = "use-taps"
 private const val DEADLINE_MS = 4_500L
 private const val FOCUS_CHECK_MS = 80L
+private const val CANCELLED_ID_CAPACITY = 256
 
 class AaOfflineSpeechModule : Module() {
   private val main = Handler(Looper.getMainLooper())
+  private val cancelled = CancelledAttemptGuard(CANCELLED_ID_CAPACITY) // main looper only
   private var active: Attempt? = null // main looper only
   @Volatile private var destroyed = false
 
@@ -57,6 +59,7 @@ class AaOfflineSpeechModule : Module() {
     }
     AsyncFunction("cancel") { id: String, promise: Promise ->
       onMain {
+        if (PILOT_ENABLED) cancelled.recordCancel(id)
         active?.takeIf { it.id == id }?.let { finish(it, FALLBACK) }
         promise.resolve(null)
       }
@@ -90,7 +93,7 @@ class AaOfflineSpeechModule : Module() {
 
   private fun start(id: String, promise: Promise, deadline: Long) {
     if (!PILOT_ENABLED || RELEASE_UNCERTAIN.get() || destroyed || Build.VERSION.SDK_INT < 33 ||
-      active != null || !id.matches(Regex("[A-Za-z0-9_-]{1,64}")) ||
+      active != null || !cancelled.permitsStart(id) ||
       SystemClock.elapsedRealtime() >= deadline) {
       promise.resolve(FALLBACK)
       return
