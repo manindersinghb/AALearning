@@ -6,9 +6,9 @@
     "scheme": "aalearning",
     "userInterfaceStyle": "light",
     "orientation": "default",
-    "android": { "package": "family.aalearning.app", "permissions": ["RECORD_AUDIO"] },
+    "android": { "package": "family.aalearning.app", "permissions": ["RECORD_AUDIO"], "allowBackup": false },
     "ios": { "supportsTablet": true, "bundleIdentifier": "family.aalearning.app" },
     "web": { "bundler": "metro", "output": "single", "name": "AA Learning · Little steps, big discoveries" },
-    "plugins": ["expo-router", "expo-font", "expo-sqlite", ["expo-audio", { "microphonePermission": "A parent can allow AA Learning to record practice on this device.", "enableBackgroundRecording": false, "enableBackgroundPlayback": false }]]
+    "plugins": ["expo-router", "expo-font", "expo-sqlite", ["expo-audio", { "microphonePermission": "A parent can allow AA Learning to record practice on this device.", "enableBackgroundRecording": false, "enableBackgroundPlayback": false }], "./scripts/with-android-no-user-data-backup.cjs"]
   }
 }
