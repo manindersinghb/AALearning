@@ -80,3 +80,12 @@ The standalone app is designed to keep learner profiles, progress and practice r
 - Inspect the **final merged release manifest** and packaged XML, not only Expo config: legacy full-backup rules and modern cloud, direct device transfer and applicable cross-platform rules must exclude the app's private data. No permission change is required to configure these exclusions.
 - Use only a separate debug app ID, disposable test devices or emulator snapshots, a synthetic learner, and an adult sample. Add a known progress marker and an adult sample clip. Verify ordinary close/reopen retains both before testing transfer. Never use a family profile or a production backup account.
 - On a fresh test target, verify backup/restore and OEM device-to-device transfer separately. Verify neither the synthetic learner, its progress, nor the clip is restored. If a relevant transport or supported phone is not available, record that mode as unverified. Do not treat an offline cold launch as proof of backup exclusions.
+
+
+### Validate decoded APK backup evidence
+
+Use the final standalone APK built for the intended application ID, not the source manifest or Expo introspection output. With an already available Android artifact inspector, decode the packaged `AndroidManifest.xml` and the two compiled XML resources referenced by its application element. If the inspection prints numeric resource IDs, resolve them using that same APK's resource table and verify the referenced XML files before preparing the evidence. Never substitute a source config file or relabel an unverified resource.
+
+Under a project-local ignored folder such as `.local/`, save a JSON object with three strings: `manifest`, `legacyRules`, and `modernRules`. Keep only decoded XML evidence, no raw learner information. The manifest evidence must use the resolved symbolic references for the two backup resources. Use JSON encoding for XML strings rather than hand-escaping copied text.
+
+Run `node scripts/verify-android-backup-evidence.mjs .local/android-backup-evidence.json <expectedApplicationId>` with the independently known application ID from the build configuration. Keep the APK hash with the inspection notes so the evidence stays tied to the build. A passing result only checks the supplied XML. It does not extract or verify APK provenance, inspect DEX for the disabled speech pilot, or substitute for cloud restore and direct-device transfer tests on disposable QA devices.
