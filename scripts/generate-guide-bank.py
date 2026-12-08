@@ -112,6 +112,17 @@ def catalogs():
             if teacher["words"][clue["wordIndex"]].lower().rstrip(".") != clue["word"].lower():
                 raise ValueError("Teacher clue does not point at its authored word.")
             add(common, clue["cue"], clue["text"])
+    third = read_json(ROOT / "src/data/teacherLevelThree.json")
+    if third["storyCue"] != "teacher-three:story" or third["questionCue"] != "teacher-three:question":
+        raise ValueError("Level 3 story and question cues do not match the lesson contract.")
+    add(common, third["storyCue"], third["story"])
+    add(common, third["questionCue"], third["question"])
+    if sorted((choice["id"], choice["cue"]) for choice in third["choices"]) != [
+        (name, f"teacher-three:{name}") for name in ("boots", "gate", "leaves")
+    ]:
+        raise ValueError("Level 3 choice cues do not match the lesson contract.")
+    for choice in third["choices"]:
+        add(common, choice["cue"], choice["feedback"])
     full = {}
     for guide in GUIDES:
         by_guide = common.copy()

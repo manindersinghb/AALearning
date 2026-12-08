@@ -1,0 +1,11 @@
+{
+  "story": "Nia wore red boots. Leaves blew across the path. She walked to the gate.",
+  "storyCue": "teacher-three:story",
+  "question": "Which detail tells us it was windy?",
+  "questionCue": "teacher-three:question",
+  "choices": [
+    { "id": "boots", "label": "Nia wore red boots.", "feedback": "Red boots tell us what Nia wore. Look for something the wind moved.", "cue": "teacher-three:boots", "correct": false },
+    { "id": "leaves", "label": "Leaves blew across the path.", "feedback": "Yes. The leaves blew across the path. That is a clue the wind was blowing.", "cue": "teacher-three:leaves", "correct": true },
+    { "id": "gate", "label": "She walked to the gate.", "feedback": "The gate tells us where Nia went. Look for what moved across the path.", "cue": "teacher-three:gate", "correct": false }
+  ]
+}
