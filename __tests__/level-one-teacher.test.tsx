@@ -30,14 +30,15 @@ test('three clue choices point to the intended words and reset without saving pr
   await render(<LevelOneTeacher guideId="chase" reducedMotion={false} />);
   expect(screen.queryByTestId('teacher-pointer', { includeHiddenElements: true })).not.toBeOnTheScreen();
   await press('Show the first clue');
-  expect(screen.getByRole('button', { name: 'Explore red', selected: true })).toBeOnTheScreen();
+  expect(screen.getByRole('button', { name: 'Explore red, selected', selected: true })).toBeOnTheScreen();
   expect(screen.getByText(/is an adjective/)).toBeOnTheScreen();
   expect(mockTiming).toHaveBeenCalledWith(-7);
   await press('Next clue');
-  expect(screen.getByRole('button', { name: 'Explore rolls', selected: true })).toBeOnTheScreen();
+  expect(screen.getByRole('button', { name: 'Explore rolls, selected', selected: true })).toBeOnTheScreen();
   expect(screen.getByText(/is a verb/)).toBeOnTheScreen();
+  expect(screen.getByRole('button', { name: 'Explore red', selected: false })).toBeOnTheScreen();
   await press('Explore it');
-  expect(screen.getByRole('button', { name: 'Explore it', selected: true })).toBeOnTheScreen();
+  expect(screen.getByRole('button', { name: 'Explore it, selected', selected: true })).toBeOnTheScreen();
   expect(screen.getByText(/It stands for the ball/)).toBeOnTheScreen();
   await press('Reset clues');
   expect(screen.queryByTestId('teacher-pointer', { includeHiddenElements: true })).not.toBeOnTheScreen();
@@ -67,7 +68,7 @@ test('teacher narration uses the selected guide and pause never advances the wor
   mockAudio.isPlaying = false;
   mockAudio.isPaused = true;
   await view.rerender(<LevelOneTeacher guideId="doraemon" reducedMotion={false} />);
-  expect(screen.getByRole('button', { name: 'Explore red', selected: true })).toBeOnTheScreen();
+  expect(screen.getByRole('button', { name: 'Explore red, selected', selected: true })).toBeOnTheScreen();
   await press('Resume voice');
   expect(mockAudio.resume).toHaveBeenCalledTimes(1);
   await press('Hear this clue again');
@@ -85,7 +86,7 @@ test('muted teaching retains readable explanations without requesting playback',
   mockState.settings.sound = false;
   const view = await render(<LevelOneTeacher guideId="princess" reducedMotion={false} />);
   await press('Explore it');
-  expect(screen.getByRole('button', { name: 'Explore it', selected: true })).toBeOnTheScreen();
+  expect(screen.getByRole('button', { name: 'Explore it, selected', selected: true })).toBeOnTheScreen();
   expect(screen.getByText(/It stands for the ball/)).toBeOnTheScreen();
   expect(screen.queryByRole('button', { name: 'Hear this clue again' })).not.toBeOnTheScreen();
   expect(mockAudio.playCue).not.toHaveBeenCalled();

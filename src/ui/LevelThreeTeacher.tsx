@@ -55,7 +55,7 @@ export function LevelThreeTeacher({ guideId = 'pip' }: { guideId?: GuideId }) {
     {sound && <Button secondary icon="sound" onPress={() => play(lesson.questionCue)}>Hear the question</Button>}
     {lesson.choices.map(choice => {
       const active = selection === choice.id;
-      return <Pressable key={choice.id} accessibilityRole="button" accessibilityLabel={choice.label}
+      return <Pressable key={choice.id} accessibilityRole="button" accessibilityLabel={choice.label + (active ? ', selected' : '')}
         accessibilityState={{ selected: active }} onPress={() => choose(choice)}
         style={({ pressed }) => [styles.choice, active && (choice.correct ? styles.correct : styles.retry), pressed && styles.pressed]}>
         <Label style={styles.choiceText}>{choice.label}</Label>

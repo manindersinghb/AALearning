@@ -69,7 +69,7 @@ export function GuidedWordTeacher({ lesson, guideId = 'pip', reducedMotion, pass
           const clue = lesson.clues[clueIndex];
           if (!clue) return <Label key={index} style={styles.word}>{word}</Label>;
           const focused = step === clueIndex;
-          return <Pressable key={index} accessibilityRole="button" accessibilityLabel={'Explore ' + clue.word}
+          return <Pressable key={index} accessibilityRole="button" accessibilityLabel={'Explore ' + clue.word + (focused ? ', selected' : '')}
             accessibilityState={{ selected: focused }} onPress={() => showClue(clueIndex)}
             style={[styles.wordButton, focused && styles.focused]}>
             {focused && <Animated.View testID="teacher-pointer" accessible={false} importantForAccessibility="no-hide-descendants"

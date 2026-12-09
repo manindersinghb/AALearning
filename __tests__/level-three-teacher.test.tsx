@@ -34,7 +34,7 @@ test('chosen guide only speaks on action and each clue gives its own feedback wi
   expect(mockAudio.playCue).toHaveBeenLastCalledWith('teacher-three:question', 'doraemon');
   for (const choice of [lesson.choices[0]!, lesson.choices[2]!, lesson.choices[1]!]) {
     await press(choice.label);
-    expect(screen.getByRole('button', { name: choice.label, selected: true })).toBeOnTheScreen();
+    expect(screen.getByRole('button', { name: choice.label + ', selected', selected: true })).toBeOnTheScreen();
     expect(screen.getByText(choice.feedback)).toHaveProp('accessibilityLiveRegion', 'polite');
     expect(mockAudio.playCue).toHaveBeenLastCalledWith(choice.cue, 'doraemon');
     for (const other of lesson.choices.filter(item => item !== choice)) {
