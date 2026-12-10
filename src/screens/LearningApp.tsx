@@ -14,8 +14,12 @@ import { SubjectArt } from '../ui/SubjectArt';
 import { ModalShell } from '../ui/ModalShell';
 import { GuidePicker } from './GuidePicker';
 import { ParentModal } from './ParentModal';
+import { PicnicTutor } from './PicnicTutor';
+import { tutorStory, tutorStoryActivityId } from '../data/tutorStory';
+import { isMasteryActivity } from '../data/mastery';
 import { FamilyRewardCard } from './FamilyRewards';
 import { RevisionShelf } from './RevisionShelf';
+import { MasteryLevels } from './MasteryLevels';
 import { PlannedLearningShelf } from './ParentLearning';
 import { LearningPathOverview, LessonBrowser, firstLessonForAge } from './LearningPaths';
 import { ActivityModal, Activity } from './activities/ActivityModal';
@@ -34,8 +38,9 @@ export default function LearningApp() {
   const { state, loaded, dispatch, saveStatus, error, retry } = useLearning();
   const narrator = useLessonAudio();
   const [tab, setTab] = useState<Tab>('home'); const [profilesOpen, setProfilesOpen] = useState(false); const [guidesOpen, setGuidesOpen] = useState(false); const [parentOpen, setParentOpen] = useState(false); const [activityId, setActivityId] = useState<string | null>(null);
+  const [picnicOpen, setPicnicOpen] = useState(false);
   const profile = state.profiles.find(p => p.id === state.activeProfileId); const guide = guideFor(profile?.guideId); const progress = progressFor(state, profile?.id ?? '');
-  const activitiesDone = activities.filter(a => progress.has(a.id)).length;
+  const activitiesDone = activities.filter(a => progress.has(a.id)).length + Number(progress.has(tutorStoryActivityId));
   const selectedWord = activityId?.startsWith('word:') ? words.find(w => w.id === activityId.slice(5)) : undefined;
   const activeActivity: Activity | undefined = selectedWord ? { id: `word:${selectedWord.id}`, subject: 'english', title: `Let’s say ${selectedWord.word}`, subtitle: selectedWord.hint, age: 'Your own pace', minutes: 2, emoji: selectedWord.emoji, color: colors.blue } : activities.find(a => a.id === activityId);
   const changeTab = (next: Tab) => { narrator.stop(); setTab(next); };
@@ -72,7 +77,15 @@ export default function LearningApp() {
                 <View style={{ flex: 1, zIndex: 1, gap: 15, paddingVertical: mobile ? 0 : 8 }}><Tag icon="sparkle" color="#64805A">WONDER STARTS WITH A LITTLE HELLO</Tag><Heading style={{ fontSize: mobile ? 32 : 43, lineHeight: mobile ? 39 : 51, color: '#365A42' }}>A little wonder,{`\n`}every day.</Heading><Label style={{ maxWidth: 350, color: '#71806E', lineHeight: 23, fontSize: 14 }}>Words to try. Numbers to play with.{`\n`}Stories to get lost in. All at your own pace.</Label><View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 3 }}><Button icon="arrow" onPress={() => openActivity(firstLessonForAge(profile.age))}>Let’s explore</Button>{!mobile && <Button secondary icon="sound" onPress={() => narrator.play(guide.id === 'pip' ? 'welcome' : 'encouragement')}>Say hello</Button>}</View></View>
                 <View style={{ alignItems: 'center', justifyContent: 'center', alignSelf: mobile ? 'center' : undefined, width: mobile ? '100%' : '37%', marginTop: mobile ? 18 : 0 }}><View style={{ position: 'absolute', width: mobile ? 180 : 220, height: mobile ? 180 : 220, borderRadius: 130, backgroundColor: '#FFFFFF4A' }} /><Mascot mood={narrator.isPlaying ? 'listening' : 'idle'} size={mobile ? 155 : width > 1400 ? 255 : 225} /><Pressable accessibilityRole="button" accessibilityLabel="Choose your learning guide" onPress={() => setGuidesOpen(true)} style={s.mascotCaption}><Label style={{ fontSize: 12, fontFamily: fonts.bold, color: '#617556' }}>Learning with {guide.name}</Label><Icon name="chevron" size={12} color="#617556" /></Pressable></View>
               </LinearGradient>
-              <PlannedLearningShelf openActivity={openActivity} /><LearningPathOverview openActivity={openActivity} /><RevisionShelf openActivity={openActivity} /><View style={{ gap: 17 }}><View style={s.sectionHeading}><Heading style={{ fontSize: mobile ? 23 : 25 }}>What shall we discover?</Heading>{!mobile && <Label style={{ fontSize: 12, color: colors.muted }}>A little something for every curious mind</Label>}</View><View style={s.cardRow}>
+              <View style={s.picnicCard}>
+                <Label accessible={false} style={{ fontSize: 34 }}>🧺</Label>
+                <View style={{ flex: 1, minWidth: 175, gap: 4 }}>
+                  <Heading style={{ fontSize: 22, lineHeight: 29 }}>Learn together</Heading>
+                  <Label style={{ color: colors.muted, fontSize: 13, lineHeight: 19 }}>Pack a picnic or play a story with your guide.</Label>
+                </View>
+                <Button icon="play" onPress={() => { narrator.stop(); setPicnicOpen(true); }}>Try a guided lesson</Button>
+              </View>
+              <PlannedLearningShelf openActivity={openActivity} /><MasteryLevels key={profile.id} openActivity={openActivity} /><LearningPathOverview openActivity={openActivity} /><RevisionShelf openActivity={openActivity} /><View style={{ gap: 17 }}><View style={s.sectionHeading}><Heading style={{ fontSize: mobile ? 23 : 25 }}>What shall we discover?</Heading>{!mobile && <Label style={{ fontSize: 12, color: colors.muted }}>A little something for every curious mind</Label>}</View><View style={s.cardRow}>
                 <DiscoveryCard subject="english" title="Words & wonders" subtitle="Little words. A whole new world." badge="SPEAK · LISTEN · DISCOVER" color={colors.blue} ink={colors.blueInk} onPress={() => changeTab('english')} width={mobile ? '100%' : '31%'} />
                 <DiscoveryCard subject="math" title="Little number world" subtitle="Count, match, and make it click." badge="COUNT · PLAY · GROW" color={colors.mint} ink={colors.green} onPress={() => changeTab('math')} width={mobile ? '100%' : '31%'} />
                 <DiscoveryCard subject="stories" title="Storytime adventures" subtitle="Big adventures for little imaginations." badge="LISTEN · IMAGINE · WONDER" color={colors.lavender} ink={colors.purple} onPress={() => changeTab('stories')} width={mobile ? '100%' : '31%'} />
@@ -90,6 +103,7 @@ export default function LearningApp() {
     </View>
     <ModalShell visible={profilesOpen} onClose={() => setProfilesOpen(false)} title="Who’s exploring today?" subtitle="A little garden for each of you." width={590}><View style={{ gap: 13 }}>{state.profiles.map(p => <Pressable key={p.id} accessibilityRole="button" accessibilityLabel={`Select ${p.name}`} accessibilityState={{ selected: p.id === profile.id }} onPress={() => { narrator.stop(); dispatch({ type: 'select-profile', id: p.id }); setProfilesOpen(false); }} style={{ minHeight: 98, flexDirection: 'row', alignItems: 'center', padding: 20, gap: 18, borderRadius: 21, borderWidth: 2, borderColor: p.id === profile.id ? colors.green : colors.line, backgroundColor: '#FFFFFF' }}><Label style={{ fontSize: 39 }}>{p.avatar === 'bunny' ? '🐰' : '🦊'}</Label><View style={{ flex: 1 }}><Heading style={{ fontSize: 21 }}>{p.name}</Heading><Label style={{ color: colors.muted, fontSize: 12 }}>Age {p.age} · Learning with {guideFor(p.guideId).name}</Label></View>{p.id === profile.id && <Icon name="check" />}</Pressable>)}<Button secondary icon="lock" onPress={() => { setProfilesOpen(false); setParentOpen(true); }}>Manage learners with a grown-up</Button></View></ModalShell>
     <GuidePicker visible={guidesOpen} onClose={() => setGuidesOpen(false)} />
+    {picnicOpen && <PicnicTutor key={profile.id} initialGuide={profile.guideId} onClose={() => setPicnicOpen(false)} />}
     {parentOpen && <ParentModal onClose={() => setParentOpen(false)} />}
     {activeActivity && <ActivityModal key={`${profile.id}:${activeActivity.id}`} activity={activeActivity} onClose={() => setActivityId(null)} onParent={() => { setActivityId(null); setParentOpen(true); }} />}
   </View>;
@@ -102,14 +116,15 @@ function DiscoveryCard({ subject, title, subtitle, badge, color, ink, onPress, w
 }
 function ProgressView({ onExplore }: { onExplore: () => void }) {
   const { state } = useLearning(); const profile = state.profiles.find(p => p.id === state.activeProfileId)!; const learned = progressFor(state, profile.id);
-  const sessions = [...state.completions].filter(c => c.profileId === profile.id && !c.activityId.startsWith('english:')).reverse().slice(0, 5);
+  const sessions = [...state.completions].filter(c => c.profileId === profile.id && !isMasteryActivity(c.activityId) && !c.activityId.startsWith('english:')).reverse().slice(0, 5);
   return <View style={{ gap: 26 }}><View style={{ backgroundColor: colors.mint, padding: 28, borderRadius: 26, flexDirection: 'row', alignItems: 'center', gap: 15 }}><View style={{ flex: 1, gap: 9 }}><Label style={s.eyebrow}>A LITTLE GARDEN OF DISCOVERIES</Label><Heading style={{ fontSize: 31, lineHeight: 40 }}>Look at you grow.</Heading><Label style={{ color: colors.muted, lineHeight: 23 }}>Every time you try, you’re growing.{`\n`}There’s no hurry. This garden is yours.</Label></View><SubjectArt subject="garden" size={130} /></View>
-    <View style={s.cardRow}>{[{ title: 'Activities explored', number: activities.filter(a => learned.has(a.id)).length, emoji: '🌱' }, { title: 'Words & phrases tried', number: words.filter(w => learned.has(`english:${w.id}`)).length, emoji: '💬' }, { title: 'Your little space', number: profile.age, emoji: profile.avatar === 'bunny' ? '🐰' : '🦊' }].map((stat, i) => <View key={stat.title} style={{ flex: 1, minWidth: 160, borderWidth: 1, borderColor: colors.line, backgroundColor: '#FFFFFF', borderRadius: 23, padding: 23, gap: 10 }}><Label style={{ fontSize: 31 }}>{stat.emoji}</Label><Heading style={{ fontSize: 30 }}>{i === 2 ? `Age ${stat.number}` : stat.number}</Heading><Label style={{ fontSize: 13, color: colors.muted }}>{stat.title}</Label></View>)}</View>
+    <View style={s.cardRow}>{[{ title: 'Activities explored', number: activities.filter(a => learned.has(a.id)).length + Number(learned.has(tutorStoryActivityId)), emoji: '🌱' }, { title: 'Words & phrases tried', number: words.filter(w => learned.has(`english:${w.id}`)).length, emoji: '💬' }, { title: 'Your little space', number: profile.age, emoji: profile.avatar === 'bunny' ? '🐰' : '🦊' }].map((stat, i) => <View key={stat.title} style={{ flex: 1, minWidth: 160, borderWidth: 1, borderColor: colors.line, backgroundColor: '#FFFFFF', borderRadius: 23, padding: 23, gap: 10 }}><Label style={{ fontSize: 31 }}>{stat.emoji}</Label><Heading style={{ fontSize: 30 }}>{i === 2 ? `Age ${stat.number}` : stat.number}</Heading><Label style={{ fontSize: 13, color: colors.muted }}>{stat.title}</Label></View>)}</View>
     <Heading style={{ fontSize: 24 }}>Your little discoveries</Heading>{activities.map(a => <View key={a.id} style={{ backgroundColor: '#FFFFFF', borderRadius: 18, padding: 19, flexDirection: 'row', alignItems: 'center', gap: 17, borderWidth: 1, borderColor: colors.line }}><Label style={{ fontSize: 29 }}>{a.emoji}</Label><View style={{ flex: 1 }}><Label style={{ fontFamily: fonts.extra }}>{a.title.replace('Pip', guideFor(profile.guideId).name)}</Label><Label style={{ fontSize: 12, color: colors.muted, marginTop: 4 }}>{learned.has(a.id) ? 'A lovely little discovery, all yours.' : 'Ready whenever you are.'}</Label></View><Icon name={learned.has(a.id) ? 'check' : 'leaf'} color={learned.has(a.id) ? colors.green : '#D0DACD'} /></View>)}
-    {sessions.length > 0 && <View style={{ gap: 12 }}><Heading style={{ fontSize: 23 }}>Recently explored</Heading>{sessions.map(c => <View key={c.id} style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}><Icon name="leaf" size={17} /><Label style={{ flex: 1, fontSize: 13 }}>{activities.find(a => a.id === c.activityId)?.title.replace('Pip', guideFor(profile.guideId).name) ?? words.find(w => `word:${w.id}` === c.activityId)?.word ?? 'A little discovery'}</Label><Label style={{ color: colors.muted, fontSize: 11 }}>{new Date(c.completedAt).toLocaleDateString()}</Label></View>)}</View>}<Button icon="arrow" onPress={onExplore}>Another little discovery</Button>
+    {sessions.length > 0 && <View style={{ gap: 12 }}><Heading style={{ fontSize: 23 }}>Recently explored</Heading>{sessions.map(c => <View key={c.id} style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}><Icon name="leaf" size={17} /><Label style={{ flex: 1, fontSize: 13 }}>{activities.find(a => a.id === c.activityId)?.title.replace('Pip', guideFor(profile.guideId).name) ?? words.find(w => `word:${w.id}` === c.activityId)?.word ?? (c.activityId === tutorStoryActivityId ? tutorStory.title : 'A little discovery')}</Label><Label style={{ color: colors.muted, fontSize: 11 }}>{new Date(c.completedAt).toLocaleDateString()}</Label></View>)}</View>}<Button icon="arrow" onPress={onExplore}>Another little discovery</Button>
   </View>;
 }
 const s = StyleSheet.create({
+  picnicCard: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 14, padding: 17, borderRadius: 23, backgroundColor: '#FFF7E7', borderWidth: 1, borderColor: '#F0E4CB' },
   sidebar: { width: 240, backgroundColor: '#FFFFFC', borderRightWidth: 1, borderColor: colors.line, paddingHorizontal: 20, paddingTop: 30, paddingBottom: 25 },
   navCaption: { color: '#A1A795', fontSize: 8, fontFamily: fonts.extra, letterSpacing: 1.6, paddingLeft: 14, marginTop: 46, marginBottom: 20 },
   navItem: { minHeight: 53, paddingHorizontal: 14, borderRadius: 15, flexDirection: 'row', alignItems: 'center', gap: 13 },

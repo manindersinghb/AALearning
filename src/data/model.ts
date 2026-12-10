@@ -1,4 +1,5 @@
 import { knownLessonIds } from './curriculum';
+import { isMasteryActivity, masteryActivityId, masteryMinimumAge, masteryPassed, masteryPassScore, masteryScore } from './mastery';
 export const guideIds = ['pip', 'chase', 'princess', 'doraemon', 'kpop', 'labrador'] as const;
 export type GuideId = typeof guideIds[number];
 export type Profile = { id: string; name: string; age: number; avatar: 'bunny' | 'fox'; guideId: GuideId };
@@ -48,6 +49,7 @@ export type Action =
   | { type: 'enjoy-reward'; profileId: string }
   | { type: 'select-guide'; profileId: string; guideId: GuideId }
   | { type: 'complete'; completion: Completion }
+  | { type: 'complete-mastery'; profileId: string; level: number; answers: number[]; completedAt: string }
   | { type: 'add-recording'; recording: PracticeRecording }
   | { type: 'remove-recording'; id: string }
   | { type: 'settings'; patch: Partial<AppState['settings']> }
@@ -86,7 +88,14 @@ export function reducer(state: AppState, action: Action): AppState {
     case 'remove-reward': return { ...state, rewards: state.rewards.filter(r => r.profileId !== action.profileId) };
     case 'enjoy-reward': return rewardProgress(state, action.profileId)?.ready ? { ...state, rewards: state.rewards.map(r => r.profileId === action.profileId ? { ...r, enjoyed: true } : r) } : state;
     case 'select-guide': return guideIds.includes(action.guideId) ? { ...state, profiles: state.profiles.map(p => p.id === action.profileId ? { ...p, guideId: action.guideId } : p) } : state;
-    case 'complete': return !state.profiles.some(p => p.id === action.completion.profileId) || state.completions.some(c => c.id === action.completion.id) ? state : { ...state, completions: [...state.completions, action.completion] };
+    case 'complete-mastery': {
+      const profile = state.profiles.find(p => p.id === action.profileId);
+      const score = masteryScore(action.level, action.answers);
+      if (!profile || profile.age < masteryMinimumAge || score === null || score < masteryPassScore || action.level !== masteryPassed(state.completions, profile.id) + 1 || !validDate(action.completedAt)) return state;
+      const activityId = masteryActivityId(action.level);
+      return { ...state, completions: [...state.completions, { id: activityId + ':' + profile.id, activityId, profileId: profile.id, completedAt: action.completedAt }] };
+    }
+    case 'complete': return isMasteryActivity(action.completion.activityId) || !state.profiles.some(p => p.id === action.completion.profileId) || state.completions.some(c => c.id === action.completion.id) ? state : { ...state, completions: [...state.completions, action.completion] };
     case 'add-recording': return !state.profiles.some(p => p.id === action.recording.profileId) || state.recordings.some(r => r.id === action.recording.id) ? state : { ...state, recordings: [...state.recordings, action.recording] };
     case 'remove-recording': return { ...state, recordings: state.recordings.filter(r => r.id !== action.id) };
     case 'settings': return { ...state, settings: { ...state.settings, ...action.patch } };
@@ -100,7 +109,7 @@ export function rewardProgress(state: AppState, profileId: string) {
   const reward = state.rewards.find(r => r.profileId === profileId);
   if (!reward) return undefined;
   const baseline = new Set(reward.baselineIds);
-  const count = Math.min(reward.target, new Set(state.completions.filter(c => c.profileId === profileId && !baseline.has(c.id) && !c.activityId.startsWith('english:')).map(c => c.activityId)).size);
+  const count = Math.min(reward.target, new Set(state.completions.filter(c => c.profileId === profileId && !baseline.has(c.id) && !isMasteryActivity(c.activityId) && !c.activityId.startsWith('english:')).map(c => c.activityId)).size);
   return { ...reward, count, ready: count >= reward.target, idea: rewardIdeas.find(r => r.id === reward.ideaId)! };
 }
 export function restoreState(value: unknown): AppState {

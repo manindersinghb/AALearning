@@ -17,6 +17,16 @@ test('every age path has distinct English, math and story content with unique id
   expect(lessonsForAge(8).some(l => l.id === 'english-sentence-builders')).toBe(true);
 });
 
+test('the shadow show adds a multi-step reasoning story without replacing toddler stories', () => {
+  expect(lessonsForAge(2, 'stories').some(l => l.id === 'story-sunny-rainy-walk')).toBe(true);
+  expect(lessonsForAge(4, 'stories').some(l => l.id === 'story-shadow-show')).toBe(false);
+  for (const age of [5, 8]) {
+    const lesson = lessonsForAge(age, 'stories').find(l => l.id === 'story-shadow-show');
+    expect(lesson?.scenes).toHaveLength(5);
+    expect(new Set(lesson?.scenes.map(s => s.correct)).size).toBe(3);
+  }
+});
+
 test('every authored lesson and feedback prompt has matching bundled narration text', () => {
   for (const word of expandedWords) { expect(narration[word.id]).toBe(word.word); expect(narration[`use-${word.id}`]).toContain(word.example); }
   for (const lesson of curriculumLessons) {

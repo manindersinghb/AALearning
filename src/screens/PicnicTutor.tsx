@@ -4,7 +4,6 @@ import { guides, guideFor } from '../data/guides';
 import { chaseVoice } from '../data/chaseVoice';
 import { ChaseDrawerLesson } from './ChaseDrawerLesson';
 import { GuidedTutorStory } from './GuidedTutorStory';
-import { storyNarration } from '../data/storyNarration';
 import { tutorNarration } from '../data/generatedTutorNarration';
 import { tutorLesson, tutorRoundIds } from '../data/tutorLesson';
 import type { TutorCue, TutorTurn } from '../data/tutorLesson';
@@ -58,7 +57,7 @@ export function PicnicTutor({ initialGuide, onClose }: { initialGuide: GuideId; 
   const openTutorStory = () => {
     if (!storyGuide) return;
     setPhase({ kind: 'tutor-story' });
-    if (sound) playCue('story:intro', storyGuide, storyNarration[storyGuide].intro);
+    if (sound) playCue('story:intro', storyGuide);
   };
 
   const openDrawerStory = () => {

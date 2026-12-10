@@ -21,6 +21,10 @@ export function RecapActivity({ onComplete, onClose }: { onComplete: (needsRevie
     <GuideFeedback mood={correct ? 'celebrating' : 'thinking'} />
     <Tag backgroundColor={colors.peach} color={colors.peachInk}>THIS WEEK’S LITTLE RECAP · {step + 1} OF {questions.length}</Tag>
     <Label style={{ color: colors.muted, fontSize: 12, textAlign: 'center' }}>Familiar things to revisit. No timer, no score, just another little try.</Label>
+    {question.passage && <View style={{ gap: 8 }}>
+      <Label style={{ lineHeight: 24 }}>{question.passage}</Label>
+      {question.passageAudio && <Button icon="sound" secondary onPress={() => question.passageAudio && play(question.passageAudio)}>Hear the story clue</Button>}
+    </View>}
     <Heading style={{ textAlign: 'center' }}>{question.prompt}</Heading>
     <View style={{ backgroundColor: colors.peach, borderRadius: 23, padding: 30, alignItems: 'center' }}>{question.shape ? <ShapePicture shape={question.shape} /> : <Label style={{ fontSize: question.visual.length > 16 ? 28 : 53, textAlign: 'center', lineHeight: 65 }}>{question.visual}</Label>}</View>
     <Button icon="sound" secondary onPress={() => play(question.audio)}>Listen together</Button>

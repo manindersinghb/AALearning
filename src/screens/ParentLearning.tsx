@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Pressable, TextInput, View } from 'react-native';
 import * as Crypto from 'expo-crypto';
 import { activities } from '../data/content';
+import { masteryLevels, masteryMinimumAge, masteryPassed } from '../data/mastery';
 import { planProgress, weeklySummary } from '../data/learningInsights';
 import { useLearning } from '../state/AppProvider';
 import { Button, Heading, Label, Tag } from '../ui/Primitives';
@@ -11,8 +12,11 @@ import { activityFitsAge } from './LearningPaths';
 export function WeeklyLearningSummary({ profileId }: { profileId: string }) {
   const { state } = useLearning();
   const summary = weeklySummary(state, profileId);
+  const showMastery = state.profiles.some(p => p.id === profileId && p.age >= masteryMinimumAge);
+  const levelsPassed = masteryPassed(state.completions, profileId);
   const maximum = Math.max(1, ...summary.days.map(day => day.count));
   return <View style={{ padding: 18, borderRadius: 20, backgroundColor: '#EDF3E9', gap: 14 }}><Heading style={{ fontSize: 21 }}>Their last seven days</Heading><Label style={{ color: colors.muted, fontSize: 12, lineHeight: 20 }}>A picture of completed sessions on this device. It describes practice, not ability or pronunciation.</Label>
+    {showMastery && <Label>Reading and grammar: {levelsPassed} of {masteryLevels.length} levels completed.</Label>}
     <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 15 }}>{[{ value: summary.sessions, label: 'sessions explored' }, { value: summary.differentActivities, label: 'different activities' }, { value: summary.daysExplored, label: 'days with a discovery' }].map(item => <View key={item.label} style={{ flex: 1, minWidth: 110, gap: 4 }}><Heading style={{ fontSize: 28 }}>{item.value}</Heading><Label style={{ color: colors.muted, fontSize: 11 }}>{item.label}</Label></View>)}</View>
     <View style={{ flexDirection: 'row', gap: 8, alignItems: 'flex-end', minHeight: 92 }}>{summary.days.map(day => <View key={day.key} accessible accessibilityLabel={`${day.label}: ${day.count} completed sessions`} style={{ flex: 1, alignItems: 'center', gap: 5 }}><Label style={{ fontSize: 10, fontFamily: fonts.bold }}>{day.count}</Label><View style={{ width: '75%', height: Math.max(5, 48 * day.count / maximum), backgroundColor: day.count ? '#8EBDA1' : '#DDE6D9', borderRadius: 7 }} /><Label style={{ fontSize: 10, color: colors.muted }}>{day.label}</Label></View>)}</View>
     <Label style={{ color: colors.muted, fontSize: 12 }}>Words {summary.subjects.english} · Numbers {summary.subjects.math} · Stories {summary.subjects.stories} · Recaps {summary.subjects.recap}</Label>

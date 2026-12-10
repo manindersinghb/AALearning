@@ -6,7 +6,6 @@ import { progressFor } from '../data/model';
 import { activities, words } from '../data/content';
 import { deleteRecordingFile, recordingUrl } from '../services/recordings';
 import { useLessonAudio } from '../services/AudioProvider';
-import { naturalNarrationReady } from '../data/generatedNarration';
 import { Button, Heading, IconButton, Label, Tag } from '../ui/Primitives';
 import { Icon } from '../ui/Icon';
 import { colors, fonts } from '../ui/theme';
@@ -104,7 +103,7 @@ export function ParentModal({ onClose }: { onClose: () => void }) {
         <ParentLessonPlan profileId={profile.id} />
         <ParentFeedbackNotes profileId={profile.id} />
         </>}
-        <Heading style={{ fontSize: 19 }}>Learning voices</Heading><Label style={s.small}>{naturalNarrationReady ? 'Michael narrates male guides and Heart narrates female guides in US English. Listening examples are saved with the app for offline use.' : 'The prototype narrator is currently active. Natural male and female US English voice packs are being prepared.'}</Label>
+        <Heading style={{ fontSize: 19 }}>Learning voices</Heading><Label style={s.small}>Each guide has a distinct US English learning voice. Listening examples are saved with the app for offline use. These are synthetic examples; recordings and progress stay on this device.</Label>
         <Heading style={{ fontSize: 19, marginTop: 9 }}>On this device</Heading>
         <View style={s.preference}><View style={{ flex: 1 }}><Label style={{ fontFamily: fonts.extra }}>Spoken examples & prompts</Label><Label style={s.small}>Bundled US English reference audio.</Label></View><Switch accessibilityLabel="Enable spoken examples" value={state.settings.sound} onValueChange={sound => dispatch({ type: 'settings', patch: { sound } })} trackColor={{ false: '#D9E1D9', true: '#76A88E' }} /></View>
         <View style={s.preference}><View style={{ flex: 1 }}><Label style={{ fontFamily: fonts.extra }}>Reduce motion</Label><Label style={s.small}>Keep your guide still. Device accessibility settings also apply.</Label></View><Switch accessibilityLabel="Reduce animation" value={state.settings.reducedMotion} onValueChange={reducedMotion => dispatch({ type: 'settings', patch: { reducedMotion } })} trackColor={{ false: '#D9E1D9', true: '#76A88E' }} /></View>

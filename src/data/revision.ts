@@ -1,8 +1,10 @@
 import { activities, AudioKey, story, words } from './content';
-import { curriculumLessons, explanationAudio, questionAudio, sceneQuestionAudio } from './curriculum';
+import { curriculumLessons, explanationAudio, questionAudio, sceneAudio, sceneQuestionAudio } from './curriculum';
 import type { AppState } from './model';
+import { isMasteryActivity } from './mastery';
+import { tutorStoryActivityId } from './tutorStory';
 
-export type RevisionQuestion = { id: string; lessonId: string; subject: 'english' | 'math' | 'stories'; prompt: string; visual: string; choices: string[]; correct: number; audio: AudioKey; explanation?: string; explanationKey?: AudioKey; choiceVisuals?: string[]; shape?: string };
+export type RevisionQuestion = { id: string; lessonId: string; subject: 'english' | 'math' | 'stories'; prompt: string; visual: string; choices: string[]; correct: number; audio: AudioKey; explanation?: string; explanationKey?: AudioKey; choiceVisuals?: string[]; shape?: string; passage?: string; passageAudio?: AudioKey };
 export function exploredQuestions(state: AppState, profileId: string): RevisionQuestion[] {
   const completed = new Set(state.completions.filter(c => c.profileId === profileId).map(c => c.activityId));
   const questions: RevisionQuestion[] = [];
@@ -22,7 +24,7 @@ export function exploredQuestions(state: AppState, profileId: string): RevisionQ
       if (question.tokens) continue;
       questions.push({ id: `${lesson.id}-${question.id}`, lessonId: lesson.id, subject: lesson.subject, prompt: question.prompt, visual: question.visual, choices: question.choices, shape: lesson.skill === 'Shapes' ? question.id : undefined, correct: question.correct, audio: questionAudio(lesson.id, question.id) as AudioKey, explanation: question.explanation, explanationKey: explanationAudio(lesson.id, question.id) as AudioKey });
     }
-    lesson.scenes.forEach((scene, page) => questions.push({ id: `${lesson.id}-page-${page}`, lessonId: lesson.id, subject: 'stories', prompt: scene.question, visual: scene.emoji, choices: scene.choices, correct: scene.correct, audio: sceneQuestionAudio(lesson.id, page) as AudioKey, explanation: scene.explanation, explanationKey: explanationAudio(lesson.id, String(page)) as AudioKey }));
+    lesson.scenes.forEach((scene, page) => questions.push({ id: `${lesson.id}-page-${page}`, lessonId: lesson.id, subject: 'stories', prompt: scene.question, visual: scene.emoji, passage: scene.text, passageAudio: sceneAudio(lesson.id, page) as AudioKey, choices: scene.choices, correct: scene.correct, audio: sceneQuestionAudio(lesson.id, page) as AudioKey, explanation: scene.explanation, explanationKey: explanationAudio(lesson.id, String(page)) as AudioKey }));
   }
   return questions;
 }
@@ -47,7 +49,7 @@ export function recapQuestions(state: AppState, profileId: string, now = new Dat
 }
 export function revisionSuggestions(state: AppState, profileId: string) {
   const latest = new Map<string, typeof state.completions[number]>();
-  for (const completion of state.completions.filter(c => c.profileId === profileId && !c.activityId.startsWith('english:') && c.activityId !== 'recap-garden')) {
+  for (const completion of state.completions.filter(c => c.profileId === profileId && !isMasteryActivity(c.activityId) && !c.activityId.startsWith('english:') && c.activityId !== 'recap-garden' && c.activityId !== tutorStoryActivityId)) {
     const previous = latest.get(completion.activityId);
     if (!previous || completion.completedAt > previous.completedAt) latest.set(completion.activityId, completion);
   }

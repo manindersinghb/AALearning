@@ -8,7 +8,7 @@ import { QuestionActivity } from '../src/screens/activities/QuestionActivity';
 import { StoryActivity } from '../src/screens/activities/StoryActivity';
 import { RecapActivity } from '../src/screens/activities/RecapActivity';
 import { recapQuestions } from '../src/data/revision';
-import { LessonBrowser } from '../src/screens/LearningPaths';
+import { LearningPathOverview, LessonBrowser } from '../src/screens/LearningPaths';
 import { ShapePicture } from '../src/ui/ShapePicture';
 import { GuideFeedback } from '../src/ui/GuideFeedback';
 let mockState: AppState;
@@ -74,6 +74,23 @@ test('a new story reads its own page audio and resets the question on each page'
   expect(completed).toHaveBeenCalledWith(false);
 });
 
+test('the shadow show asks for a clue, allows a retry, and finishes all five reasoning pages', async () => {
+  const completed = jest.fn();
+  const lesson = lessonById('story-shadow-show')!;
+  await render(<StoryActivity lesson={lesson} onComplete={completed} />);
+  await fireEvent.press(screen.getByRole('button', { name: 'Read this page to me' }));
+  expect(mockPlay).toHaveBeenCalledWith('read-story-shadow-show-0');
+  await fireEvent.press(screen.getByRole('button', { name: 'Pull the sheet tighter' }));
+  expect(screen.queryByRole('button', { name: 'Turn the page' })).not.toBeOnTheScreen();
+  for (const [index, scene] of lesson.scenes.entries()) {
+    expect(screen.getByText(scene.question)).toBeOnTheScreen();
+    await fireEvent.press(screen.getByRole('button', { name: scene.choices[scene.correct] }));
+    await fireEvent.press(screen.getByRole('button', { name: index === 4 ? 'What a lovely little story!' : 'Turn the page' }));
+  }
+  expect(completed).toHaveBeenCalledTimes(1);
+  expect(completed).toHaveBeenCalledWith(true);
+});
+
 test('the subject browser suggests the learner’s age path and lets a family browse other paths', async () => {
   const open = jest.fn();
   await render(<LessonBrowser subject="english" openActivity={open} mobile />);
@@ -82,6 +99,14 @@ test('the subject browser suggests the learner’s age path and lets a family br
   await fireEvent.press(screen.getByRole('button', { name: 'Browse all age paths' }));
   await fireEvent.press(screen.getByRole('button', { name: 'Start Sentence builders' }));
   expect(open).toHaveBeenCalledWith('english-sentence-builders');
+});
+
+test('the 5-year-old path recommends The shadow show without showing it on the toddler path', async () => {
+  mockState.activeProfileId = 'big-explorer';
+  await render(<LearningPathOverview openActivity={jest.fn()} />);
+  expect(screen.getByRole('button', { name: 'Start The shadow show' })).toBeOnTheScreen();
+  await fireEvent.press(screen.getByRole('button', { name: /Explore Little sprouts/ }));
+  expect(screen.queryByRole('button', { name: 'Start The shadow show' })).not.toBeOnTheScreen();
 });
 
 test('the teaching square really has equal sides', async () => {
