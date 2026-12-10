@@ -68,3 +68,15 @@ Source checkpoint 02be84dd524442903b8523769761c2c63bcb1c7c was pushed by fast-fo
 - Remaining limits: family listening, audible screen-reader checks, installed Android/offline/backup behavior. The native speech pilot stays disabled. No live Supabase, account visibility or hosting settings changed; v1.0.0 was not moved.
 
 The development preview keeps older bundles for existing sessions; the Vercel Git build exported a clean dist/web. Verification receipts and screenshots remain local under .cache/ and docs/previews/.
+
+## Picture retelling update - 10 December 2026
+
+Verified source [36100f37cc7713fd51722000e6801db83baf1bba](https://github.com/manindersinghb/AALearning/commit/36100f37cc7713fd51722000e6801db83baf1bba) was pushed to main by fast-forward. The existing project started [Vercel deployment 24wUcVzmHACmyMYHrAWkpVgFyYsF](https://vercel.com/b2-b-lead-generation-engine/aalearning/24wUcVzmHACmyMYHrAWkpVgFyYsF); [GitHub verification run 48658509095](https://github.com/manindersinghb/AALearning/actions/runs/48658509095) started too. Completion and hosted checks must be recorded below before claiming success.
+
+The age 5+ optional retelling uses First/Next/Last picture choices, named hints, undo/reset and eleven new cues per guide. All six guides can open the picnic story. No schema, microphone, recognition, scoring, mastery unlock or extra completion event was added. Local acceptance:157 tests/29 suites, TypeScript, guardrails, browser keyboard/390px/mute/ownership/reload checks and a clean 244.62 MiB export. All 2,054 MP3 and 710 retained WAV hashes verified;66 new clips total 1,321,800 bytes, with all prior1,988 clips unchanged. Native and family listening acceptance remain open.
+
+### Confirmed retelling deployment
+
+Vercel deployment 24wUcVzmHACmyMYHrAWkpVgFyYsF and GitHub run 48658509095 both succeeded for source 36100f37cc7713fd51722000e6801db83baf1bba. Production remains [AA Learning](https://aalearning.vercel.app/). The live main app chunk exactly matches the reviewed browser build by SHA-256; all 66 new retelling MP3s and six existing guide samples returned matching bytes and valid audio MIME, with 206 range support. Read-only hosted smoke confirmed Pip can open the picnic story, with no console warnings/errors. Full interactions and persistence were tested with synthetic local learners; production family progress was preserved.
+
+Retelling is reached by completing the picnic story, then choosing Tell it with pictures for a learner aged five or older. It offers hints, undo/reset and same-guide narration without a new saved session or microphone request. Family listening, audible screen-reader and real Android acceptance remain separate. Receipts: .cache/retelling-dec10-hosted-verification.json; screenshots: docs/previews/retelling-dec10-desktop.jpg and retelling-dec10-phone.jpg.
