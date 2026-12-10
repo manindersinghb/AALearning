@@ -2,6 +2,16 @@
 
 The user authorized v1, GitHub main and Vercel deployment on 4 November 2026. Target repository: https://github.com/manindersinghb/AALearning.git. Preserve existing remote history and visibility. Do not force-push, change live Supabase or register a hosted Site.
 
+## Confirmed v1 release — 4 November 2026
+
+- Production: [aalearning.vercel.app](https://aalearning.vercel.app/). HTTP 200 served by Vercel; the user supplied this deployed destination.
+- Repository: [manindersinghb/AALearning](https://github.com/manindersinghb/AALearning), main branch. Release source commit: bb34fbbf31f3eeaf156c5d3af7baa70111f6eb7a; annotated tag v1.0.0 points to it.
+- [GitHub verification](https://github.com/manindersinghb/AALearning/actions/runs/41876435546) succeeded for the release commit.
+- GitHub reports Vercel status success, “Deployment has completed”, for that exact commit. [Vercel deployment details](https://vercel.com/b2-b-lead-generation-engine/aalearning/7yKwwvL7zmqL74aGpp1mqCQtvJbg).
+- Hosted browser review confirmed three age paths, narration playing status, completion of Color friends and persisted discovery count after refresh. Both sampled Michael/Heart apple WAVs match release bytes by SHA-256. No browser warnings/errors appeared during that review. Generic starter-profile data only; no parent PIN or microphone permission was changed.
+
+The production app is verified. Administrative project settings and future automatic-deployment rules were not inspected; a successful GitHub Vercel status does not establish those settings. Documentation-only commits may follow the tagged source baseline.
+
 ## Build configuration
 
 Use Node.js 24.x and the committed package-lock.json. Repository-root vercel.json sets:
@@ -37,3 +47,24 @@ Localhost and the hosted site use different storage origins. Profiles, progress 
 - [Vercel configuration](https://vercel.com/docs/project-configuration)
 - [Vercel Node.js versions](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions)
 - [Vercel upload limits](https://vercel.com/docs/limits)
+
+## Browser update authorized — 9 December 2026
+
+Maninder requested publication to the existing aalearning.vercel.app project after the browser work is complete. This supersedes the older deployment hold for that destination; account/project access still needs verification. The user confirmed the existing session/project. A GitHub dry-run push authenticated and would fast-forward the same main branch; the existing commit status points to the recorded Vercel project. Use that Git pipeline; no new Vercel integration is required. No deployment has been claimed for this update yet.
+
+The browser candidate includes the six approved guide voices, three narrated reading/grammar levels, guided picnic stories, quiz focus/selection improvements and a story replay fix. The Android speech pilot remains disabled and unlinked. Family listening, audible screen-reader review and real Android acceptance remain separate checks.
+
+A clean release export is required: do not publish the retained historical bundles in the stable local preview or the whole checkout. Retained reference WAVs and the original Chase comparison are now checked by SHA-256 as well as all 1,988 approved MP3s. Native drafts, recordings, caches, model weights and credentials must stay out of the upload. Preserve v1.0.0; do not move the tag.
+
+Source checkpoint 02be84dd524442903b8523769761c2c63bcb1c7c was pushed by fast-forward to main. Initial hosted status: Vercel pending; GitHub verification run 48455298633 in progress. Final hosted evidence must follow before declaring this update live.
+
+### Confirmed browser update
+
+- Source and remote main: [02be84dd524442903b8523769761c2c63bcb1c7c](https://github.com/manindersinghb/AALearning/commit/02be84dd524442903b8523769761c2c63bcb1c7c).
+- [GitHub verification run 48455298633](https://github.com/manindersinghb/AALearning/actions/runs/48455298633): succeeded.
+- [Vercel deployment 53y9tgjLy2gnXRSKNxS2BNCXRnwd](https://vercel.com/b2-b-lead-generation-engine/aalearning/53y9tgjLy2gnXRSKNxS2BNCXRnwd): success, Deployment has completed. Production remains https://aalearning.vercel.app/.
+- Final source validation: TypeScript, project guardrails, all 135 tests / 27 suites, clean 243.33 MiB export with 1,988 approved MP3s and 710 retained WAV hashes.
+- Hosted HTTP 200, three JavaScript resources, exact reviewed main app-chunk SHA-256, twelve representative audio hashes and byte-range playback support passed. Read-only browser smoke had no console warnings/errors. Isolated localhost covered complete quizzes, story replay, profile separation and reload; production family progress was preserved.
+- Remaining limits: family listening, audible screen-reader checks, installed Android/offline/backup behavior. The native speech pilot stays disabled. No live Supabase, account visibility or hosting settings changed; v1.0.0 was not moved.
+
+The development preview keeps older bundles for existing sessions; the Vercel Git build exported a clean dist/web. Verification receipts and screenshots remain local under .cache/ and docs/previews/.
