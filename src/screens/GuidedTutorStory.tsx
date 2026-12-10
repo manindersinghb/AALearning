@@ -2,12 +2,16 @@ import React, { useRef, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { guideFor } from '../data/guides';
 import { storyCaptions, tutorStory, tutorStoryActivityId } from '../data/tutorStory';
-import type { StoryCue, StoryGuide, StoryTurn } from '../data/tutorStory';
+import type { StoryCue, StoryTurn } from '../data/tutorStory';
+import type { GuideId } from '../data/model';
+import { storyRetelling } from '../data/storyRetelling';
 import { useLessonAudio } from '../services/AudioProvider';
 import { useLearning } from '../state/AppProvider';
 import { ModalShell } from '../ui/ModalShell';
 import { Button, Heading, IconButton, Label, Mascot } from '../ui/Primitives';
 import { TutorStoryScene } from '../ui/TutorStoryScene';
+import { StoryRetelling } from '../ui/StoryRetelling';
+import { LearningCheckHeading } from '../ui/LearningCheckHeading';
 import { colors, fonts } from '../ui/theme';
 
 type StoryState =
@@ -16,7 +20,7 @@ type StoryState =
   | { kind: 'done' };
 
 export function GuidedTutorStory({ guideId, onClose, onBack }: {
-  guideId: StoryGuide;
+  guideId: GuideId;
   onClose: () => void;
   onBack: () => void;
 }) {
@@ -26,6 +30,8 @@ export function GuidedTutorStory({ guideId, onClose, onBack }: {
   const completed = useRef(false);
   const { playCue, stop, isPlaying, error } = useLessonAudio();
   const [story, setStory] = useState<StoryState>({ kind: 'intro' });
+  const [retelling, setRetelling] = useState(false);
+  const canRetell = state.profiles.some(profile => profile.id === state.activeProfileId && profile.age >= storyRetelling.minimumAge);
   const guide = guideFor(guideId);
   const sound = state.settings.sound;
   const scene = story.kind === 'scene' ? tutorStory.scenes[story.index]! : undefined;
@@ -88,6 +94,7 @@ export function GuidedTutorStory({ guideId, onClose, onBack }: {
     onClose={() => leave(onClose)}
     width={650}
   >
+    {retelling && canRetell ? <StoryRetelling guideId={guideId} onBack={() => { stop(); setRetelling(false); }} /> : <>
     {story.kind === 'scene' && <Label style={styles.position}>Part {story.index + 1} of {tutorStory.scenes.length}</Label>}
     <TutorStoryScene
       picture={scene?.picture}
@@ -143,7 +150,14 @@ export function GuidedTutorStory({ guideId, onClose, onBack }: {
 
     {story.kind === 'done' && <View style={styles.choices}>
         <Label accessibilityLiveRegion="polite">{saveStatus === 'saved' ? 'Your story is saved on this device.' : saveStatus === 'saving' ? 'Saving your story…' : 'Your story could not be saved. Keep the app open and retry storage.'}</Label>
-      <Heading style={styles.complete}>You helped Mia!</Heading>
+      <LearningCheckHeading announcement="You helped Mia! The picnic story is finished.">
+        <Label style={styles.complete}>You helped Mia!</Label>
+      </LearningCheckHeading>
+      {canRetell && <Button secondary onPress={() => {
+        stop();
+        setRetelling(true);
+        if (sound) playCue(storyRetelling.intro.cue, guideId);
+      }}>Tell it with pictures</Button>}
       <Button secondary icon="refresh" onPress={() => {
         setStory({ kind: 'intro' });
         speak('intro');
@@ -151,6 +165,7 @@ export function GuidedTutorStory({ guideId, onClose, onBack }: {
       <Button secondary onPress={() => leave(onBack)}>Choose another guide</Button>
       <Button icon="check" onPress={() => leave(onClose)}>Done</Button>
     </View>}
+    </>}
   </ModalShell>;
 }
 
@@ -170,5 +185,5 @@ const styles = StyleSheet.create({
   choiceText: { fontFamily: fonts.extra, fontSize: 15, flex: 1 },
   practice: { gap: 9, padding: 12, backgroundColor: '#FFF5E1', borderRadius: 16 },
   note: { color: colors.muted, fontSize: 13, lineHeight: 20 },
-  complete: { fontSize: 24, lineHeight: 32 },
+  complete: { fontSize: 24, lineHeight: 32, fontFamily: fonts.extra },
 });

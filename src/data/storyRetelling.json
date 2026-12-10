@@ -1,0 +1,80 @@
+{
+  "id": "mia-picnic-retelling",
+  "minimumAge": 5,
+  "title": "Tell the picnic story",
+  "displayOrder": [
+    "help",
+    "bench",
+    "ask"
+  ],
+  "sequence": [
+    "bench",
+    "ask",
+    "help"
+  ],
+  "intro": {
+    "cue": "retell:intro",
+    "text": "Let's tell our picnic story again. Choose pictures to show what happened first, next, and last."
+  },
+  "prompts": [
+    {
+      "label": "First",
+      "cue": "retell:first",
+      "text": "In our picnic story, what happened first?"
+    },
+    {
+      "label": "Next",
+      "cue": "retell:next",
+      "text": "What happened next in our picnic story?"
+    },
+    {
+      "label": "Last",
+      "cue": "retell:last",
+      "text": "What happened last in our picnic story?"
+    }
+  ],
+  "cards": [
+    {
+      "id": "bench",
+      "picture": "bench",
+      "title": "Find the ball",
+      "description": "The red ball is under the bench.",
+      "cue": "retell:bench",
+      "text": "We found the ball under the bench."
+    },
+    {
+      "id": "ask",
+      "picture": "ask",
+      "title": "Ask politely",
+      "description": "Mia holds the ball beside a please speech bubble.",
+      "cue": "retell:ask",
+      "text": "We asked Mia for the ball and said please."
+    },
+    {
+      "id": "help",
+      "picture": "help",
+      "title": "Help with the cup",
+      "description": "Mia's cup is on the grass.",
+      "cue": "retell:help",
+      "text": "We helped pick up the cup."
+    }
+  ],
+  "hints": [
+    {
+      "cue": "retell:first-hint",
+      "text": "In our story, we found the ball before we asked Mia for it. Look for the bench picture."
+    },
+    {
+      "cue": "retell:next-hint",
+      "text": "After finding the ball, we asked Mia politely. Picking up the cup came later."
+    }
+  ],
+  "finish": {
+    "cue": "retell:finish",
+    "text": "First, we found the ball under the bench. Next, we asked Mia for it. Last, we helped pick up the cup."
+  },
+  "ready": {
+    "cue": "retell:ready",
+    "text": "Your pictures are ready. Check your story, or change a picture."
+  }
+}

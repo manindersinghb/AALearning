@@ -4,6 +4,7 @@ import { fireEvent, render, screen } from '@testing-library/react-native';
 import { initialState, type AppState } from '../src/data/model';
 import { AudioProvider } from '../src/services/AudioProvider';
 import { GuidedTutorStory } from '../src/screens/GuidedTutorStory';
+import { StoryRetelling } from '../src/ui/StoryRetelling';
 
 let mockState: AppState;
 const mockPlayer = { replace: jest.fn(), play: jest.fn(), pause: jest.fn(), playing: false };
@@ -40,4 +41,16 @@ test.each(['chase', 'doraemon'] as const)('a missing %s story cue offers an hone
   await fireEvent.press(screen.getByRole('button', { name: 'Choose Under the bench' }));
   await fireEvent.press(screen.getByRole('button', { name: 'Continue the story' }));
   expect(screen.getByText('Mia has the ball. What can we say?')).toBeOnTheScreen();
+});
+
+test('missing retelling narration reports the problem and leaves picture ordering usable', async () => {
+  await render(<AudioProvider><StoryRetelling guideId="pip" onBack={jest.fn()} /></AudioProvider>);
+  for (const title of ['Find the ball', 'Ask politely', 'Help with the cup']) {
+    await fireEvent.press(screen.getByRole('button', { name: new RegExp('^Choose ' + title + '\\.') }));
+  }
+  await fireEvent.press(screen.getByRole('button', { name: 'Check my story' }));
+  expect(screen.getByRole('alert')).toHaveTextContent('This listening example is unavailable.');
+  expect(screen.getByText(/Tell the story together in your own words/)).toBeOnTheScreen();
+  expect(mockPlayer.replace).not.toHaveBeenCalled();
+  expect(mockPlayer.play).not.toHaveBeenCalled();
 });

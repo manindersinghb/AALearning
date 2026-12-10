@@ -27,7 +27,7 @@ beforeEach(() => {
   jest.spyOn(AccessibilityInfo, 'addEventListener').mockReturnValue({ remove: jest.fn() });
 });
 
-const press = (name: string) => fireEvent.press(screen.getByRole('button', { name }));
+const press = (name: string | RegExp) => fireEvent.press(screen.getByRole('button', { name }));
 
 test('a story hint keeps the child on the question until the correct picture is chosen', async () => {
   await render(<GuidedTutorStory guideId="chase" onBack={jest.fn()} onClose={jest.fn()} />);
@@ -144,4 +144,40 @@ test('finishing a replay reaches Done again but records only one owned learning 
   }));
   expect(weeklySummary(saved, 'little-explorer').subjects.stories).toBe(1);
   expect(weeklySummary(saved, 'big-explorer').subjects.stories).toBe(0);
+});
+
+async function finishPicnicStory() {
+  await press("Let's begin");
+  await press('Choose Under the bench');
+  await press('Continue the story');
+  await press('Choose Can I have the ball, please?');
+  await press('Continue the story');
+  await press('Choose Pick up the cup');
+  await press('Finish our story');
+}
+
+test.each([4, 5])('retelling is optional after the story and gated for a learner aged %s', async age => {
+  mockState.profiles[0]!.age = age;
+  await render(<GuidedTutorStory guideId="pip" onBack={jest.fn()} onClose={jest.fn()} />);
+  expect(screen.queryByRole('button', { name: 'Tell it with pictures' })).not.toBeOnTheScreen();
+  await finishPicnicStory();
+  expect(mockDispatch).toHaveBeenCalledTimes(1);
+  if (age === 4) {
+    expect(screen.queryByRole('button', { name: 'Tell it with pictures' })).not.toBeOnTheScreen();
+    return;
+  }
+  await press('Tell it with pictures');
+  expect(mockPlayCue).toHaveBeenLastCalledWith('retell:intro', 'pip');
+  expect(screen.getByText('Tell the picnic story')).toBeOnTheScreen();
+  await press(/^Choose Find the ball\./);
+  await press(/^Choose Ask politely\./);
+  await press(/^Choose Help with the cup\./);
+  await press('Check my story');
+  expect(mockPlayCue).toHaveBeenLastCalledWith('retell:finish', 'pip');
+  expect(mockDispatch).toHaveBeenCalledTimes(1);
+  await press('Back to the story ending');
+  expect(screen.getByText('You helped Mia!')).toBeOnTheScreen();
+  expect(screen.getByLabelText('You helped Mia! The picnic story is finished.')).toBeOnTheScreen();
+  expect(mockDispatch).toHaveBeenCalledTimes(1);
+  expect(mockStop).toHaveBeenCalled();
 });

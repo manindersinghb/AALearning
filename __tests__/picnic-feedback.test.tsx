@@ -1,7 +1,7 @@
 import React from 'react';
 import { AccessibilityInfo } from 'react-native';
 import { fireEvent, render, screen } from '@testing-library/react-native';
-import { initialState } from '../src/data/model';
+import { guideIds, initialState } from '../src/data/model';
 import { PicnicTutor } from '../src/screens/PicnicTutor';
 import { chaseVoice } from '../src/data/chaseVoice';
 
@@ -49,7 +49,7 @@ test.each([true, false])('makes each wrong fruit visible and keeps retry open (s
 });
 
 
-test.each(['chase', 'doraemon'] as const)('opens the story with the selected %s guide bank and replays its intro', async guideId => {
+test.each(guideIds)('opens the story with the selected %s guide bank and replays its intro', async guideId => {
   await render(<PicnicTutor initialGuide={guideId} onClose={jest.fn()} />);
   await fireEvent.press(button("Play Mia's picnic story"));
   expect(mockPlayCue).toHaveBeenLastCalledWith('story:intro', guideId);

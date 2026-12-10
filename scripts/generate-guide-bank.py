@@ -77,6 +77,54 @@ def add(catalog: dict[str, str], cue: str, line: str) -> None:
     catalog[cue] = line
 
 
+def retelling_catalog(data, scene_ids: list[str]) -> dict[str, str]:
+    expected_keys = {"id", "minimumAge", "title", "displayOrder", "sequence", "intro", "prompts", "cards", "hints", "ready", "finish"}
+    if not isinstance(data, dict) or set(data) != expected_keys:
+        raise ValueError("Retelling data has missing or unexpected fields.")
+    if data["id"] != "mia-picnic-retelling" or data["minimumAge"] != 5:
+        raise ValueError("Retelling identity or age boundary differs from the approved activity.")
+    if not isinstance(data["title"], str) or not data["title"].strip():
+        raise ValueError("Retelling title must be nonempty.")
+    if scene_ids != ["bench", "ask", "help"] or data["sequence"] != scene_ids:
+        raise ValueError("Retelling sequence does not match the picnic story.")
+    display = data["displayOrder"]
+    if not isinstance(display, list) or not all(isinstance(item, str) for item in display) or sorted(display) != sorted(scene_ids) or display == scene_ids:
+        raise ValueError("Retelling choices must contain each scene once in a mixed order.")
+    catalog = {}
+
+    def record(item, cue: str, fields: set[str]) -> None:
+        if not isinstance(item, dict) or set(item) != fields or item.get("cue") != cue:
+            raise ValueError(f"Retelling record does not match its cue contract: {cue}")
+        if any(not isinstance(item[field], str) or not item[field].strip() for field in fields):
+            raise ValueError(f"Retelling record contains an empty or non-text field: {cue}")
+        add(catalog, cue, item["text"])
+
+    for name in ("intro", "ready", "finish"):
+        record(data[name], f"retell:{name}", {"cue", "text"})
+    prompts = data["prompts"]
+    if not isinstance(prompts, list) or len(prompts) != 3:
+        raise ValueError("Retelling needs exactly three sequence prompts.")
+    for item, name in zip(prompts, ("first", "next", "last"), strict=True):
+        record(item, f"retell:{name}", {"label", "cue", "text"})
+        if item["label"] != name.title():
+            raise ValueError("Retelling prompt labels do not match their order.")
+    cards = data["cards"]
+    if not isinstance(cards, list) or len(cards) != len(scene_ids):
+        raise ValueError("Retelling needs one picture card per story scene.")
+    for item, scene in zip(cards, scene_ids, strict=True):
+        record(item, f"retell:{scene}", {"id", "picture", "title", "description", "cue", "text"})
+        if item["id"] != scene or item["picture"] != scene:
+            raise ValueError("Retelling picture cards do not match their story scenes.")
+    hints = data["hints"]
+    if not isinstance(hints, list) or len(hints) != 2:
+        raise ValueError("Retelling needs first- and next-position hints.")
+    for item, name in zip(hints, ("first-hint", "next-hint"), strict=True):
+        record(item, f"retell:{name}", {"cue", "text"})
+    if len(catalog) != 11:
+        raise ValueError("Retelling must provide eleven distinct authored cues.")
+    return catalog
+
+
 def catalogs():
     regular = read_json(ROOT / "scripts/narration-scripts.json")
     tutor = read_json(ROOT / "src/data/tutorLesson.json")
@@ -102,6 +150,9 @@ def catalogs():
     for scene in story["scenes"]:
         for kind in ("prompt", "hint", "correct"):
             add(common, f"story:{scene['id']}-{kind}", scene[kind])
+    retelling = read_json(ROOT / "src/data/storyRetelling.json")
+    for cue, line in retelling_catalog(retelling, [scene["id"] for scene in story["scenes"]]).items():
+        add(common, cue, line)
     for teacher in teachers:
         if " ".join(teacher["words"]) != teacher["sentence"]:
             raise ValueError("Teacher tokens do not match the narrated sentence.")

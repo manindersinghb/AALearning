@@ -42,3 +42,7 @@ The 29 October 2026 conversation supersedes the original Flutter/Kotlin suggesti
 ## Six-priority expansion
 
 Thirty new authored lessons are added to the original six activities. Parent lesson plans, seven-day summaries and local feedback notes are implemented; profile deletion includes the new data. State version 3 and provider normalization preserve older saved/in-memory profiles. Source, assets and processing remain local. All six completion criteria and their verification are recorded in FEATURE_ROADMAP.md and VERIFICATION.md.
+
+## Picture-based retelling - 10 December 2026
+
+The accepted next browser feature extends A picnic with Mia with an optional First/Next/Last picture sequence for ages five and up. Learners choose three scenes in story order, explicitly check their choices, hear a named hint and can undo/reset. All six guides can open the picnic story and have eleven new retelling cues. This is scripted practice with no microphone, speech interpretation, score, mastery unlock or additional completion event. It reuses the story scene artwork and keeps each learner's draft in memory only. Family listening, audible screen-reader review and Android acceptance remain separate; see DELIVERY_PLAYBOOK.md for current verification/publication evidence.

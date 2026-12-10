@@ -29,7 +29,7 @@ export function PicnicTutor({ initialGuide, onClose }: { initialGuide: GuideId; 
   const [phase, setPhase] = useState<PicnicPhase>({ kind: 'choose' });
   const guide = guideFor(guideId);
   const sound = state.settings.sound;
-  const storyGuide = guideId === 'chase' || guideId === 'doraemon' ? guideId : null;
+  const storyGuide = guideId;
   const activeRound = phase.kind === 'round' ? tutorRoundIds[phase.index] : undefined;
   const round = activeRound ? tutorLesson.rounds[activeRound] : undefined;
   const solved = phase.kind === 'round' && phase.turn === 'correct';
@@ -55,7 +55,6 @@ export function PicnicTutor({ initialGuide, onClose }: { initialGuide: GuideId; 
   };
 
   const openTutorStory = () => {
-    if (!storyGuide) return;
     setPhase({ kind: 'tutor-story' });
     if (sound) playCue('story:intro', storyGuide);
   };

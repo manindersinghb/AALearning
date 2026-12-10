@@ -4,9 +4,10 @@ import type { StorySceneId } from '../data/tutorStory';
 import { Label } from './Primitives';
 import { colors, fonts } from './theme';
 
-export function TutorStoryScene({ picture, description }: { picture?: StorySceneId; description: string }) {
+export function TutorStoryScene({ picture, description, compact = false }: { picture?: StorySceneId; description: string; compact?: boolean }) {
   return <View accessible accessibilityRole="image" accessibilityLabel={description} style={styles.frame}>
-    <View style={styles.stage}>
+    <View style={compact ? styles.thumbnail : undefined}>
+    <View style={[styles.stage, compact && styles.smallStage]}>
       <View style={styles.ground} />
       {picture === 'bench' ? <>
         <View style={styles.benchSeat} />
@@ -17,6 +18,7 @@ export function TutorStoryScene({ picture, description }: { picture?: StoryScene
         <Label accessible={false} style={styles.mia}>👧</Label>
         <Label accessible={false} style={styles.heldBall}>🔴</Label>
         <Label accessible={false} style={styles.name}>Mia</Label>
+        {compact && <Label accessible={false} style={styles.please}>please</Label>}
       </> : picture === 'help' ? <>
         <Label accessible={false} style={styles.mia}>👧</Label>
         <Label accessible={false} style={styles.droppedCup}>🥤</Label>
@@ -27,12 +29,16 @@ export function TutorStoryScene({ picture, description }: { picture?: StoryScene
         <Label accessible={false} style={[styles.name, { left: 147 }]}>Mia</Label>
       </>}
     </View>
+    </View>
   </View>;
 }
 
 const styles = StyleSheet.create({
   frame: { backgroundColor: '#EEF5EA', borderRadius: 22, alignItems: 'center', overflow: 'hidden' },
   stage: { width: 264, height: 153 },
+  thumbnail: { width: 112, height: 72 },
+  smallStage: { position: 'absolute', left: -76, top: -40.5, transform: [{ scale: 0.42 }] },
+  please: { position: 'absolute', top: 14, left: 167, paddingHorizontal: 9, paddingVertical: 5, backgroundColor: '#FFFFFF', borderRadius: 14, color: colors.green, fontFamily: fonts.extra, fontSize: 22 },
   ground: { position: 'absolute', bottom: 17, left: 12, right: 12, height: 5, borderRadius: 4, backgroundColor: '#CADDBE' },
   benchSeat: { position: 'absolute', top: 56, left: 32, right: 32, height: 16, borderRadius: 6, backgroundColor: '#B98253' },
   benchLeg: { position: 'absolute', top: 70, width: 13, height: 63, borderRadius: 4, backgroundColor: '#94603D' },
