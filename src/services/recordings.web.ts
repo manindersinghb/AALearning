@@ -18,3 +18,8 @@ export async function deleteRecordingFile(uri: string) {
   await writeValue('recordings', uri.slice(4), undefined, true);
 }
 export function releaseRecordingUrl(uri: string) { URL.revokeObjectURL(uri); }
+/** Discard only a recorder-owned temporary object URL, never a retained IDB clip. */
+export async function discardTemporaryRecording(uri: string) {
+  if (!uri.startsWith('blob:')) throw new Error('Unexpected temporary recording location.');
+  URL.revokeObjectURL(uri);
+}

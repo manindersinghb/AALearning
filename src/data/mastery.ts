@@ -49,7 +49,7 @@ export const masteryLevels: readonly MasteryLevel[] = [
       ],
       [
         "Luna put a shell in a box.",
-        "Which word names something she picked up?",
+        "Which word names a thing Luna put in the box?",
         [
           "Put",
           "Shell",

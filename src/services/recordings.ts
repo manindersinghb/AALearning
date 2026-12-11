@@ -17,3 +17,12 @@ export async function deleteRecordingFile(uri: string) {
   if (file.exists) file.delete();
 }
 export function releaseRecordingUrl(_uri: string) {}
+/** Expo creates capture files under the application's private cache. */
+export async function discardTemporaryRecording(uri: string) {
+  const file = new File(uri);
+  const prefix = Paths.cache.uri.replace(/\/+$/, '') + '/';
+  const relative = file.uri.startsWith(prefix) ? file.uri.slice(prefix.length) : '';
+  // These are the installed Expo HIGH_QUALITY recorder's generated cache locations.
+  if (!/^(Audio|ExpoAudio)\/recording-[A-Za-z0-9-]+\.m4a$/.test(relative)) throw new Error('Unexpected temporary recording location.');
+  if (file.exists) file.delete();
+}
