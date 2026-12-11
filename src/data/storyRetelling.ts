@@ -9,6 +9,13 @@ export type RetellingCard = RetellingLine & {
   readonly title: string;
   readonly description: string;
 };
+export type RetellingWhyChoice = RetellingLine & {
+  readonly id: 'ball' | 'cup';
+  readonly picture: RetellingCardId;
+  readonly description: string;
+  readonly correct: boolean;
+  readonly feedback: RetellingLine;
+};
 type RetellingLesson = {
   readonly id: string;
   readonly minimumAge: number;
@@ -21,6 +28,10 @@ type RetellingLesson = {
   readonly hints: readonly RetellingLine[];
   readonly ready: RetellingLine;
   readonly finish: RetellingLine;
+  readonly why: {
+    readonly question: RetellingLine;
+    readonly choices: readonly RetellingWhyChoice[];
+  };
 };
 
 export const storyRetelling = data as unknown as RetellingLesson;

@@ -78,7 +78,7 @@ def add(catalog: dict[str, str], cue: str, line: str) -> None:
 
 
 def retelling_catalog(data, scene_ids: list[str]) -> dict[str, str]:
-    expected_keys = {"id", "minimumAge", "title", "displayOrder", "sequence", "intro", "prompts", "cards", "hints", "ready", "finish"}
+    expected_keys = {"id", "minimumAge", "title", "displayOrder", "sequence", "intro", "prompts", "cards", "hints", "ready", "finish", "why"}
     if not isinstance(data, dict) or set(data) != expected_keys:
         raise ValueError("Retelling data has missing or unexpected fields.")
     if data["id"] != "mia-picnic-retelling" or data["minimumAge"] != 5:
@@ -120,8 +120,26 @@ def retelling_catalog(data, scene_ids: list[str]) -> dict[str, str]:
         raise ValueError("Retelling needs first- and next-position hints.")
     for item, name in zip(hints, ("first-hint", "next-hint"), strict=True):
         record(item, f"retell:{name}", {"cue", "text"})
-    if len(catalog) != 11:
-        raise ValueError("Retelling must provide eleven distinct authored cues.")
+    why = data["why"]
+    if not isinstance(why, dict) or set(why) != {"question", "choices"}:
+        raise ValueError("The Why question has missing or unexpected fields.")
+    record(why["question"], "retell:why-question", {"cue", "text"})
+    choices = why["choices"]
+    if not isinstance(choices, list) or len(choices) != 2:
+        raise ValueError("The Why question needs the earlier ball event and the dropped cup reason.")
+    by_scene = {item["id"]: item for item in cards}
+    expected_choices = (("ball", "bench", False, "hint"), ("cup", "help", True, "correct"))
+    for choice, (name, picture, correct, feedback) in zip(choices, expected_choices, strict=True):
+        if not isinstance(choice, dict) or set(choice) != {"id", "picture", "description", "cue", "text", "correct", "feedback"}:
+            raise ValueError("A Why choice has missing or unexpected fields.")
+        if choice["id"] != name or choice["picture"] != picture or choice["correct"] is not correct:
+            raise ValueError("A Why choice does not match its scene or reason contract.")
+        if choice["description"] != by_scene[picture]["description"]:
+            raise ValueError("A Why choice description does not match its picture card.")
+        record({"cue": choice["cue"], "text": choice["text"]}, f"retell:why-{name}", {"cue", "text"})
+        record(choice["feedback"], f"retell:why-{name}-{feedback}", {"cue", "text"})
+    if len(catalog) != 16:
+        raise ValueError("Retelling and its Why question must provide sixteen distinct authored cues.")
     return catalog
 
 

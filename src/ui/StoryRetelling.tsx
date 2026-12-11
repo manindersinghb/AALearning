@@ -9,6 +9,7 @@ import { useLearning } from '../state/AppProvider';
 import { Button, Heading, IconButton, Label, Mascot } from './Primitives';
 import { LearningCheckHeading } from './LearningCheckHeading';
 import { TutorStoryScene } from './TutorStoryScene';
+import { StoryWhyQuestion } from './StoryWhyQuestion';
 import { colors, fonts } from './theme';
 
 export function StoryRetelling(props: { guideId: GuideId; onBack: () => void }) {
@@ -25,6 +26,7 @@ function RetellingSession({ guideId, onBack }: { guideId: GuideId; onBack: () =>
   const [outcome, setOutcome] = useState<'first' | 'next' | 'complete' | null>(null);
   const [focusTurn, setFocusTurn] = useState(0);
   const [lastLine, setLastLine] = useState(storyRetelling.intro);
+  const [whyOpen, setWhyOpen] = useState(false);
   const guide = guideFor(guideId);
   const sound = state.settings.sound;
   const instruction = outcome === 'complete' ? storyRetelling.finish
@@ -76,6 +78,12 @@ function RetellingSession({ guideId, onBack }: { guideId: GuideId; onBack: () =>
     speak(storyRetelling.intro);
   }
 
+  if (whyOpen && outcome === 'complete') return <StoryWhyQuestion guideId={guideId} onBack={() => {
+    audio.stop();
+    setWhyOpen(false);
+    setFocusTurn(turn => turn + 1);
+  }} />;
+
   return <View style={styles.activity}>
     <Heading style={styles.title}>{storyRetelling.title}</Heading>
     <Label style={styles.body}>Choose pictures in the order they happened in our picnic story. You can change your choices.</Label>
@@ -121,7 +129,14 @@ function RetellingSession({ guideId, onBack }: { guideId: GuideId; onBack: () =>
     </View>
 
     <Button icon="check" disabled={order.length !== storyRetelling.sequence.length} onPress={check}>Check my story</Button>
-    {outcome === 'complete' && <Label style={styles.body}>Tell the story together in your own words. You can use first, next, and last.</Label>}
+    {outcome === 'complete' && <>
+      <Label style={styles.body}>Tell the story together in your own words. You can use first, next, and last.</Label>
+      <Button onPress={() => {
+        audio.stop();
+        setWhyOpen(true);
+        if (sound) audio.playCue(storyRetelling.why.question.cue, guideId);
+      }}>Try a why question</Button>
+    </>}
     <View style={styles.controls}>
       <Button secondary disabled={!order.length} onPress={undo} style={styles.control}>Undo last picture</Button>
       <Button secondary disabled={!order.length} onPress={reset} style={styles.control}>Start over</Button>

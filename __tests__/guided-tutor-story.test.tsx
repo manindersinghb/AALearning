@@ -175,6 +175,14 @@ test.each([4, 5])('retelling is optional after the story and gated for a learner
   await press('Check my story');
   expect(mockPlayCue).toHaveBeenLastCalledWith('retell:finish', 'pip');
   expect(mockDispatch).toHaveBeenCalledTimes(1);
+  await press('Try a why question');
+  await press(/^Choose The ball was under/);
+  await press(/^Choose Mia dropped her cup/);
+  expect(mockPlayCue).toHaveBeenLastCalledWith('retell:why-cup-correct', 'pip');
+  await press('Try the question again');
+  await press(/^Choose Mia dropped her cup/);
+  expect(mockDispatch).toHaveBeenCalledTimes(1);
+  await press('Back to my retelling');
   await press('Back to the story ending');
   expect(screen.getByText('You helped Mia!')).toBeOnTheScreen();
   expect(screen.getByLabelText('You helped Mia! The picnic story is finished.')).toBeOnTheScreen();

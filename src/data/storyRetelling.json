@@ -76,5 +76,37 @@
   "ready": {
     "cue": "retell:ready",
     "text": "Your pictures are ready. Check your story, or change a picture."
+  },
+  "why": {
+    "question": {
+      "cue": "retell:why-question",
+      "text": "Why did we help Mia pick up her cup?"
+    },
+    "choices": [
+      {
+        "id": "ball",
+        "picture": "bench",
+        "description": "The red ball is under the bench.",
+        "cue": "retell:why-ball",
+        "text": "The ball was under the bench.",
+        "correct": false,
+        "feedback": {
+          "cue": "retell:why-ball-hint",
+          "text": "The ball was an earlier part of our picnic story. Think about what happened to Mia's cup."
+        }
+      },
+      {
+        "id": "cup",
+        "picture": "help",
+        "description": "Mia's cup is on the grass.",
+        "cue": "retell:why-cup",
+        "text": "Mia dropped her cup.",
+        "correct": true,
+        "feedback": {
+          "cue": "retell:why-cup-correct",
+          "text": "Yes. We helped Mia because she dropped her cup. Because tells the reason."
+        }
+      }
+    ]
   }
 }

@@ -20,14 +20,28 @@ test('retelling pictures follow the authored picnic story and start mixed for ag
 });
 
 test('every retelling prompt, card, hint and ending has its own authored narration cue', () => {
-  const lines = [storyRetelling.intro, ...storyRetelling.prompts, ...storyRetelling.cards, ...storyRetelling.hints, storyRetelling.ready, storyRetelling.finish];
-  expect(lines).toHaveLength(11);
+  const lines = [storyRetelling.intro, ...storyRetelling.prompts, ...storyRetelling.cards, ...storyRetelling.hints, storyRetelling.ready, storyRetelling.finish,
+    storyRetelling.why.question, ...storyRetelling.why.choices.flatMap(choice => [choice, choice.feedback])];
+  expect(lines).toHaveLength(16);
   expect(new Set(lines.map(line => line.cue)).size).toBe(lines.length);
   expect(new Set(lines.map(line => line.text)).size).toBe(lines.length);
   for (const line of lines) {
     expect(line.cue).toMatch(/^retell:[a-z-]+$/);
     expect(line.text.trim()).not.toBe('');
   }
+});
+
+test('the why question names one story-supported cause and distinguishes the earlier ball event', () => {
+  expect(storyRetelling.why.choices).toHaveLength(2);
+  expect(storyRetelling.why.choices.filter(choice => choice.correct).map(choice => choice.id)).toEqual(['cup']);
+  expect(storyRetelling.why.choices.find(choice => choice.id === 'cup')).toMatchObject({
+    picture: 'help', text: 'Mia dropped her cup.',
+  });
+  expect(storyRetelling.why.choices.find(choice => choice.id === 'ball')).toMatchObject({
+    picture: 'bench', correct: false,
+  });
+  expect(storyRetelling.why.choices.find(choice => choice.correct)!.feedback.text).toContain('because she dropped her cup');
+  expect(storyRetelling.why.choices.find(choice => !choice.correct)!.feedback.text).toContain("Mia's cup");
 });
 
 const permutations: { order: RetellingCardId[]; result: RetellingCheck }[] = [

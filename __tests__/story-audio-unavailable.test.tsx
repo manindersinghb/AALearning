@@ -51,6 +51,12 @@ test('missing retelling narration reports the problem and leaves picture orderin
   await fireEvent.press(screen.getByRole('button', { name: 'Check my story' }));
   expect(screen.getByRole('alert')).toHaveTextContent('This listening example is unavailable.');
   expect(screen.getByText(/Tell the story together in your own words/)).toBeOnTheScreen();
+  await fireEvent.press(screen.getByRole('button', { name: 'Try a why question' }));
+  expect(screen.getByRole('alert')).toHaveTextContent('This listening example is unavailable.');
+  await fireEvent.press(screen.getByRole('button', { name: /^Choose The ball was under/ }));
+  expect(screen.getByText('Try another picture')).toBeOnTheScreen();
+  await fireEvent.press(screen.getByRole('button', { name: /^Choose Mia dropped her cup/ }));
+  expect(screen.getByText(/Tell the reason together in your own words/)).toBeOnTheScreen();
   expect(mockPlayer.replace).not.toHaveBeenCalled();
   expect(mockPlayer.play).not.toHaveBeenCalled();
 });
