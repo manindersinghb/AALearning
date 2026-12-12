@@ -51,3 +51,7 @@ The first attempts exposed conflicting deprecated/current Android preference var
 **Open:** A full family APK with its normal SDK37 defaults, packaged backup/DEX inspection, native behavior, actual microphone cleanup, installed en-US recognition, audible accessibility, family listening, offline launch and backup/transfer still need their own evidence. Physical-device testing remains deferred. This compiler result does not enable the pilot.
 
 Ignored receipts: `.cache/android-toolchain/downloads/verified-archives.json`, `downloads/android-cli-receipt.json`, `gradle-version.log`, `sdk-install.log`, `ndk-install.log`, `qa-autolinking.json`, `compile-context.json`, `compile-result.json`, `disabled-bridge-javap.txt` and `compile-*.log`. Keep these local; no child data, recording, transcript, PIN, credentials, model weights or build outputs belong in Git.
+
+## Published checkpoint
+
+Source/main `2b2f05a05bb5e0a5dbba42041e6a018c723cf21e` includes the guarded runner, corrected inventory, eight checks, CI step and this compile record. [GitHub CI](https://github.com/manindersinghb/AALearning/actions/runs/48911388991) and the existing [Vercel deployment](https://vercel.com/b2-b-lead-generation-engine/aalearning/5j4oDvMwHB2jRJWFdZBawD3vx3jX) succeeded. The hosted browser app bytes match the previous reviewed build; source/audio behavior is unchanged by this tooling checkpoint. Native tools, generated QA project, compiled classes and receipts stay local. See DEPLOYMENT.md for post-deployment verification.
