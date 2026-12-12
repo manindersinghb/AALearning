@@ -5,16 +5,19 @@ import { recordingUrl, releaseRecordingUrl } from '../src/services/recordings';
 import { initialState, AppState } from '../src/data/model';
 import { EnglishActivity } from '../src/screens/activities/EnglishActivity';
 import { ParentModal } from '../src/screens/ParentModal';
+import { usage } from '../src/data/usage';
 
 let mockState: AppState;
 let mockStorageError: string | null = null;
+let mockAudioError: string | null = null;
 const mockDispatch = jest.fn();
 const mockPermission = jest.fn();
 const mockPlayUri = jest.fn();
+const mockPlay = jest.fn();
 const mockRecorder = { record: jest.fn(), prepareToRecordAsync: jest.fn(), stop: jest.fn().mockResolvedValue(undefined), getStatus: jest.fn(() => ({ canRecord: true })), uri: null };
 jest.mock('react-native-reanimated', () => require('./support/reanimatedMock'));
 jest.mock('../src/state/AppProvider', () => ({ useLearning: () => ({ state: mockState, dispatch: mockDispatch, saveStatus: 'saved', error: mockStorageError }) }));
-jest.mock('../src/services/AudioProvider', () => ({ useLessonAudio: () => ({ play: jest.fn(), playUri: mockPlayUri, stop: jest.fn(), error: null }) }));
+jest.mock('../src/services/AudioProvider', () => ({ useLessonAudio: () => ({ play: mockPlay, playUri: mockPlayUri, stop: jest.fn(), error: mockAudioError }) }));
 jest.mock('../src/services/recordings', () => ({ keepRecording: jest.fn(), recordingUrl: jest.fn(), deleteRecordingFile: jest.fn(), discardTemporaryRecording: jest.fn(), releaseRecordingUrl: jest.fn() }));
 jest.mock('expo-audio', () => ({ AudioModule: { requestRecordingPermissionsAsync: () => mockPermission() }, RecordingPresets: { HIGH_QUALITY: {} }, useAudioRecorder: () => mockRecorder, useAudioRecorderState: () => ({ isRecording: false, durationMillis: 0 }), setAudioModeAsync: jest.fn().mockResolvedValue(undefined) }));
 jest.mock('expo-crypto', () => ({ CryptoDigestAlgorithm: { SHA256: 'SHA256' }, digestStringAsync: jest.fn(async (_algorithm: string, value: string) => `hash:${value}`) }));
@@ -23,10 +26,32 @@ beforeEach(() => {
   jest.clearAllMocks();
   mockState = JSON.parse(JSON.stringify(initialState));
   mockStorageError = null;
+  mockAudioError = null;
   mockPermission.mockResolvedValue({ granted: false });
   jest.mocked(recordingUrl).mockReset();
   NativeAppState.currentState = 'active';
   jest.spyOn(NativeAppState, 'addEventListener').mockReturnValue({ remove: jest.fn() });
+});
+
+test('unavailable narration is visible while reference and touch controls stay usable', async () => {
+  mockAudioError = 'This listening example is unavailable.';
+  await render(<EnglishActivity phrases={false} singleWordId="apple" onComplete={jest.fn()} onParent={jest.fn()} />);
+  expect(screen.getByRole('alert')).toHaveTextContent(mockAudioError);
+  expect(screen.getByRole('button', { name: 'Hear how to use it' })).toBeEnabled();
+  expect(screen.getByRole('button', { name: 'I explored them all!' })).toBeEnabled();
+  expect(mockPermission).not.toHaveBeenCalled();
+});
+
+test.each([2, 3, 4, 5])('the age-%s usage button selects the matching depth of explanation', async age => {
+  mockState.profiles[0]!.age = age;
+  await render(<EnglishActivity phrases={false} singleWordId="apple" onComplete={jest.fn()} onParent={jest.fn()} />);
+  expect(screen.getByText(usage.apple!.example)).toBeOnTheScreen();
+  expect(screen.getByText(usage.apple!.when)).toBeOnTheScreen();
+  if (age < 4) expect(screen.queryByText(usage.apple!.tip)).not.toBeOnTheScreen();
+  else expect(screen.getByText(usage.apple!.tip)).toBeOnTheScreen();
+  await fireEvent.press(screen.getByRole('button', { name: 'Hear how to use it' }));
+  expect(mockPlay).toHaveBeenLastCalledWith(age < 4 ? 'use-simple-apple' : 'use-apple');
+  expect(mockPermission).not.toHaveBeenCalled();
 });
 
 function retainedAdultFixture() {

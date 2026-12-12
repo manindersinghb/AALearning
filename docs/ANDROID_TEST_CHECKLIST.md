@@ -100,3 +100,21 @@ This is an open manual gate for the existing saved-voice practice, separate from
 - During pending cancellation, verify touch practice can continue while another recording stays unavailable until cleanup settles. A late setup result must not start capture or save output for the next word/learner.
 - Verify explicit Stop and the fifteen-second limit retain only the intended adult sample. Replay it locally; a newer reference-playback request, mute or leaving the activity must supersede any pending saved-voice replay. Delete the disposable sample through parent controls and verify it no longer plays after reload.
 - Record only platform/browser or device/OS, build hash and pass/fail observations. Keep audio, transcripts and the parent PIN out of evidence. Android SDK/JDK/Gradle compilation, native microphone behavior, offline cold launch, backup and device transfer remain separate gates. Physical-device testing is still deferred by the user.
+
+## Prepared project-local compile prerequisites - 11 December 2026
+
+This is a reviewable setup plan, not an installed toolchain or compile result. Read-only inventory found JDK/JRE 1.8.0_241 in the conventional Java directory and javac 8 on PATH, no Android Studio bundled runtime at its conventional path, and no configured compatible SDK/JDK/wrapper in the existing preflight. This does not enumerate every possible installation on the computer.
+
+Installed React Native Gradle metadata selects AGP 9.2.1. Its [official compatibility table](https://developer.android.com/build/releases/agp-9-2-0-release-notes) specifies Gradle 9.4.1, JDK 17 and SDK Build Tools 36.0.0. The installed Expo compileSdk fallback is 36. The generated native build must confirm its actual settings and Kotlin compatibility; a source version table does not prove the build works.
+
+| Component | Intended checkout-local destination | Setup scope |
+|---|---|---|
+| Temurin JDK 17 archive | `.cache/android-toolchain/jdk/` | Verify vendor SHA-256 before extraction; use only for this project's child build process. |
+| Android command-line tools and SDK | `.cache/android-toolchain/sdk/` | Verify official archives; install only the generated project's required platform/build packages. |
+| Gradle distribution and dependency cache | `.cache/android-toolchain/gradle/` | Use the generated wrapper and verify its pinned distribution; confirm compatibility before compiling. |
+| Android user state, logs and temporary files | `.cache/android-toolchain/` | Set process-local cache/temp paths through the project runner. |
+| Isolated compile workspace | `.cache/android-qa/` | Separate adult QA application ID and synthetic state; no family database or live app changes. |
+
+Use [Temurin archive installation](https://adoptium.net/installation/archives) rather than a global installer, registry changes or permanent PATH edits. Android now documents [the Android CLI SDK commands](https://developer.android.com/tools/agents/android-cli/commands/sdk) and marks sdkmanager deprecated. Pin the selected tool version and use its explicit SDK path; do not silently upgrade system packages.
+
+The [Android SDK download terms](https://developer.android.com/studio) require agreement before downloading; [SDK package licenses](https://developer.android.com/tools/sdkmanager) also require acceptance. Obtain Maninder's explicit agreement to these terms before performing that setup. No SDK archive or JDK has been downloaded, no license has been accepted and no environment setting has been changed during this review. Compile only after the prerequisite gate passes; retain `PILOT_ENABLED=false`, keep recognition out of the family build and leave physical-device testing deferred. APK inspection, microphone behavior, offline launch, backup and transfer still require their own evidence.

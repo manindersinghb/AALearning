@@ -2,7 +2,7 @@
 import type { AudioSource } from 'expo-audio';
 import type { AudioKey } from './content';
 import type { NarratorId } from './voiceProfiles';
-export const naturalNarration: Record<NarratorId, Record<AudioKey, AudioSource>> = {
+export const naturalNarration: Record<NarratorId, Partial<Record<AudioKey, AudioSource>>> = {
   'us-male': {
     'apple': require('../../assets/audio/natural/kokoro-7ca4c5547836fd61/us-male/apple.wav'),
     'sun': require('../../assets/audio/natural/kokoro-7ca4c5547836fd61/us-male/sun.wav'),

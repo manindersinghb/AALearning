@@ -4,8 +4,25 @@ import scripts from '../scripts/narration-scripts.json';
 import { initialState, reducer, restoreState } from '../src/data/model';
 import { exploredQuestions, recapQuestions, revisionSuggestions } from '../src/data/revision';
 import { planProgress, weeklySummary } from '../src/data/learningInsights';
+import { usage, usageNarrationCue } from '../src/data/usage';
 const narration: Record<string, string> = scripts;
 const completion = (id: string, activityId: string, profileId = 'little-explorer', completedAt = '2026-11-04T12:00:00Z', needsReview = false) => ({ id, activityId, profileId, completedAt, needsReview });
+
+test.each([2, 3])('usage narration for age %s reads the visible example/context without the older grammar tip', age => {
+  expect(Object.keys(usage).sort()).toEqual(words.map(word => word.id).sort());
+  for (const [id, item] of Object.entries(usage)) {
+    const cue = usageNarrationCue(id, age);
+    expect(narration[cue]).toBe(item.example + ' ' + item.when);
+    expect(narration[cue]).not.toContain(item.tip);
+  }
+});
+
+test('older learners retain every existing full usage cue at the age-four boundary and beyond', () => {
+  for (const age of [4, 5, 6, 7, 8, 9]) for (const id of Object.keys(usage)) {
+    expect(usageNarrationCue(id, age)).toBe('use-' + id);
+    expect(narration[usageNarrationCue(id, age)]).toBeTruthy();
+  }
+});
 
 test('every age path has distinct English, math and story content with unique identifiers', () => {
   expect(new Set(activities.map(a => a.id)).size).toBe(activities.length);

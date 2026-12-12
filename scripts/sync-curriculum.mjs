@@ -2,10 +2,14 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { projectPath } from './check-boundary.mjs';
 import { curriculumLessons, expandedWords, questionAudio, explanationAudio, instructionAudio, sceneAudio, sceneQuestionAudio } from '../src/data/curriculum.ts';
 const scripts = JSON.parse(readFileSync(projectPath('scripts/legacy-narration-scripts.json'), 'utf8'));
+const baseUsage = JSON.parse(readFileSync(projectPath('src/data/usageBase.json'), 'utf8'));
 function add(key, text) {
   if (!/^[a-z0-9-]+$/.test(key) || typeof text !== 'string' || !text.trim()) throw new Error(`Invalid narration: ${key}`);
   if (key in scripts && scripts[key] !== text) throw new Error(`Conflicting narration: ${key}`);
   scripts[key] = text;
+}
+for (const [id, item] of Object.entries({ ...baseUsage, ...Object.fromEntries(expandedWords.map(word => [word.id, word])) })) {
+  add(`use-simple-${id}`, `${item.example} ${item.when}`);
 }
 for (const word of expandedWords) {
   add(word.id, word.word);

@@ -20,7 +20,7 @@ jest.mock('../src/state/AppProvider', () => ({ useLearning: () => ({ state: mock
 jest.mock('../src/services/recordings', () => ({ releaseRecordingUrl: (uri: string) => mockRelease(uri) }));
 jest.mock('../src/data/generatedGuideBank', () => ({
   guideBank: {
-    pip: { apple: 'pip-apple.mp3', 'tutor:pip-hint': 'pip-hint.mp3' },
+    pip: { apple: 'pip-apple.mp3', 'use-simple-apple': 'pip-apple-example.mp3', 'tutor:pip-hint': 'pip-hint.mp3' },
     chase: { apple: 'chase-apple.mp3', 'drawer:clue': 'chase-clue.mp3' },
     doraemon: { 'story:bench-hint': 'doraemon-bench-hint.mp3' },
   },
@@ -30,6 +30,7 @@ function Controls() {
   const a = useLessonAudio();
   return <>
     <Pressable accessibilityRole="button" onPress={() => a.play('apple')}><Text>Word</Text></Pressable>
+    <Pressable accessibilityRole="button" onPress={() => a.play('use-simple-apple')}><Text>Young usage</Text></Pressable>
     <Pressable accessibilityRole="button" onPress={() => a.playCue('tutor:pip-hint', 'pip')}><Text>Hint</Text></Pressable>
     <Pressable accessibilityRole="button" onPress={() => a.playCue('story:bench-hint', 'doraemon', 'old-story.wav')}><Text>Story</Text></Pressable>
     <Pressable accessibilityRole="button" onPress={() => a.playCue('drawer:clue', 'chase')}><Text>Drawer</Text></Pressable>
@@ -63,11 +64,12 @@ beforeEach(() => {
 test('lesson words follow the learner, while hints, story and drawer honor the speaker', async () => {
   const result = await render(view());
   await press('Word');
+  await press('Young usage');
   await press('Hint');
   await press('Story');
   await press('Drawer');
   expect(mockPlayer.replace.mock.calls).toEqual([
-    ['pip-apple.mp3'], ['pip-hint.mp3'], ['doraemon-bench-hint.mp3'], ['chase-clue.mp3'],
+    ['pip-apple.mp3'], ['pip-apple-example.mp3'], ['pip-hint.mp3'], ['doraemon-bench-hint.mp3'], ['chase-clue.mp3'],
   ]);
   mockPlayer.pause.mockClear();
   mockState = { ...mockState, activeProfileId: mockState.profiles[1]!.id };
@@ -86,6 +88,7 @@ test('muting pauses playback and suppresses both narration and local replay', as
   expect(mockPlayer.pause).toHaveBeenCalledTimes(1);
   await press('Word');
   await press('Replay');
+  await press('Young usage');
   expect(mockPlayer.replace).not.toHaveBeenCalled();
   expect(mockPlayer.play).not.toHaveBeenCalled();
   expect(mockRelease).toHaveBeenCalledWith(syntheticUri);
@@ -97,6 +100,15 @@ test('muting pauses playback and suppresses both narration and local replay', as
   expect(mockPlayer.play).not.toHaveBeenCalled();
   await press('Word');
   expect(mockPlayer.replace).toHaveBeenLastCalledWith('pip-apple.mp3');
+});
+
+test('a missing young usage clip reports unavailable rather than playing an older grammar example', async () => {
+  mockState.activeProfileId = mockState.profiles[1]!.id;
+  await render(view());
+  await press('Young usage');
+  expect(mockPlayer.replace).not.toHaveBeenCalled();
+  expect(mockPlayer.play).not.toHaveBeenCalled();
+  expect(screen.getByText('This listening example is unavailable.')).toBeOnTheScreen();
 });
 
 test('profile switching releases local replay and rejects a late replay from the previous learner', async () => {
