@@ -24,6 +24,7 @@ jobs:
       - run: mkdir -p .cache/tmp
       - run: npm ci
       - run: npm run guardrails
+      - run: node --test scripts/run-android-qa.test.mjs scripts/check-android-speech-compile.test.mjs
       - run: npm run typecheck
       - run: npm test
       - run: npm run build:web

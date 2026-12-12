@@ -4,6 +4,8 @@
 
 Reported device software: Android 17 / Samsung One UI 9.0. The exact model is not yet recorded. The user accepted the overall sound of the local Kokoro voices; this does not mark the physical-device checks below complete.
 
+**Current voice expectations, December:** The older November handoff below predates the approved six-guide bank. For later device review, expect Pip/Michael, Sunny/Puck, Chase/Onyx, Doraemon/Fenrir, Princess/Heart and Nova/Bella. Test the current bundled clips; the two-voice November expectations are historical.
+
 ## Review handoff — 4 November 2026
 
 The web preview was restarted at http://127.0.0.1:8081/. The phone preview was restarted on port 8082; its Android manifest is reachable through the computer's Wi-Fi address and reports Expo SDK 58. The current phone link is `exp://192.168.1.7:8082`.
@@ -120,3 +122,5 @@ Use [Temurin archive installation](https://adoptium.net/installation/archives) r
 The [Android SDK download terms](https://developer.android.com/studio) require agreement before downloading; [SDK package licenses](https://developer.android.com/tools/sdkmanager) also require acceptance. Obtain Maninder's explicit agreement to these terms before performing that setup. No SDK archive or JDK has been downloaded, no license has been accepted and no environment setting has been changed during this review. Compile only after the prerequisite gate passes; retain `PILOT_ENABLED=false`, keep recognition out of the family build and leave physical-device testing deferred. APK inspection, microphone behavior, offline launch, backup and transfer still require their own evidence.
 
 **Approval recorded, 11 December:** Maninder selected "Approve project-local tools and SDK terms" in this chat for JDK17, SDK36, Gradle and isolated compile checks. Proceed only inside the checkout and reviewed cache paths, using process-local environment values. This approval does not authorize microphone/device use, enabling recognition, global installation or app-store publication. Tool download/checksum and actual compiler evidence must be added after setup; the review above is not installation evidence.
+
+**Setup follow-through:** [ANDROID_COMPILE_EVIDENCE.md](ANDROID_COMPILE_EVIDENCE.md) records the installed tools, checksum receipts, deliberately isolated SDK36 override and actual compiler status. The family framework default is SDK37; the preflight now reports that default. Do not change global settings to make the root inventory pass or treat this compile-only workspace as an installed family app.

@@ -10,7 +10,7 @@ const classifier = 'expo.modules.aaofflinespeech.AaOfflineSpeechModule';
 export function assessPreflight({ disabledConfig, enabledConfig, nativeFlagOff, autolinked, sdkPresent, jdkPresent, wrapperPresent }) {
   const blockers = [];
   if (!disabledConfig || enabledConfig || !nativeFlagOff || autolinked !== false) blockers.push('The existing checkout must keep the speech module disabled and absent from Android autolinking.');
-  if (!sdkPresent) blockers.push('No configured Android SDK with the Expo compile platform android.jar was found.');
+  if (!sdkPresent) blockers.push('No configured Android SDK with the framework default compile platform android.jar was found.');
   if (!jdkPresent) blockers.push('JAVA_HOME does not identify a JDK 17+ with a Java compiler.');
   if (!wrapperPresent) blockers.push('No generated Android Gradle wrapper is present in this checkout.');
   return blockers;
@@ -20,10 +20,11 @@ const read = path => readFileSync(projectPath(path), 'utf8');
 const has = path => existsSync(projectPath(path));
 
 export function runPreflight(env = process.env) {
-  // Read the installed framework's compileSdk fallback instead of inferring it from the pilot's runtime API floor.
-  const expoGradle = read('node_modules/expo-modules-core/android/ExpoModulesCorePlugin.gradle');
-  const compileSdk = expoGradle.match(/safeExtGet\(["']compileSdkVersion["'],\s*(\d+)\)/)?.[1];
-  if (!compileSdk) throw new Error('Cannot determine the installed Expo compileSdk fallback.');
+  // Expo's generated root uses the RN version catalog; the older Expo module
+  // fallback can be lower and is not proof of a compatible app compile platform.
+  const catalog = read('node_modules/react-native/gradle/libs.versions.toml');
+  const compileSdk = catalog.match(/^compileSdk\s*=\s*"(\d+)"/m)?.[1];
+  if (!compileSdk) throw new Error('Cannot determine the installed React Native compileSdk default.');
   const sdkCandidates = [env.ANDROID_HOME, env.ANDROID_SDK_ROOT, env.LOCALAPPDATA && join(env.LOCALAPPDATA, 'Android', 'Sdk'), env.HOME && join(env.HOME, 'Android', 'Sdk'), env.HOME && join(env.HOME, 'Library', 'Android', 'sdk')];
   const sdkPresent = sdkCandidates.some(candidate => candidate && existsSync(join(candidate, 'platforms', `android-${compileSdk}`, 'android.jar')));
   const isWindows = process.platform === 'win32';
@@ -41,7 +42,7 @@ export function runPreflight(env = process.env) {
   const autolinked = modules.some(entry => entry.packageName === 'aa-offline-speech' || entry.projects?.some(project => project.modules?.some(module => module.classifier === classifier)));
   const wrapperPresent = has(isWindows ? 'android/gradlew.bat' : 'android/gradlew') && has('android/gradle/wrapper/gradle-wrapper.properties') && has('android/gradle/wrapper/gradle-wrapper.jar');
   const checks = { disabledConfig, enabledConfig, nativeFlagOff, autolinked, sdkPresent, jdkPresent, wrapperPresent };
-  return { compileSdk: Number(compileSdk), checks, blockers: assessPreflight(checks), kotlinCompiled: false, deviceVerified: false, scope: 'Read-only inventory. Does not verify Gradle caches, dependency compatibility, or a linked build.' };
+  return { compileSdk: Number(compileSdk), checks, blockers: assessPreflight(checks), kotlinCompiled: false, deviceVerified: false, scope: 'Read-only inventory of root app defaults. Isolated QA SDK overrides are separate evidence. Does not verify Gradle caches, dependency compatibility, or a linked build.' };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
