@@ -1,3 +1,4 @@
+import { initialState, reducer, restoreState } from '../src/data/model';
 import { lessonsForPathTopic, recommendedAgePath, topicsForPath } from '../src/data/pathPlacement';
 import type { CurriculumLesson } from '../src/data/curriculum';
 
@@ -29,3 +30,15 @@ test('hides topics without eligible lessons', () => {
   expect(topicsForPath(catalog, 'trailblazers', 8)).toEqual(['math', 'stories']);
 });
 
+
+
+test('keeps the saved placement with its own profile through restoration', () => {
+  const old = restoreState(initialState);
+  expect(old.profiles.every(profile => profile.learningPath === undefined)).toBe(true);
+  const placed = reducer(old, { type: 'select-learning-path', profileId: 'little-explorer', path: 'sprouts' });
+  const switched = reducer(placed, { type: 'select-profile', id: 'big-explorer' });
+  expect(reducer(switched, { type: 'select-learning-path', profileId: 'little-explorer', path: 'trailblazers' })).toBe(switched);
+  const final = reducer(switched, { type: 'select-learning-path', profileId: 'big-explorer', path: 'explorers' });
+  expect(restoreState(JSON.parse(JSON.stringify(final))).profiles.map(profile => profile.learningPath))
+    .toEqual(['sprouts', 'explorers']);
+});
