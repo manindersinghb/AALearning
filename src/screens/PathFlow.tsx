@@ -1,4 +1,4 @@
-import React, { forwardRef, useImperativeHandle, useRef, useState } from 'react';
+import React, { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { View } from 'react-native';
 import { curriculumLessons, learningPaths, type AgeBand } from '../data/curriculum';
 import { lessonsForPathTopic, recommendedAgePath, topicsForPath, type PathTopic } from '../data/pathPlacement';
@@ -17,7 +17,7 @@ export const PathFlow = forwardRef<PathFlowHandle, Props>(function PathFlow({ op
   const suggested = recommendedAgePath(profile.age);
   const assigned = learningPaths.find(p => p.id === profile.learningPath);
   const [candidateId, setCandidateId] = useState<AgeBand | undefined>(suggested?.id);
-  const [topic, setTopic] = useState<PathTopic | undefined>(initialTopic);
+  const [topic, setTopic] = useState<PathTopic | undefined>(initialTopic ?? profile.lastTopic);
   const [levelId, setLevelId] = useState<string>();
   const [prompt, setPrompt] = useState('');
   const lastId = useRef<string | undefined>(undefined);
@@ -27,6 +27,17 @@ export const PathFlow = forwardRef<PathFlowHandle, Props>(function PathFlow({ op
   const selected = lessons.find(lesson => lesson.id === levelId);
   const explored = progressFor(state, profile.id);
 
+  const chooseTopic = (next: PathTopic) => {
+    setTopic(next); setLevelId(undefined); setPrompt('');
+    dispatch({ type: 'select-learning-topic', profileId: profile.id, topic: next });
+  };
+
+  // Opening a subject tab is an explicit topic choice, too. Do this on entry,
+  // not after every save, so later topic-button choices stay in control.
+  useEffect(() => {
+    if (initialTopic && assigned) dispatch({ type: 'select-learning-topic', profileId: profile.id, topic: initialTopic });
+  }, [initialTopic, assigned?.id, profile.id, dispatch]);
+
   useImperativeHandle(ref, () => ({
     explore() {
       if (!assigned) { setPrompt('Choose a path below, then press Start this path.'); return; }
@@ -35,7 +46,7 @@ export const PathFlow = forwardRef<PathFlowHandle, Props>(function PathFlow({ op
       const next = eligible.find(item => !explored.has(item.id)) ?? eligible[0] ?? pool[0];
       if (!next) { setPrompt('Choose a topic below.'); return; }
       lastId.current = next.id;
-      setTopic(next.subject);
+      chooseTopic(next.subject);
       setLevelId(next.id);
       setPrompt('');
       openActivity(next.id);
@@ -63,7 +74,7 @@ export const PathFlow = forwardRef<PathFlowHandle, Props>(function PathFlow({ op
       <Tag icon="headphones">{`Age ${profile.age} · ${assigned.title}`}</Tag>
       <Heading style={{ fontSize: 21 }}>Choose a topic</Heading>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{topics.map(item =>
-        <Button key={item} secondary={topic !== item} onPress={() => { setTopic(item); setLevelId(undefined); setPrompt(''); }}>{topicLabels[item]}</Button>
+        <Button key={item} secondary={topic !== item} onPress={() => chooseTopic(item)}>{topicLabels[item]}</Button>
       )}</View>
       {topic && lessons.length > 0 && <View style={{ gap: 9 }}>
         <Heading style={{ fontSize: 21 }}>My learning levels</Heading>

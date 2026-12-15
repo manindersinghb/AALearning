@@ -1,15 +1,16 @@
 import React from 'react';
 import { Pressable, Text } from 'react-native';
 import { fireEvent, render, screen } from '@testing-library/react-native';
-import { initialState, reducer, type Action, type AppState } from '../src/data/model';
+import { initialState, reducer, restoreState, type Action, type AppState } from '../src/data/model';
+import type { PathTopic } from '../src/data/pathPlacement';
 import { PathFlow } from '../src/screens/PathFlow';
 
 let mockLearning: { state: AppState; dispatch: (action: Action) => void };
 jest.mock('../src/state/AppProvider', () => ({ useLearning: () => mockLearning }));
 jest.mock('react-native-reanimated', () => require('./support/reanimatedMock'));
 const onOpen = jest.fn();
-function Harness() {
-  const [state, dispatch] = React.useReducer(reducer, {
+function Harness({ startingState, initialTopic }: { startingState?: AppState; initialTopic?: PathTopic } = {}) {
+  const [state, dispatch] = React.useReducer(reducer, startingState ?? {
     ...initialState, activeProfileId: 'big-explorer',
     profiles: [...initialState.profiles, { id: 'age-eight', name: 'QA Eight', age: 8, avatar: 'fox', guideId: 'pip' }],
   });
@@ -17,7 +18,7 @@ function Harness() {
   return <>
     <Pressable accessibilityRole="button" onPress={() => dispatch({ type: 'select-profile', id: 'age-eight' })}><Text>Switch to eight</Text></Pressable>
     <Pressable accessibilityRole="button" onPress={() => dispatch({ type: 'select-profile', id: 'big-explorer' })}><Text>Switch to five</Text></Pressable>
-    <PathFlow key={state.activeProfileId} mobile openActivity={onOpen} />
+    <PathFlow key={state.activeProfileId} mobile initialTopic={initialTopic} openActivity={onOpen} />
   </>;
 }
 const press = async (name: string | RegExp) => { await fireEvent.press(screen.getByRole('button', { name })); };
@@ -45,4 +46,39 @@ test('topic selection reveals levels and launches a different age-appropriate Pa
   await press('Switch to five');
   expect(screen.queryByText('A path for every little mind')).toBeNull();
   expect(screen.queryByText('Patterns that grow')).toBeNull();
+  expect(screen.getByText('My learning levels')).toBeTruthy();
+  expect(mockLearning.state.profiles.find(profile => profile.id === 'big-explorer')?.lastTopic).toBe('math');
+});
+
+test('returning learners recover their own topic after switching and a serialized reload', async () => {
+  const mounted = await render(<Harness />);
+  await press('Start this path');
+  await press('Patterns & growth');
+  await press('Switch to eight');
+  await press('Start this path');
+  await press('Words & wonders');
+  await press('Switch to five');
+  expect(screen.getByRole('button', { name: /Level \d+: Patterns/ })).toBeTruthy();
+  const saved = JSON.parse(JSON.stringify(mockLearning.state));
+  await mounted.unmount();
+  await render(<Harness startingState={restoreState(saved)} />);
+  expect(screen.getByRole('button', { name: /Level \d+: Patterns/ })).toBeTruthy();
+  expect(screen.queryByText('A path for every little mind')).toBeNull();
+  await press('Switch to eight');
+  expect(mockLearning.state.profiles.find(profile => profile.id === 'age-eight')?.lastTopic).toBe('english');
+  expect(screen.queryByRole('button', { name: /Level \d+: Patterns/ })).toBeNull();
+  expect(screen.getByText('My learning levels')).toBeTruthy();
+});
+
+test('subject-tab entry saves its topic and allows a later explicit topic choice', async () => {
+  const state = structuredClone(initialState);
+  state.activeProfileId = 'big-explorer';
+  state.profiles[1]!.learningPath = 'explorers';
+  state.profiles[1]!.lastTopic = 'english';
+  await render(<Harness startingState={state} initialTopic="math" />);
+  expect(mockLearning.state.profiles[1]!.lastTopic).toBe('math');
+  expect(screen.getByRole('button', { name: /Level \d+: Patterns/ })).toBeTruthy();
+  await press('Words & wonders');
+  expect(mockLearning.state.profiles[1]!.lastTopic).toBe('english');
+  expect(screen.queryByRole('button', { name: /Level \d+: Patterns/ })).toBeNull();
 });
