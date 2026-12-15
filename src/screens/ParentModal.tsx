@@ -12,6 +12,7 @@ import { colors, fonts } from '../ui/theme';
 import { ProfileSettings } from './ProfileSettings';
 import { FamilyRewardSettings } from './FamilyRewards';
 import { ParentFeedbackNotes, ParentLessonPlan, WeeklyLearningSummary } from './ParentLearning';
+import { ParentEnglishCourse } from './ParentEnglishCourse';
 
 export async function hashPin(pin: string, salt: string) { return Crypto.digestStringAsync(Crypto.CryptoDigestAlgorithm.SHA256, `${salt}:${pin}`); }
 export function ParentModal({ onClose }: { onClose: () => void }) {
@@ -100,6 +101,7 @@ export function ParentModal({ onClose }: { onClose: () => void }) {
         {recordings.length === 0 ? <Label style={s.small}>No recordings yet. Listening and repeating work without recording.</Label> : recordings.map(r => <View key={r.id} style={s.recording}><View style={{ flex: 1 }}><Label style={{ fontFamily: fonts.bold }}>{words.find(w => w.id === r.wordId)?.word ?? 'Word practice'}</Label><Label style={s.small}>{new Date(r.createdAt).toLocaleDateString()}</Label></View>{confirm === r.id ? <View style={{ gap: 6 }}><Label style={s.small}>Delete this recording?</Label><View style={{ flexDirection: 'row', gap: 8 }}><Button secondary onPress={() => void remove(r.id, r.uri)}>Delete</Button><Button secondary onPress={() => setConfirm(null)}>Keep</Button></View></View> : <><IconButton name="play" label={`Play recording of ${words.find(w => w.id === r.wordId)?.word ?? 'word'}`} onPress={() => void recordingUrl(r.uri).then(playUri).catch(() => setError('This recording could not be played.'))} /><IconButton name="trash" label="Delete recording" onPress={() => setConfirm(r.id)} /></>}</View>)}
         <FamilyRewardSettings profileId={profile.id} />
         <WeeklyLearningSummary profileId={profile.id} />
+        <ParentEnglishCourse profileId={profile.id} />
         <ParentLessonPlan profileId={profile.id} />
         <ParentFeedbackNotes profileId={profile.id} />
         </>}

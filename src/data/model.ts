@@ -1,9 +1,10 @@
 import { curriculumLessons, knownLessonIds, learningPaths, type AgeBand } from './curriculum';
 import { pathTopics, topicsForPath, type PathTopic } from './pathPlacement';
+import { validEnglishCourse, type EnglishCourseSelection } from './englishCourse';
 import { isMasteryActivity, masteryActivityId, masteryMinimumAge, masteryPassed, masteryPassScore, masteryScore } from './mastery';
 export const guideIds = ['pip', 'chase', 'princess', 'doraemon', 'kpop', 'labrador'] as const;
 export type GuideId = typeof guideIds[number];
-export type Profile = { id: string; name: string; age: number; avatar: 'bunny' | 'fox'; guideId: GuideId; learningPath?: AgeBand; lastTopic?: PathTopic };
+export type Profile = { id: string; name: string; age: number; avatar: 'bunny' | 'fox'; guideId: GuideId; learningPath?: AgeBand; lastTopic?: PathTopic; englishCourse?: EnglishCourseSelection };
 export const maxProfiles = 6;
 function validDate(value: unknown): value is string { return typeof value === 'string' && Number.isFinite(Date.parse(value)); }
 export const rewardIdeas = [
@@ -35,12 +36,13 @@ export const initialState: AppState = {
   settings: { sound: true, reducedMotion: false, recordingConsent: {}, pinHash: null, pinSalt: null, failedAttempts: 0, lockedUntil: 0 },
 };
 export function validProfile(profile: Profile) {
-  return !!profile && typeof profile.id === 'string' && /^[a-zA-Z0-9-]{1,64}$/.test(profile.id) && typeof profile.name === 'string' && profile.name === profile.name.trim() && profile.name.length >= 1 && profile.name.length <= 24 && !/[\u0000-\u001f\u007f]/.test(profile.name) && Number.isInteger(profile.age) && profile.age >= 2 && profile.age <= 9 && ['bunny', 'fox'].includes(profile.avatar) && guideIds.includes(profile.guideId) && (profile.learningPath === undefined || learningPaths.some(p => p.id === profile.learningPath)) && (profile.lastTopic === undefined || pathTopics.includes(profile.lastTopic));
+  return !!profile && typeof profile.id === 'string' && /^[a-zA-Z0-9-]{1,64}$/.test(profile.id) && typeof profile.name === 'string' && profile.name === profile.name.trim() && profile.name.length >= 1 && profile.name.length <= 24 && !/[\u0000-\u001f\u007f]/.test(profile.name) && Number.isInteger(profile.age) && profile.age >= 2 && profile.age <= 9 && ['bunny', 'fox'].includes(profile.avatar) && guideIds.includes(profile.guideId) && (profile.learningPath === undefined || learningPaths.some(p => p.id === profile.learningPath)) && (profile.lastTopic === undefined || pathTopics.includes(profile.lastTopic)) && (profile.englishCourse === undefined || validEnglishCourse(profile.englishCourse));
 }
 export type Action =
   | { type: 'select-profile'; id: string }
   | { type: 'select-learning-path'; profileId: string; path: AgeBand }
   | { type: 'select-learning-topic'; profileId: string; topic: PathTopic }
+  | { type: 'set-english-course'; profileId: string; selection: EnglishCourseSelection | null }
   | { type: 'add-profile'; profile: Profile }
   | { type: 'edit-profile'; profileId: string; patch: Pick<Profile, 'name' | 'age' | 'avatar'> }
   | { type: 'delete-profile'; profileId: string }
@@ -65,6 +67,11 @@ export function reducer(state: AppState, action: Action): AppState {
       const profile = state.profiles.find(p => p.id === action.profileId);
       if (state.activeProfileId !== action.profileId || !profile?.learningPath || !topicsForPath(curriculumLessons, profile.learningPath, profile.age).includes(action.topic) || profile.lastTopic === action.topic) return state;
       return { ...state, profiles: state.profiles.map(p => p.id === profile.id ? { ...p, lastTopic: action.topic } : p) };
+    }
+    case 'set-english-course': {
+      if (!state.profiles.some(p => p.id === action.profileId) || (action.selection !== null && !validEnglishCourse(action.selection))) return state;
+      const selection = action.selection === null ? undefined : { choices: action.selection.choices.map(choice => ({ ...choice })) };
+      return { ...state, profiles: state.profiles.map(p => p.id === action.profileId ? { ...p, englishCourse: selection } : p) };
     }
     case 'add-profile': return state.profiles.length >= maxProfiles || !validProfile(action.profile) || state.profiles.some(p => p.id === action.profile.id) ? state : { ...state, profiles: [...state.profiles, action.profile], activeProfileId: state.activeProfileId || action.profile.id };
     case 'edit-profile': {

@@ -101,3 +101,47 @@ test('first-use English waits for explicit path confirmation and never awards pr
   expect(screen.getByText('Question 1 of 5')).toBeOnTheScreen();
   expect(mockLearning.state.completions).toHaveLength(0);
 });
+
+test('parent course entry skips earlier chapters, works without an age path and opens real sentence practice', async () => {
+  const state = fixture();
+  delete state.profiles[1]!.learningPath;
+  state.profiles[1]!.guideId = 'doraemon';
+  state.profiles[1]!.englishCourse = { choices: [{ goalId: 'sentences', startChapterId: 'build-and-repair' }] };
+  await render(<Harness state={state} />);
+  expect(screen.getByText('Your English course')).toBeOnTheScreen();
+  expect(screen.getByText('Extra lessons from your grown-up')).toBeOnTheScreen();
+  expect(screen.queryByRole('button', { name: 'Open chapter: Word jobs' })).not.toBeOnTheScreen();
+  expect(screen.queryByText('A path for every little mind')).not.toBeOnTheScreen();
+  await press('Open my English course');
+  await press('Try lesson: Sentence builders');
+  expect(screen.getByText('Build a sentence about a dog running.')).toBeOnTheScreen();
+  await press('Close activity');
+  await tab('Words & wonders');
+  expect(screen.getByText('Your English course')).toBeOnTheScreen();
+  await press('Open chapter: Connect ideas');
+  expect(screen.getByText('Follow your guide')).toBeOnTheScreen();
+  await press('Explore because');
+  expect(mockAudio.playCue).toHaveBeenLastCalledWith('teacher-two:reason', 'doraemon');
+  await press('Close dialog');
+  await press('Other reading & grammar practice');
+  expect(screen.getByRole('button', { name: 'Open Level 1' })).toBeOnTheScreen();
+  expect(screen.queryByRole('button', { name: 'Open Level 2' })).not.toBeOnTheScreen();
+  expect(mockLearning.state.completions).toHaveLength(0);
+});
+
+test('restored parent courses replace the chapter list independently on learner switch', async () => {
+  const state = fixture();
+  state.profiles[0]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'beginning-sounds' }] };
+  state.profiles[1]!.englishCourse = { choices: [{ goalId: 'conversation', startChapterId: 'explain-stories' }] };
+  await render(<Harness state={restoreState(JSON.parse(JSON.stringify(state)))} />);
+  expect(screen.getByRole('button', { name: 'Open chapter: Explain stories' })).toBeOnTheScreen();
+  expect(screen.queryByRole('button', { name: 'Open chapter: Everyday conversations' })).not.toBeOnTheScreen();
+  await switchTo('Little Explorer');
+  expect(screen.getByRole('button', { name: 'Open chapter: Beginning sounds' })).toBeOnTheScreen();
+  expect(screen.queryByRole('button', { name: 'Open chapter: Explain stories' })).not.toBeOnTheScreen();
+  expect(screen.queryByRole('button', { name: 'Other reading & grammar practice' })).not.toBeOnTheScreen();
+  await switchTo('Big Explorer');
+  await press('Open my English course');
+  expect(screen.getByText('Find the clue')).toBeOnTheScreen();
+  expect(mockLearning.state.completions).toHaveLength(0);
+});

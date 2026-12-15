@@ -1,0 +1,58 @@
+import React, { forwardRef, useEffect, useImperativeHandle, useState } from 'react';
+import { View } from 'react-native';
+import { activities } from '../data/content';
+import { chaptersForEnglishCourse } from '../data/englishCourse';
+import { masteryMinimumAge } from '../data/mastery';
+import { useLearning } from '../state/AppProvider';
+import { useLessonAudio } from '../services/AudioProvider';
+import { LevelOneTeacher } from '../ui/LevelOneTeacher';
+import { LevelTwoTeacher } from '../ui/LevelTwoTeacher';
+import { LevelThreeTeacher } from '../ui/LevelThreeTeacher';
+import { ModalShell } from '../ui/ModalShell';
+import { Button, Heading, Label, Tag } from '../ui/Primitives';
+import { colors } from '../ui/theme';
+import { MasteryLevels } from './MasteryLevels';
+
+export type EnglishCourseHandle = { openStart: () => void };
+export const EnglishCourseShelf = forwardRef<EnglishCourseHandle, { openActivity: (id: string) => void }>(function EnglishCourseShelf({ openActivity }, ref) {
+  const { state } = useLearning();
+  const audio = useLessonAudio();
+  const profile = state.profiles.find(item => item.id === state.activeProfileId);
+  const chapters = profile?.englishCourse ? chaptersForEnglishCourse(profile.englishCourse) : [];
+  const [selected, setSelected] = useState<string | null>(null);
+  const [showGrammar, setShowGrammar] = useState(false);
+  useEffect(() => { setSelected(null); setShowGrammar(false); }, [profile?.id, profile?.englishCourse]);
+  const keyFor = (chapter: typeof chapters[number]) => chapter.goalId + ':' + chapter.id;
+  const chapter = chapters.find(item => keyFor(item) === selected);
+  const openChapter = (key: string) => { audio.stop(); setSelected(key); };
+  useImperativeHandle(ref, () => ({ openStart() { if (chapters[0]) openChapter(keyFor(chapters[0])); } }));
+  if (!profile || !chapters.length) return null;
+
+  return <View style={{ gap: 15 }}>
+    <Tag icon="book">CHOSEN WITH YOUR GROWN-UP</Tag>
+    <Heading style={{ fontSize: 25 }}>Your English course</Heading>
+    <Label style={{ lineHeight: 22 }}>Your grown-up chose where to begin. Try a chapter, make an idea your own, and return whenever you like.</Label>
+    {chapters.map(item => <View key={keyFor(item)} style={{ backgroundColor: colors.blue, padding: 18, borderRadius: 18, gap: 9 }}>
+      <Label style={{ fontSize: 12 }}>{item.goalTitle}</Label>
+      <Heading style={{ fontSize: 21 }}>{item.title}</Heading>
+      <Label style={{ lineHeight: 22 }}>{item.objective}</Label>
+      <Button secondary onPress={() => openChapter(keyFor(item))}>{`Open chapter: ${item.title}`}</Button>
+    </View>)}
+    {profile.age >= masteryMinimumAge && <>
+      <Button secondary onPress={() => setShowGrammar(!showGrammar)}>{showGrammar ? 'Hide other grammar practice' : 'Other reading & grammar practice'}</Button>
+      {showGrammar && <MasteryLevels key={profile.id} openActivity={openActivity} />}
+    </>}
+    {chapter && <ModalShell visible onClose={() => setSelected(null)} title={chapter.title} subtitle={chapter.goalTitle}>
+      <Label style={{ lineHeight: 23 }}>{chapter.objective}</Label>
+      <Label style={{ lineHeight: 23 }}>{chapter.example}</Label>
+      {chapter.teacherLevel === 1 ? <LevelOneTeacher guideId={profile.guideId} reducedMotion={state.settings.reducedMotion} />
+        : chapter.teacherLevel === 2 ? <LevelTwoTeacher guideId={profile.guideId} reducedMotion={state.settings.reducedMotion} />
+        : chapter.teacherLevel === 3 ? <LevelThreeTeacher guideId={profile.guideId} /> : null}
+      {chapter.lessonIds.map(id => {
+        const activity = activities.find(item => item.id === id);
+        return activity && <Button key={id} secondary onPress={() => { setSelected(null); openActivity(id); }}>{`Try lesson: ${activity.title}`}</Button>;
+      })}
+      <Label style={{ lineHeight: 22 }}>Explore the examples together. Your grown-up can help you try the idea with new words.</Label>
+    </ModalShell>}
+  </View>;
+});
