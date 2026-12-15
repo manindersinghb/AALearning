@@ -18,9 +18,7 @@ import { PicnicTutor } from './PicnicTutor';
 import { tutorStory, tutorStoryActivityId } from '../data/tutorStory';
 import { isMasteryActivity } from '../data/mastery';
 import { FamilyRewardCard } from './FamilyRewards';
-
-
-
+import { PlannedLearningShelf } from './ParentLearning';
 import { PathFlow, type PathFlowHandle } from './PathFlow';
 import { learningPaths } from '../data/curriculum';
 import { ActivityModal, Activity } from './activities/ActivityModal';
@@ -89,6 +87,7 @@ export default function LearningApp() {
                 </View>
                 <Button icon="play" onPress={() => { narrator.stop(); setPicnicOpen(true); }}>Try a guided lesson</Button>
               </View>
+              <PlannedLearningShelf key={profile.id} openActivity={openActivity} />
               <View onLayout={event => { pathY.current = event.nativeEvent.layout.y; }}><PathFlow ref={pathFlow} key={profile.id} openActivity={openActivity} mobile={mobile} /></View><View style={{ gap: 17 }}><View style={s.sectionHeading}><Heading style={{ fontSize: mobile ? 23 : 25 }}>What shall we discover?</Heading>{!mobile && <Label style={{ fontSize: 12, color: colors.muted }}>A little something for every curious mind</Label>}</View><View style={s.cardRow}>
                 <DiscoveryCard subject="english" title="Words & wonders" subtitle="Little words. A whole new world." badge="SPEAK · LISTEN · DISCOVER" color={colors.blue} ink={colors.blueInk} onPress={() => changeTab('english')} width={mobile ? '100%' : '31%'} />
                 <DiscoveryCard subject="math" title="Little number world" subtitle="Count, match, and make it click." badge="COUNT · PLAY · GROW" color={colors.mint} ink={colors.green} onPress={() => changeTab('math')} width={mobile ? '100%' : '31%'} />

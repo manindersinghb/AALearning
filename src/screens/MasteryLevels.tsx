@@ -41,7 +41,7 @@ export function MasteryLevels({ openActivity }: { openActivity: (id: string) => 
   }
   return <View style={{ padding: 22, borderRadius: 23, backgroundColor: colors.lavender, gap: 13 }}>
     <Tag>READING & GRAMMAR</Tag>
-    <Heading style={{ fontSize: 24 }}>My learning levels</Heading>
+    <Heading style={{ fontSize: 24 }}>Reading & grammar practice</Heading>
     <Label style={{ lineHeight: 22 }}>Try a lesson, then do a little check. Four of five answers unlock the next level. Take your time and try again whenever you like.</Label>
     {masteryLevels.map((item, index) => {
       const number = index + 1;

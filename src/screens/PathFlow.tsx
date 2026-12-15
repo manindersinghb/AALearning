@@ -6,6 +6,7 @@ import { progressFor } from '../data/model';
 import { useLearning } from '../state/AppProvider';
 import { Button, Heading, Label, Tag } from '../ui/Primitives';
 import { colors } from '../ui/theme';
+import { MasteryLevels } from './MasteryLevels';
 
 const topicLabels = { english: 'Words & wonders', math: 'Patterns & growth', stories: 'Quiet little mysteries' };
 export type PathFlowHandle = { explore: () => void };
@@ -76,6 +77,7 @@ export const PathFlow = forwardRef<PathFlowHandle, Props>(function PathFlow({ op
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{topics.map(item =>
         <Button key={item} secondary={topic !== item} onPress={() => chooseTopic(item)}>{topicLabels[item]}</Button>
       )}</View>
+      {topic === 'english' && <MasteryLevels key={profile.id} openActivity={openActivity} />}
       {topic && lessons.length > 0 && <View style={{ gap: 9 }}>
         <Heading style={{ fontSize: 21 }}>My learning levels</Heading>
         <Label>{topicLabels[topic]}</Label>

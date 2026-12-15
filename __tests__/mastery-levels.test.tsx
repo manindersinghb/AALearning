@@ -97,7 +97,7 @@ test('learner changes reset the check and keep unlocks and parent summaries sepa
   expect(mockLearning.state.completions.filter(c => c.profileId === 'second-reader')).toHaveLength(1);
 
   await act(() => mockLearning.dispatch({ type: 'select-profile', id: 'little-explorer' }));
-  expect(screen.queryByText('My learning levels')).not.toBeOnTheScreen();
+  expect(screen.queryByText('Reading & grammar practice')).not.toBeOnTheScreen();
   expect(screen.queryByText(/Reading and grammar:/)).not.toBeOnTheScreen();
 
   await act(() => mockLearning.dispatch({ type: 'select-profile', id: 'big-explorer' }));

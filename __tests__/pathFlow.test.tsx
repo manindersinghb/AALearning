@@ -7,6 +7,7 @@ import { PathFlow } from '../src/screens/PathFlow';
 
 let mockLearning: { state: AppState; dispatch: (action: Action) => void };
 jest.mock('../src/state/AppProvider', () => ({ useLearning: () => mockLearning }));
+jest.mock('../src/services/AudioProvider', () => ({ useLessonAudio: () => ({ stop: jest.fn(), playCue: jest.fn(), isPlaying: false, isPaused: false, error: null }) }));
 jest.mock('react-native-reanimated', () => require('./support/reanimatedMock'));
 const onOpen = jest.fn();
 function Harness({ startingState, initialTopic }: { startingState?: AppState; initialTopic?: PathTopic } = {}) {
