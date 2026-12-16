@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import re
 import tempfile
+from reading_catalog import reading_catalog
 
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "assets/audio/guide-bank"
@@ -276,6 +277,8 @@ def catalogs():
     for choice in third["choices"]:
         add(common, choice["cue"], choice["feedback"])
     for cue, line in workshop_catalog(read_json(ROOT / "src/data/sentenceWorkshop.json")).items():
+        add(common, cue, line)
+    for cue, line in reading_catalog(read_json(ROOT / "src/data/readingPilot.json")).items():
         add(common, cue, line)
     full = {}
     for guide in GUIDES:

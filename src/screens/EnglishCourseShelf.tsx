@@ -15,6 +15,8 @@ import { MasteryLevels } from './MasteryLevels';
 import { workshopById } from '../data/sentenceWorkshop';
 import { SentenceWorkshop } from './SentenceWorkshop';
 import { LearningCheckHeading } from '../ui/LearningCheckHeading';
+import { ReadingPilot } from './ReadingPilot';
+import { readingPilot, type ReadingKind } from '../data/readingPilot';
 
 export type EnglishCourseHandle = { openStart: () => void };
 export const EnglishCourseShelf = forwardRef<EnglishCourseHandle, { openActivity: (id: string) => void }>(function EnglishCourseShelf({ openActivity }, ref) {
@@ -25,12 +27,13 @@ export const EnglishCourseShelf = forwardRef<EnglishCourseHandle, { openActivity
   const [selected, setSelected] = useState<string | null>(null);
   const [showGrammar, setShowGrammar] = useState(false);
   const [workshopId, setWorkshopId] = useState<string | null>(null);
+  const [readingKind, setReadingKind] = useState<ReadingKind | null>(null);
   const [returningToChoices, setReturningToChoices] = useState(false);
-  useEffect(() => { setSelected(null); setShowGrammar(false); setWorkshopId(null); setReturningToChoices(false); }, [profile?.id, profile?.englishCourse]);
+  useEffect(() => { setSelected(null); setShowGrammar(false); setWorkshopId(null); setReadingKind(null); setReturningToChoices(false); }, [profile?.id, profile?.englishCourse]);
   const keyFor = (chapter: typeof chapters[number]) => chapter.goalId + ':' + chapter.id;
   const chapter = chapters.find(item => keyFor(item) === selected);
   const workshop = workshopId ? workshopById(workshopId) : undefined;
-  const openChapter = (key: string) => { audio.stop(); setWorkshopId(null); setReturningToChoices(false); setSelected(key); };
+  const openChapter = (key: string) => { audio.stop(); setWorkshopId(null); setReadingKind(null); setReturningToChoices(false); setSelected(key); };
   useImperativeHandle(ref, () => ({ openStart() { if (chapters[0]) openChapter(keyFor(chapters[0])); } }));
   if (!profile || !chapters.length) return null;
 
@@ -49,9 +52,16 @@ export const EnglishCourseShelf = forwardRef<EnglishCourseHandle, { openActivity
       {showGrammar && <MasteryLevels key={profile.id} openActivity={openActivity} />}
     </>}
     {chapter && <ModalShell visible onClose={() => setSelected(null)} title={chapter.title} subtitle={chapter.goalTitle}>
-      {workshop ? <SentenceWorkshop key={`${profile.id}:${profile.guideId}:${workshop.id}:${profile.englishCourse?.workshopMode}`} lesson={workshop} guideId={profile.guideId} mode={profile.englishCourse?.workshopMode ?? 'supported'} onBack={() => { setReturningToChoices(true); setWorkshopId(null); }} /> : <>
+      {readingKind ? <ReadingPilot key={`${profile.id}:${profile.guideId}:${readingKind}`} kind={readingKind} guideId={profile.guideId} onBack={() => { setReturningToChoices(true); setReadingKind(null); }} /> : workshop ? <SentenceWorkshop key={`${profile.id}:${profile.guideId}:${workshop.id}:${profile.englishCourse?.workshopMode}`} lesson={workshop} guideId={profile.guideId} mode={profile.englishCourse?.workshopMode ?? 'supported'} onBack={() => { setReturningToChoices(true); setWorkshopId(null); }} /> : <>
       <Label style={{ lineHeight: 23 }}>{chapter.objective}</Label>
       <Label style={{ lineHeight: 23 }}>{chapter.example}</Label>
+      {chapter.readingLessonId && <View style={{ gap: 10 }}>
+        <LearningCheckHeading announcement="Choose reading practice" autoFocus={returningToChoices}>
+          <Heading style={{ fontSize: 21 }}>Reading together</Heading>
+          <Label>Explore letters, build words and read with your grown-up.</Label>
+        </LearningCheckHeading>
+        <Button onPress={() => { audio.stop(); setReadingKind(chapter.readingLessonId!); }}>{`Start reading: ${(chapter.readingLessonId === 'sound-links' ? readingPilot.sounds : chapter.readingLessonId === 'blend-and-build' ? readingPilot.builder : readingPilot.texts).title}`}</Button>
+      </View>}
       {!!chapter.workshopLessonIds?.length && <View style={{ gap: 10 }}>
         <LearningCheckHeading announcement="Choose a Sentence Workshop" autoFocus={returningToChoices}>
         <Heading style={{ fontSize: 21 }}>Sentence Workshop</Heading>

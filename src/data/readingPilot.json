@@ -1,0 +1,125 @@
+{
+  "graphemes": [
+    { "letter": "m", "capital": "M", "referenceCue": "reading:word:mat" },
+    { "letter": "a", "capital": "A", "referenceCue": "reading:word:am" },
+    { "letter": "s", "capital": "S", "referenceCue": "reading:word:sat" },
+    { "letter": "t", "capital": "T", "referenceCue": "reading:word:at" },
+    { "letter": "p", "capital": "P", "referenceCue": "reading:word:pat" },
+    { "letter": "i", "capital": "I", "referenceCue": "reading:word:pin" },
+    { "letter": "n", "capital": "N", "referenceCue": "reading:word:pan" }
+  ],
+  "lines": {
+    "reading:word:am": "Am.",
+    "reading:word:at": "At.",
+    "reading:word:mat": "Mat.",
+    "reading:word:sat": "Sat.",
+    "reading:word:pat": "Pat.",
+    "reading:word:pan": "Pan.",
+    "reading:word:pin": "Pin.",
+    "reading:word:tin": "Tin.",
+    "reading:sounds:intro": "These clips say whole words, not separate sounds. A grown-up can model the sound you are finding. Listen, look at the letters, and choose together.",
+    "reading:sounds:mat:prompt": "Hear the whole word mat. Which letter shows its first sound? Ask a grown-up to model that sound.",
+    "reading:sounds:mat:hint": "Close your lips and let the first sound keep going. A grown-up can model it without adding a vowel.",
+    "reading:sounds:mat:correct": "This letter shows the first sound in mat. Blend the whole word together with your grown-up.",
+    "reading:sounds:am:prompt": "Hear the whole word am. Which letter shows its first sound? Ask a grown-up to model that sound.",
+    "reading:sounds:am:hint": "Listen before your lips close at the end. A grown-up can model the open first sound in am.",
+    "reading:sounds:am:correct": "This letter shows the first sound in am. Its sound here is different from its letter name.",
+    "reading:sounds:sat:prompt": "Hear the whole word sat. Which letter shows its first sound? Ask a grown-up to model that sound.",
+    "reading:sounds:sat:hint": "Listen before the middle sound. A grown-up can let the first sound hiss gently, without adding a vowel.",
+    "reading:sounds:sat:correct": "This letter shows the first sound in sat. Keep the first sound connected as you blend the word together.",
+    "reading:sounds:at:prompt": "Hear the whole word at. Which letter shows its last sound? Ask a grown-up to model that sound.",
+    "reading:sounds:at:hint": "Listen at the end. A grown-up can model the final quick sound once, without adding a vowel.",
+    "reading:sounds:at:correct": "This letter shows the last sound in at. It is a quick sound, so your grown-up will not stretch it.",
+    "reading:builder:intro": "Hear each whole word. With a grown-up, separate its sounds, choose letters in order, then blend them back together. This is spelling practice.",
+    "reading:builder:am:hint": "This word has two sounds. A grown-up can stretch the first sound, then help you hear the sound made with closed lips at the end.",
+    "reading:builder:am:correct": "You built am with two letters. Point to each letter as a grown-up helps you blend the word.",
+    "reading:builder:at:hint": "Compare this word with am. The first sound stays the same. Listen for the quick new sound at the end.",
+    "reading:builder:at:correct": "You built at. Changing the last letter of am changed the ending sound and made a different word.",
+    "reading:builder:mat:hint": "Keep the two letters from at. Add a letter before them for the sound made with closed lips.",
+    "reading:builder:mat:correct": "You built mat. There are three sounds and three letters. Blend them together with your grown-up.",
+    "reading:builder:sat:hint": "Keep the last two letters from mat. Change the first letter to match the gentle hissing sound at the start of sat.",
+    "reading:builder:sat:correct": "You built sat. Only the first sound changed from mat. Point to the letter that changed.",
+    "reading:builder:pat:hint": "Keep the last two letters from sat. Listen for a new quick sound made by opening your lips at the start of pat.",
+    "reading:builder:pat:correct": "You built pat. The first letter changed again, while the middle and last letters stayed the same.",
+    "reading:builder:pan:hint": "Compare pan with pat. Keep the first two letters. A grown-up can help you hear the new sound at the end.",
+    "reading:builder:pan:correct": "You built pan. Changing the last letter of pat changed its ending sound. Blend pan together.",
+    "reading:builder:pin:hint": "Compare pin with pan. Keep the first and last letters. Listen carefully for the new sound in the middle.",
+    "reading:builder:pin:correct": "You built pin. The middle letter changed from pan, so the vowel sound changed too.",
+    "reading:builder:tin:hint": "Compare tin with pin. Keep the middle and last letters. Listen for the quick new sound at the start.",
+    "reading:builder:tin:correct": "You built tin. The first letter changed from pin. Blend both words together with your grown-up and notice the difference.",
+    "reading:texts:intro": "Try the short directions with a grown-up. Read the print first if you can. Choose Hear these lines for a whole-text model whenever you want help. Then choose an answer about what happened.",
+    "reading:texts:sam-pam:reference": "Sit, Sam. Sam sat. Sit, Pam. Pam sat.",
+    "reading:texts:sam-pam:question": "Who sat first?",
+    "reading:texts:sam-pam:hint": "Go back to the beginning. Read the first direction and the sentence right after it with your grown-up.",
+    "reading:texts:sam-pam:sam": "Sam sat first. The first direction is for Sam, and the next sentence says Sam sat.",
+    "reading:texts:sam-pam:pam": "Pam sat later. Go back to the first two sentences to find who sat before Pam.",
+    "reading:texts:sam-tim:reference": "Sit, Sam. Sam sat. Sit, Tim. Tim sat.",
+    "reading:texts:sam-tim:question": "Who sat last?",
+    "reading:texts:sam-tim:hint": "Go to the end. Read the final direction and the sentence right after it with your grown-up.",
+    "reading:texts:sam-tim:sam": "Sam sat earlier. Look at the last sentence to find who sat after Sam.",
+    "reading:texts:sam-tim:tim": "Tim sat last. The final direction is for Tim, and the last sentence says Tim sat."
+  },
+  "sounds": {
+    "id": "reading-sound-links",
+    "title": "Link letters and sounds",
+    "objective": "Link four letters to first or last sounds in whole words with a grown-up's sound model.",
+    "introCue": "reading:sounds:intro",
+    "coachText": "Grown-up support: the clips say whole words. Model the first sounds of mat, am and sat, and the last sound of at. Here m represents /m/, a represents /æ/, s represents /s/ and t represents /t/. Keep continuous sounds connected and the final stop sound quick; do not add an extra vowel or use a letter name as its sound. Show m/M, a/A, s/S and t/T as two forms of the same letters. This activity asks for a letter choice; it does not assess the child's spoken sound.",
+    "letters": ["m", "a", "s", "t"],
+    "rounds": [
+      { "id": "first-in-mat", "word": "mat", "referenceCue": "reading:word:mat", "position": "first", "choices": ["s", "m", "t"], "answer": "m", "promptCue": "reading:sounds:mat:prompt", "hintCue": "reading:sounds:mat:hint", "correctCue": "reading:sounds:mat:correct" },
+      { "id": "first-in-am", "word": "am", "referenceCue": "reading:word:am", "position": "first", "choices": ["m", "t", "a"], "answer": "a", "promptCue": "reading:sounds:am:prompt", "hintCue": "reading:sounds:am:hint", "correctCue": "reading:sounds:am:correct" },
+      { "id": "first-in-sat", "word": "sat", "referenceCue": "reading:word:sat", "position": "first", "choices": ["s", "a", "t"], "answer": "s", "promptCue": "reading:sounds:sat:prompt", "hintCue": "reading:sounds:sat:hint", "correctCue": "reading:sounds:sat:correct" },
+      { "id": "last-in-at", "word": "at", "referenceCue": "reading:word:at", "position": "last", "choices": ["a", "t", "m"], "answer": "t", "promptCue": "reading:sounds:at:prompt", "hintCue": "reading:sounds:at:hint", "correctCue": "reading:sounds:at:correct" }
+    ]
+  },
+  "builder": {
+    "id": "reading-blend-and-build",
+    "title": "Blend and build words",
+    "objective": "Use letters to spell eight heard words, then blend each word with a grown-up.",
+    "introCue": "reading:builder:intro",
+    "coachText": "Grown-up support: first review m, a, s and t. Introduce p/P using the first sound of pat, i/I using the middle sound of pin, and n/N using the last sound of pan. Here p represents /p/, i represents /ɪ/ and n represents /n/. Model each sound yourself without an added vowel. Build the heard word from left to right, then model blending while pointing to its letters. Hearing a word before building it is spelling/encoding practice, not evidence that the child decoded print. Capital I here is a letter form, not the separately pronounced word I.",
+    "newLetters": ["p", "i", "n"],
+    "rounds": [
+      { "id": "build-am", "word": "am", "referenceCue": "reading:word:am", "tiles": ["m", "t", "a"], "hintCue": "reading:builder:am:hint", "correctCue": "reading:builder:am:correct" },
+      { "id": "build-at", "word": "at", "referenceCue": "reading:word:at", "tiles": ["t", "s", "a"], "hintCue": "reading:builder:at:hint", "correctCue": "reading:builder:at:correct" },
+      { "id": "build-mat", "word": "mat", "referenceCue": "reading:word:mat", "tiles": ["a", "s", "t", "m"], "hintCue": "reading:builder:mat:hint", "correctCue": "reading:builder:mat:correct" },
+      { "id": "build-sat", "word": "sat", "referenceCue": "reading:word:sat", "tiles": ["t", "m", "a", "s"], "hintCue": "reading:builder:sat:hint", "correctCue": "reading:builder:sat:correct" },
+      { "id": "build-pat", "word": "pat", "referenceCue": "reading:word:pat", "tiles": ["p", "m", "t", "a"], "hintCue": "reading:builder:pat:hint", "correctCue": "reading:builder:pat:correct" },
+      { "id": "build-pan", "word": "pan", "referenceCue": "reading:word:pan", "tiles": ["n", "p", "t", "a"], "hintCue": "reading:builder:pan:hint", "correctCue": "reading:builder:pan:correct" },
+      { "id": "build-pin", "word": "pin", "referenceCue": "reading:word:pin", "tiles": ["i", "n", "a", "p"], "hintCue": "reading:builder:pin:hint", "correctCue": "reading:builder:pin:correct" },
+      { "id": "build-tin", "word": "tin", "referenceCue": "reading:word:tin", "tiles": ["s", "n", "t", "i"], "hintCue": "reading:builder:tin:hint", "correctCue": "reading:builder:tin:correct" }
+    ]
+  },
+  "texts": {
+    "id": "reading-short-text",
+    "title": "Read short directions",
+    "objective": "Try two short print-first texts using the introduced letters, then discuss the order of events.",
+    "introCue": "reading:texts:intro",
+    "coachText": "Grown-up support: review all seven letter/sound links. Connect capital S, P and T to their lowercase forms in Sit, Sam, Pam and Tim. Names begin with capitals; commas separate a direction from a name and periods end these sentences. Introduce the names aloud before reading. Try the print before playing Hear these lines; use the whole-text reference whenever helpful. Directions, questions and feedback are narrated support outside the controlled child text. A correct choice does not show independent reading, and listening to a reference does not measure decoding. Ask the child to point to the print that helped them decide.",
+    "passages": [
+      {
+        "id": "sam-pam",
+        "text": "Sit, Sam. Sam sat. Sit, Pam. Pam sat.",
+        "referenceCue": "reading:texts:sam-pam:reference",
+        "questionCue": "reading:texts:sam-pam:question",
+        "hintCue": "reading:texts:sam-pam:hint",
+        "choices": [
+          { "id": "sam", "text": "Sam", "correct": true, "feedbackCue": "reading:texts:sam-pam:sam" },
+          { "id": "pam", "text": "Pam", "correct": false, "feedbackCue": "reading:texts:sam-pam:pam" }
+        ]
+      },
+      {
+        "id": "sam-tim",
+        "text": "Sit, Sam. Sam sat. Sit, Tim. Tim sat.",
+        "referenceCue": "reading:texts:sam-tim:reference",
+        "questionCue": "reading:texts:sam-tim:question",
+        "hintCue": "reading:texts:sam-tim:hint",
+        "choices": [
+          { "id": "sam", "text": "Sam", "correct": false, "feedbackCue": "reading:texts:sam-tim:sam" },
+          { "id": "tim", "text": "Tim", "correct": true, "feedbackCue": "reading:texts:sam-tim:tim" }
+        ]
+      }
+    ]
+  }
+}

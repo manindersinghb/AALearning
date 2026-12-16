@@ -1,3 +1,4 @@
+import type { ReadingKind } from './readingPilot';
 export type EnglishGoalId = 'sounds' | 'sentences' | 'conversation';
 export type WorkshopMode = 'supported' | 'challenge';
 export type EnglishCourseSelection = {
@@ -12,6 +13,7 @@ export type EnglishChapter = {
   lessonIds: string[];
   teacherLevel?: 1 | 2 | 3;
   workshopLessonIds?: string[];
+  readingLessonId?: ReadingKind;
 };
 export type EnglishGoal = {
   id: EnglishGoalId;
@@ -25,20 +27,37 @@ export type EnglishCourseChapter = EnglishChapter & {
 };
 
 // Chapters connect reviewed lessons, recorded teachers and the authored workshop.
-// The systematic sound/spelling sequence remains separate curriculum work.
+// The first reading unit is included; further sound/spelling patterns remain.
 // Choosing or opening chapters does not award mastery.
 export const englishGoals: EnglishGoal[] = [
   {
     id: 'sounds',
     title: 'Sounds & word patterns',
-    description: 'Explore beginning sounds and written words with silent letters.',
+    description: 'Explore first sound and letter links, build short words, read first lines and notice silent letters.',
     chapters: [
       {
         id: 'beginning-sounds',
-        title: 'Beginning sounds',
-        objective: 'Listen for words that begin with the same sound.',
-        example: 'Moon and milk begin with the same sound.',
+        title: 'Sounds and letters',
+        objective: 'Link m, a, s and t to sounds in short words with a grown-up.',
+        example: 'Find m at the start of mat and t at the end of at.',
         lessonIds: ['english-first-sounds'],
+        readingLessonId: 'sound-links',
+      },
+      {
+        id: 'blend-and-build',
+        title: 'Blend and build words',
+        objective: 'Build short words with m, a, s, t, p, i and n, then read them together.',
+        example: 'Build pan with p, a and n, then build pin with p, i and n.',
+        lessonIds: [],
+        readingLessonId: 'blend-and-build',
+      },
+      {
+        id: 'short-text',
+        title: 'Read short lines',
+        objective: 'Read two tiny texts with m, a, s, t, p, i and n and talk about what happens.',
+        example: 'Sit, Sam. Sam sat.',
+        lessonIds: [],
+        readingLessonId: 'short-text',
       },
       {
         id: 'word-patterns',

@@ -4,6 +4,7 @@ import { fireEvent, render, screen } from '@testing-library/react-native';
 import LearningEntry from '../app/index';
 import { initialState, reducer, restoreState, type Action, type AppState } from '../src/data/model';
 import { masteryLevels } from '../src/data/mastery';
+import { readingPilot } from '../src/data/readingPilot';
 
 let mockLearning: { state: AppState; dispatch: React.Dispatch<Action>; loaded: true; saveStatus: 'saved'; error: null; retry: jest.Mock };
 const mockAudio = { play: jest.fn(), playUri: jest.fn(), playCue: jest.fn(), stop: jest.fn(), pause: jest.fn(), resume: jest.fn(), isPlaying: false, isPaused: false, error: null };
@@ -137,7 +138,7 @@ test('restored parent courses replace the chapter list independently on learner 
   expect(screen.getByRole('button', { name: 'Open chapter: Explain stories' })).toBeOnTheScreen();
   expect(screen.queryByRole('button', { name: 'Open chapter: Everyday conversations' })).not.toBeOnTheScreen();
   await switchTo('Little Explorer');
-  expect(screen.getByRole('button', { name: 'Open chapter: Beginning sounds' })).toBeOnTheScreen();
+  expect(screen.getByRole('button', { name: 'Open chapter: Sounds and letters' })).toBeOnTheScreen();
   expect(screen.queryByRole('button', { name: 'Open chapter: Explain stories' })).not.toBeOnTheScreen();
   expect(screen.queryByRole('button', { name: 'Other reading & grammar practice' })).not.toBeOnTheScreen();
   await switchTo('Big Explorer');
@@ -167,5 +168,31 @@ test('the real course entry reaches all workshop skills, honors parent challenge
   await press('Close dialog'); await switchTo('Little Explorer'); await switchTo('Big Explorer');
   await press('Open my English course'); await press('Start workshop: Who does what?');
   expect(screen.getByText('Your sentence goes here.')).toBeOnTheScreen();
+  expect(mockLearning.state.completions).toHaveLength(0);
+});
+
+test('the real course opens parent-selected reading chapters without age placement and keeps references separate from print-first text', async () => {
+  const state = fixture(); delete state.profiles[1]!.learningPath;
+  state.profiles[1]!.guideId = 'princess';
+  state.profiles[1]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'blend-and-build' }] };
+  state.profiles[0]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'beginning-sounds' }] };
+  await render(<Harness state={restoreState(JSON.parse(JSON.stringify(state)))} />);
+  expect(screen.queryByRole('button', { name: 'Open chapter: Sounds and letters' })).not.toBeOnTheScreen();
+  await press('Open my English course');
+  await press(`Start reading: ${readingPilot.builder.title}`);
+  const word = readingPilot.builder.rounds[0]!;
+  expect(screen.queryByText(`Target word: ${word.word}`)).not.toBeOnTheScreen();
+  await press('Hear whole word'); expect(mockAudio.playCue).toHaveBeenLastCalledWith(word.referenceCue, 'princess');
+  for (const letter of word.word) await press(`Add letter ${letter}`);
+  await press('Check my word'); expect(screen.getByText('Letters fit the example word')).toBeOnTheScreen();
+  await press('Back to chapter'); await press('Close dialog');
+  await press('Open chapter: Read short lines'); await press(`Start reading: ${readingPilot.texts.title}`);
+  expect(screen.getByText(readingPilot.texts.passages[0]!.text)).toBeOnTheScreen();
+  expect(screen.getByText('Passage reference and hints are still closed.')).toBeOnTheScreen();
+  await press('Close dialog'); await switchTo('Little Explorer');
+  await press('Open my English course'); await press(`Start reading: ${readingPilot.sounds.title}`);
+  expect(screen.getByText('Sound link 1 of 4')).toBeOnTheScreen();
+  expect(mockLearning.state.profiles[1]!.englishCourse?.choices[0]?.startChapterId).toBe('blend-and-build');
+  expect(mockLearning.state.profiles[0]!.englishCourse?.choices[0]?.startChapterId).toBe('beginning-sounds');
   expect(mockLearning.state.completions).toHaveLength(0);
 });
