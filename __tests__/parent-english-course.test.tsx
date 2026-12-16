@@ -138,3 +138,24 @@ test('pending or failed persistence disables a prepared course save without chan
   await press('Save English course');
   expect(courseFor('big-explorer')).toBeUndefined();
 });
+
+test('parents save and revisit the workshop starting style independently, and cancel keeps the saved style', async () => {
+  await start(); await chooseSentences();
+  expect(screen.getByRole('radio', { name: 'Support first' })).toBeChecked();
+  await fireEvent.press(screen.getByRole('radio', { name: 'Fresh challenge' }));
+  await press('Save English course');
+  await waitFor(() => expect(screen.getByTestId('save-status')).toHaveTextContent('saved'));
+  expect(courseFor('big-explorer')?.workshopMode).toBe('challenge');
+  expect(courseFor('little-explorer')).toBeUndefined();
+  await press('Edit English course');
+  expect(screen.getByRole('radio', { name: 'Fresh challenge' })).toBeChecked();
+  await fireEvent.press(screen.getByRole('radio', { name: 'Support first' }));
+  await press('Cancel course changes');
+  expect(courseFor('big-explorer')?.workshopMode).toBe('challenge');
+  await press('Pick Little'); await chooseSentences();
+  expect(screen.getByRole('radio', { name: 'Support first' })).toBeChecked();
+  await press('Save English course');
+  await waitFor(() => expect(screen.getByTestId('save-status')).toHaveTextContent('saved'));
+  expect(courseFor('little-explorer')?.workshopMode).toBeUndefined();
+  expect(courseFor('big-explorer')?.workshopMode).toBe('challenge');
+});

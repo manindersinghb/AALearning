@@ -70,7 +70,10 @@ export function reducer(state: AppState, action: Action): AppState {
     }
     case 'set-english-course': {
       if (!state.profiles.some(p => p.id === action.profileId) || (action.selection !== null && !validEnglishCourse(action.selection))) return state;
-      const selection = action.selection === null ? undefined : { choices: action.selection.choices.map(choice => ({ ...choice })) };
+      const selection = action.selection === null ? undefined : {
+        choices: action.selection.choices.map(choice => ({ ...choice })),
+        ...(action.selection.workshopMode ? { workshopMode: action.selection.workshopMode } : {}),
+      };
       return { ...state, profiles: state.profiles.map(p => p.id === action.profileId ? { ...p, englishCourse: selection } : p) };
     }
     case 'add-profile': return state.profiles.length >= maxProfiles || !validProfile(action.profile) || state.profiles.some(p => p.id === action.profile.id) ? state : { ...state, profiles: [...state.profiles, action.profile], activeProfileId: state.activeProfileId || action.profile.id };

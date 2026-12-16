@@ -1,0 +1,71 @@
+{
+  "lessons": [
+    {
+      "id": "who-does-what",
+      "title": "Who does what?",
+      "objective": "Build an idea with someone or something and an action that fits.",
+      "model": { "sentence": "The rabbit hops.", "narration": { "cue": "workshop:who-model", "text": "The rabbit hops. The rabbit tells who. Hops tells what it does. A capital letter starts the sentence. A period ends it." } },
+      "practice": {
+        "id": "dog-runs", "kind": "build",
+        "prompt": { "cue": "workshop:who-practice", "text": "A dog is running. Build a sentence that tells who and what it does. Choose the words and the end mark in order." },
+        "tiles": [{"id":"runs","text":"runs"},{"id":"period","text":"."},{"id":"the","text":"The"},{"id":"dog","text":"dog"},{"id":"run","text":"run"}],
+        "acceptedOrders": [["the","dog","runs","period"]],
+        "hint": { "cue": "workshop:who-practice-hint", "text": "Start with The dog. For one dog, use runs. Finish with a period. Leave the extra word out." },
+        "explanation": { "cue": "workshop:who-practice-fit", "text": "The dog runs. That tells us who and what it does. One dog runs; two dogs run." },
+        "followUp": { "prompt": { "cue": "workshop:who-follow", "text": "Which word tells what the dog does?" }, "choices": [
+          {"id":"dog","text":"dog","correct":false,"feedback":{"cue":"workshop:who-follow-hint","text":"Dog names the animal. Look for the word that tells its action."}},
+          {"id":"runs","text":"runs","correct":true,"feedback":{"cue":"workshop:who-follow-fit","text":"Runs tells the action. Try changing runs to jumps when you speak together."}}
+        ] }
+      },
+      "fresh": [
+        { "id": "cats-nap", "kind": "repair", "prompt": { "cue": "workshop:who-fresh-a", "text": "Two cats are resting. Build a sentence about them. Choose the action word that fits more than one cat." }, "tiles": [{"id":"nap","text":"nap"},{"id":"period","text":"."},{"id":"cats","text":"cats"},{"id":"two","text":"Two"},{"id":"naps","text":"naps"}], "acceptedOrders": [["two","cats","nap","period"]], "hint": { "cue": "workshop:who-fresh-a-hint", "text": "Two cats means more than one. We say two cats nap. Start with Two and finish with a period." }, "explanation": { "cue": "workshop:who-fresh-a-fit", "text": "Two cats nap. Nap fits more than one cat. You built a new sentence with a subject and an action." } },
+        { "id": "birds-sing", "kind": "repair", "prompt": { "cue": "workshop:who-fresh-b", "text": "Several birds are singing. Build a sentence about the birds. Leave the action word that does not fit." }, "tiles": [{"id":"period","text":"."},{"id":"sing","text":"sing"},{"id":"birds","text":"birds"},{"id":"the","text":"The"},{"id":"sings","text":"sings"}], "acceptedOrders": [["the","birds","sing","period"]], "hint": { "cue": "workshop:who-fresh-b-hint", "text": "Start with The birds. For more than one bird, use sing. Put the period last." }, "explanation": { "cue": "workshop:who-fresh-b-fit", "text": "The birds sing. Sing fits the birds. One bird sings; several birds sing." } }
+      ],
+      "conversation": { "cue": "workshop:who-conversation", "text": "Look around with your grown-up. Choose someone and say what they do. Then change the action to make a different sentence." }
+    },
+    {
+      "id": "useful-detail", "title": "Add a useful detail",
+      "objective": "Add a detail that answers where, when or how.",
+      "model": { "sentence": "The rabbit hops near the pond.", "narration": { "cue": "workshop:detail-model", "text": "The rabbit hops near the pond. Near the pond adds where. A useful detail helps someone picture your idea." } },
+      "practice": {
+        "id": "mia-reads", "kind": "expand",
+        "prompt": { "cue": "workshop:detail-practice", "text": "Mia reads. She is sitting under a tree. Add where she reads. Start with Mia." },
+        "tiles": [{"id":"tree","text":"tree"},{"id":"reads","text":"reads"},{"id":"mia","text":"Mia"},{"id":"under","text":"under"},{"id":"period","text":"."},{"id":"the","text":"the"},{"id":"above","text":"above"}],
+        "acceptedOrders": [["mia","reads","under","the","tree","period"]],
+        "hint": { "cue": "workshop:detail-practice-hint", "text": "Keep Mia reads together. Add under the tree to tell where. The period ends the whole idea." },
+        "explanation": { "cue": "workshop:detail-practice-fit", "text": "Mia reads under the tree. Under the tree tells where Mia reads. Above would change the place." },
+        "followUp": { "prompt": { "cue": "workshop:detail-follow", "text": "Which question does under the tree answer?" }, "choices": [
+          {"id":"when","text":"When does Mia read?","correct":false,"feedback":{"cue":"workshop:detail-follow-hint","text":"When asks about time. Under the tree names a place. Which question asks about a place?"}},
+          {"id":"where","text":"Where does Mia read?","correct":true,"feedback":{"cue":"workshop:detail-follow-fit","text":"Where asks about place. A detail can also tell when something happens or how it happens."}}
+        ] }
+      },
+      "fresh": [
+        { "id": "kite-floats", "kind": "expand", "prompt": { "cue": "workshop:detail-fresh-a", "text": "A kite moves softly through the air. Build a sentence telling how it floats. Use gently for the soft movement." }, "tiles": [{"id":"gently","text":"gently"},{"id":"kite","text":"kite"},{"id":"period","text":"."},{"id":"the","text":"The"},{"id":"floats","text":"floats"},{"id":"quickly","text":"quickly"}], "acceptedOrders": [["the","kite","floats","gently","period"],["the","kite","gently","floats","period"]], "hint": { "cue": "workshop:detail-fresh-a-hint", "text": "Begin with The kite. Gently tells how it floats. You can put gently just before or just after floats." }, "explanation": { "cue": "workshop:detail-fresh-a-fit", "text": "Gently adds how the kite floats. The kite floats gently and The kite gently floats both fit this idea." } },
+        { "id": "sam-paints", "kind": "expand", "prompt": { "cue": "workshop:detail-fresh-b", "text": "Sam finishes lunch and then paints. Build a sentence that tells when Sam paints. Start with Sam." }, "tiles": [{"id":"lunch","text":"lunch"},{"id":"after","text":"after"},{"id":"sam","text":"Sam"},{"id":"paints","text":"paints"},{"id":"period","text":"."},{"id":"before","text":"before"}], "acceptedOrders": [["sam","paints","after","lunch","period"]], "hint": { "cue": "workshop:detail-fresh-b-hint", "text": "Start with Sam paints. Lunch happens first, so add after lunch. Finish with a period." }, "explanation": { "cue": "workshop:detail-fresh-b-fit", "text": "Sam paints after lunch. After lunch answers when. Before lunch would tell a different order." } }
+      ],
+      "conversation": { "cue": "workshop:detail-conversation", "text": "Tell your grown-up something you did today. Add where, when or how. Ask which detail helped them picture it." }
+    },
+    {
+      "id": "ask-and-explain", "title": "Ask and explain",
+      "objective": "Ask a clear question and connect an idea to its reason with because.",
+      "model": { "sentence": "Why is the path wet? The path is wet because it rained.", "narration": { "cue": "workshop:ask-model", "text": "Why is the path wet? The path is wet because it rained. Why asks for a reason. Because connects the answer to its reason." } },
+      "practice": {
+        "id": "nia-going", "kind": "build",
+        "prompt": { "cue": "workshop:ask-practice", "text": "Ask a question to find out where Nia is going. Use a question mark at the end." },
+        "tiles": [{"id":"going","text":"going"},{"id":"where","text":"Where"},{"id":"question","text":"?"},{"id":"nia","text":"Nia"},{"id":"is","text":"is"},{"id":"why","text":"Why"}],
+        "acceptedOrders": [["where","is","nia","going","question"]],
+        "hint": { "cue": "workshop:ask-practice-hint", "text": "Where asks about a place. Start Where is, then add Nia going and a question mark." },
+        "explanation": { "cue": "workshop:ask-practice-fit", "text": "Where is Nia going? This question asks for a place. Why would ask for a reason." },
+        "followUp": { "prompt": { "cue": "workshop:ask-follow", "text": "Which answer tells where Nia is going?" }, "choices": [
+          {"id":"cold","text":"Because it is cold.","correct":false,"feedback":{"cue":"workshop:ask-follow-hint","text":"Because it is cold gives a reason. Your question asks for a place. Look for a destination."}},
+          {"id":"library","text":"To the library.","correct":true,"feedback":{"cue":"workshop:ask-follow-fit","text":"To the library answers where. Match your answer to what the question asks."}}
+        ] }
+      },
+      "fresh": [
+        { "id": "leo-coat", "kind": "build", "prompt": { "cue": "workshop:ask-fresh-a", "text": "Leo wore a coat. It was cold. Build one sentence that explains why Leo wore a coat. Use because." }, "tiles": [{"id":"because","text":"because"},{"id":"cold","text":"cold"},{"id":"leo","text":"Leo"},{"id":"a","text":"a"},{"id":"was","text":"was"},{"id":"coat","text":"coat"},{"id":"it","text":"it"},{"id":"period","text":"."},{"id":"wore","text":"wore"},{"id":"but","text":"but"}], "acceptedOrders": [["leo","wore","a","coat","because","it","was","cold","period"]], "hint": { "cue": "workshop:ask-fresh-a-hint", "text": "Start with Leo wore a coat. Use because, then it was cold. That part explains the reason." }, "explanation": { "cue": "workshop:ask-fresh-a-fit", "text": "Leo wore a coat because it was cold. Because connects wearing the coat to its reason." } },
+        { "id": "game-dark", "kind": "build", "prompt": { "cue": "workshop:ask-fresh-b", "text": "The game ended. It got dark. Build one sentence explaining why the game ended. Use because." }, "tiles": [{"id":"ended","text":"ended"},{"id":"dark","text":"dark"},{"id":"the","text":"The"},{"id":"because","text":"because"},{"id":"period","text":"."},{"id":"got","text":"got"},{"id":"game","text":"game"},{"id":"it","text":"it"},{"id":"and","text":"and"}], "acceptedOrders": [["the","game","ended","because","it","got","dark","period"]], "hint": { "cue": "workshop:ask-fresh-b-hint", "text": "Begin The game ended. Add because it got dark, then a period. Because introduces the reason." }, "explanation": { "cue": "workshop:ask-fresh-b-fit", "text": "The game ended because it got dark. You connected what happened with the reason it happened." } }
+      ],
+      "conversation": { "cue": "workshop:ask-conversation", "text": "Ask your grown-up a where question and a why question. Take turns answering. Try because when you explain a reason." }
+    }
+  ]
+}

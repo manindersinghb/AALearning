@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Pressable, View } from 'react-native';
-import { chaptersForEnglishCourse, englishGoals, validEnglishCourse, type EnglishCourseSelection, type EnglishGoalId } from '../data/englishCourse';
+import { chaptersForEnglishCourse, englishGoals, validEnglishCourse, type EnglishCourseSelection, type EnglishGoalId, type WorkshopMode } from '../data/englishCourse';
 import { useLearning } from '../state/AppProvider';
 import { Button, Heading, Label } from '../ui/Primitives';
 import { colors, fonts } from '../ui/theme';
@@ -15,11 +15,13 @@ function EnglishCourseEditor({ profileId }: { profileId: string }) {
   const [editing, setEditing] = useState(false);
   const [goals, setGoals] = useState<EnglishGoalId[]>([]);
   const [starts, setStarts] = useState<Partial<Record<EnglishGoalId, string>>>({});
+  const [workshopMode, setWorkshopMode] = useState<WorkshopMode>('supported');
   const disabled = !!error || saveStatus !== 'saved';
   if (!profile) return null;
   const current = profile.englishCourse;
   const selection: EnglishCourseSelection = {
     choices: goals.map(goalId => ({ goalId, startChapterId: starts[goalId] ?? '' })),
+    ...(workshopMode === 'challenge' ? { workshopMode } : {}),
   };
   const ready = validEnglishCourse(selection);
   const preview = ready ? chaptersForEnglishCourse(selection) : [];
@@ -27,6 +29,7 @@ function EnglishCourseEditor({ profileId }: { profileId: string }) {
     if (disabled) return;
     setGoals(current?.choices.map(choice => choice.goalId) ?? []);
     setStarts(Object.fromEntries(current?.choices.map(choice => [choice.goalId, choice.startChapterId]) ?? []));
+    setWorkshopMode(current?.workshopMode ?? 'supported');
     setEditing(true);
   };
   const toggleGoal = (goalId: EnglishGoalId) => {
@@ -51,6 +54,7 @@ function EnglishCourseEditor({ profileId }: { profileId: string }) {
           <Label style={{ fontSize: 12, lineHeight: 20 }}>{`Example: ${chapter.example}`}</Label>
         </View>;
       }) : <Label style={{ fontSize: 13 }}>No English course chosen yet. You can keep browsing lessons or choose a starting point here.</Label>}
+      {current && <Label style={{ fontSize: 13 }}>{`Sentence Workshop: ${current.workshopMode === 'challenge' ? 'Fresh challenge' : 'Support first'}`}</Label>}
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 9 }}>
         <Button secondary disabled={disabled} onPress={begin}>{current ? 'Edit English course' : 'Choose English goals'}</Button>
         {current && <Button secondary disabled={disabled} onPress={() => {
@@ -81,6 +85,15 @@ function EnglishCourseEditor({ profileId }: { profileId: string }) {
           </View>}
         </View>;
       })}
+      {goals.some(goal => goal === 'sentences' || goal === 'conversation') && <View style={{ gap: 9 }}>
+        <Heading style={{ fontSize: 19 }}>Sentence Workshop starting style</Heading>
+        {([
+          ['supported', 'Support first', 'See an example, build together, then try a fresh sentence.'],
+          ['challenge', 'Fresh challenge', 'Start with a fresh sentence. Examples and hints are always available.'],
+        ] as const).map(([mode, title, description]) => <Pressable key={mode} accessibilityRole="radio" accessibilityLabel={title} accessibilityState={{ checked: workshopMode === mode, disabled }} aria-checked={workshopMode === mode} aria-disabled={disabled} disabled={disabled} onPress={() => { if (!disabled) setWorkshopMode(mode); }} style={{ padding: 14, minHeight: 58, borderRadius: 14, borderWidth: 1, borderColor: workshopMode === mode ? colors.green : colors.line, backgroundColor: workshopMode === mode ? colors.mint : '#FFFFFF', gap: 5 }}>
+          <Label style={{ fontFamily: fonts.bold }}>{title}</Label><Label style={{ lineHeight: 21 }}>{description}</Label>
+        </Pressable>)}
+      </View>}
       <View style={{ padding: 16, borderRadius: 16, backgroundColor: '#EDF3FA', gap: 8 }}>
         <Heading style={{ fontSize: 19 }}>Chapter preview</Heading>
         {preview.length ? preview.map((chapter, index) => <Label key={`${chapter.goalId}:${chapter.id}`} style={{ fontSize: 13, lineHeight: 21 }}>{`${index + 1}. ${chapter.title} · ${chapter.goalTitle}`}</Label>) : <Label style={{ fontSize: 13, lineHeight: 21 }}>Choose a goal and its starting chapter to see the course.</Label>}

@@ -15,3 +15,6 @@ ios/
 
 # Keep local review screenshots and device connection details off GitHub.
 docs/previews/
+
+# Offline generation metadata is reusable locally, not an app asset.
+/assets/audio/guide-bank/clips/*.json

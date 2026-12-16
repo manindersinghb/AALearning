@@ -145,3 +145,27 @@ test('restored parent courses replace the chapter list independently on learner 
   expect(screen.getByText('Find the clue')).toBeOnTheScreen();
   expect(mockLearning.state.completions).toHaveLength(0);
 });
+
+test('the real course entry reaches all workshop skills, honors parent challenge style and clears a learner draft', async () => {
+  const announce = jest.spyOn(AccessibilityInfo, 'announceForAccessibility').mockImplementation(() => {});
+  const state = fixture();
+  state.profiles[1]!.guideId = 'labrador';
+  state.profiles[1]!.englishCourse = { choices: [{ goalId: 'sentences', startChapterId: 'word-jobs' }], workshopMode: 'challenge' };
+  await render(<Harness state={restoreState(JSON.parse(JSON.stringify(state)))} />);
+  await press('Open my English course'); await press('Start workshop: Who does what?');
+  expect(screen.getByText('A fresh sentence')).toBeOnTheScreen();
+  await press('Add Two'); await press('Show a hint');
+  expect(mockAudio.playCue).toHaveBeenLastCalledWith('workshop:who-fresh-a-hint', 'labrador');
+  await press('Back to chapter');
+  expect(announce).toHaveBeenLastCalledWith('Choose a Sentence Workshop');
+  await press('Close dialog');
+  await press('Open chapter: Build and repair sentences'); await press('Start workshop: Add a useful detail');
+  expect(screen.getByRole('button', { name: 'Add gently' })).toBeOnTheScreen();
+  await press('Close dialog');
+  await press('Open chapter: Connect ideas'); await press('Start workshop: Ask and explain');
+  expect(screen.getByRole('button', { name: 'Add because' })).toBeOnTheScreen();
+  await press('Close dialog'); await switchTo('Little Explorer'); await switchTo('Big Explorer');
+  await press('Open my English course'); await press('Start workshop: Who does what?');
+  expect(screen.getByText('Your sentence goes here.')).toBeOnTheScreen();
+  expect(mockLearning.state.completions).toHaveLength(0);
+});

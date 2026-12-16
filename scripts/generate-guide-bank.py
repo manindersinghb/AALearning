@@ -143,6 +143,89 @@ def retelling_catalog(data, scene_ids: list[str]) -> dict[str, str]:
     return catalog
 
 
+def workshop_catalog(data) -> dict[str, str]:
+    """Validate the authored tile/cue contract before activating offline audio."""
+    if not isinstance(data, dict) or set(data) != {"lessons"}:
+        raise ValueError("Workshop needs its authored lesson list.")
+    lessons = data["lessons"]
+    if not isinstance(lessons, list) or [item.get("id") for item in lessons if isinstance(item, dict)] != ["who-does-what", "useful-detail", "ask-and-explain"]:
+        raise ValueError("Workshop lesson identities differ from the pilot.")
+    result = {}
+    task_ids = set()
+
+    def text(value):
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError("Workshop contains empty text.")
+
+    def line(item):
+        if not isinstance(item, dict) or set(item) != {"cue", "text"} or not isinstance(item["cue"], str) or not item["cue"].startswith("workshop:"):
+            raise ValueError("Workshop cue does not match its namespace.")
+        add(result, item["cue"], item["text"])
+
+    def task(item, follow):
+        fields = {"id", "kind", "prompt", "tiles", "acceptedOrders", "hint", "explanation"} | ({"followUp"} if follow else set())
+        if not isinstance(item, dict) or set(item) != fields or item["kind"] not in {"build", "expand", "repair"}:
+            raise ValueError("Workshop task shape differs from its contract.")
+        text(item["id"])
+        if item["id"] in task_ids:
+            raise ValueError("Workshop tasks must have distinct identities.")
+        task_ids.add(item["id"])
+        tiles = item["tiles"]
+        if not isinstance(tiles, list) or not 4 <= len(tiles) <= 12:
+            raise ValueError("Workshop tile inventory is invalid.")
+        ids = set()
+        for tile in tiles:
+            if not isinstance(tile, dict) or set(tile) != {"id", "text"}:
+                raise ValueError("Workshop tile shape is invalid.")
+            text(tile["id"]); text(tile["text"])
+            if tile["id"] in ids:
+                raise ValueError("Workshop tile identities repeat.")
+            ids.add(tile["id"])
+        orders = item["acceptedOrders"]
+        if not isinstance(orders, list) or not orders:
+            raise ValueError("Workshop needs accepted orders.")
+        for order in orders:
+            if not isinstance(order, list) or not all(isinstance(key, str) for key in order) or not 3 <= len(order) <= len(ids) or len(set(order)) != len(order) or not set(order) <= ids:
+                raise ValueError("Workshop accepted order references invalid tiles.")
+        for field in ("prompt", "hint", "explanation"):
+            line(item[field])
+        if follow:
+            follow_up = item["followUp"]
+            if not isinstance(follow_up, dict) or set(follow_up) != {"prompt", "choices"}:
+                raise ValueError("Workshop follow-up shape differs.")
+            line(follow_up["prompt"])
+            choices = follow_up["choices"]
+            if not isinstance(choices, list) or len(choices) != 2 or sum(choice.get("correct") is True for choice in choices if isinstance(choice, dict)) != 1:
+                raise ValueError("Workshop follow-up needs one correct answer.")
+            choice_ids = set()
+            for choice in choices:
+                if not isinstance(choice, dict) or set(choice) != {"id", "text", "correct", "feedback"} or not isinstance(choice["correct"], bool):
+                    raise ValueError("Workshop choice shape differs.")
+                text(choice["id"]); text(choice["text"])
+                if choice["id"] in choice_ids:
+                    raise ValueError("Workshop choices repeat.")
+                choice_ids.add(choice["id"])
+                line(choice["feedback"])
+
+    for lesson in lessons:
+        if set(lesson) != {"id", "title", "objective", "model", "practice", "fresh", "conversation"}:
+            raise ValueError("Workshop lesson shape differs.")
+        text(lesson["title"]); text(lesson["objective"])
+        if not isinstance(lesson["model"], dict) or set(lesson["model"]) != {"sentence", "narration"}:
+            raise ValueError("Workshop model shape differs.")
+        text(lesson["model"]["sentence"])
+        line(lesson["model"]["narration"])
+        task(lesson["practice"], True)
+        if not isinstance(lesson["fresh"], list) or len(lesson["fresh"]) != 2:
+            raise ValueError("Workshop needs two fresh variants.")
+        for item in lesson["fresh"]:
+            task(item, False)
+        line(lesson["conversation"])
+    if len(result) != 42:
+        raise ValueError("Workshop must provide forty-two authored cues.")
+    return result
+
+
 def catalogs():
     regular = read_json(ROOT / "scripts/narration-scripts.json")
     tutor = read_json(ROOT / "src/data/tutorLesson.json")
@@ -192,6 +275,8 @@ def catalogs():
         raise ValueError("Level 3 choice cues do not match the lesson contract.")
     for choice in third["choices"]:
         add(common, choice["cue"], choice["feedback"])
+    for cue, line in workshop_catalog(read_json(ROOT / "src/data/sentenceWorkshop.json")).items():
+        add(common, cue, line)
     full = {}
     for guide in GUIDES:
         by_guide = common.copy()

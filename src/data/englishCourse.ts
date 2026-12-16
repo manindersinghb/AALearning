@@ -1,6 +1,8 @@
 export type EnglishGoalId = 'sounds' | 'sentences' | 'conversation';
+export type WorkshopMode = 'supported' | 'challenge';
 export type EnglishCourseSelection = {
   choices: { goalId: EnglishGoalId; startChapterId: string }[];
+  workshopMode?: WorkshopMode;
 };
 export type EnglishChapter = {
   id: string;
@@ -9,6 +11,7 @@ export type EnglishChapter = {
   example: string;
   lessonIds: string[];
   teacherLevel?: 1 | 2 | 3;
+  workshopLessonIds?: string[];
 };
 export type EnglishGoal = {
   id: EnglishGoalId;
@@ -21,9 +24,9 @@ export type EnglishCourseChapter = EnglishChapter & {
   goalTitle: string;
 };
 
-// These chapters organize the reviewed lessons and recorded teachers already
-// bundled with the app. The full sound/spelling sequence and new Sentence
-// Workshop are separate curriculum work; these selections do not award mastery.
+// Chapters connect reviewed lessons, recorded teachers and the authored workshop.
+// The systematic sound/spelling sequence remains separate curriculum work.
+// Choosing or opening chapters does not award mastery.
 export const englishGoals: EnglishGoal[] = [
   {
     id: 'sounds',
@@ -58,6 +61,7 @@ export const englishGoals: EnglishGoal[] = [
         example: 'In “Mia rolls the red ball,” red describes the ball.',
         lessonIds: ['english-naming-words', 'english-action-words', 'english-describing-words'],
         teacherLevel: 1,
+        workshopLessonIds: ['who-does-what'],
       },
       {
         id: 'build-and-repair',
@@ -65,6 +69,7 @@ export const englishGoals: EnglishGoal[] = [
         objective: 'Put words in order and choose forms that fit the sentence.',
         example: 'The dog runs. Two cats are sleeping.',
         lessonIds: ['english-sentence-builders', 'english-little-grammar', 'english-a-and-an'],
+        workshopLessonIds: ['who-does-what', 'useful-detail'],
       },
       {
         id: 'connect-ideas',
@@ -73,6 +78,7 @@ export const englishGoals: EnglishGoal[] = [
         example: 'Luna kept the book in her bag because the rain could make it wet.',
         lessonIds: [],
         teacherLevel: 2,
+        workshopLessonIds: ['ask-and-explain'],
       },
     ],
   },
@@ -87,6 +93,7 @@ export const englishGoals: EnglishGoal[] = [
         objective: 'Practice kind requests, asking for clarification and thanking someone.',
         example: 'Could you say that again, please?',
         lessonIds: ['english-helpful-phrases', 'english-words-in-the-world'],
+        workshopLessonIds: ['ask-and-explain'],
       },
       {
         id: 'explain-stories',
@@ -102,6 +109,8 @@ export const englishGoals: EnglishGoal[] = [
 
 export function validEnglishCourse(value: unknown): value is EnglishCourseSelection {
   if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
+  const mode = (value as { workshopMode?: unknown }).workshopMode;
+  if (mode !== undefined && mode !== 'supported' && mode !== 'challenge') return false;
   const choices = (value as { choices?: unknown }).choices;
   if (!Array.isArray(choices) || choices.length < 1 || choices.length > englishGoals.length) return false;
   const seen = new Set<EnglishGoalId>();
@@ -123,6 +132,7 @@ export function chaptersForEnglishCourse(selection: EnglishCourseSelection): Eng
     return goal.chapters.slice(start).map(chapter => ({
       ...chapter,
       lessonIds: [...chapter.lessonIds],
+      ...(chapter.workshopLessonIds ? { workshopLessonIds: [...chapter.workshopLessonIds] } : {}),
       goalId: goal.id,
       goalTitle: goal.title,
     }));
