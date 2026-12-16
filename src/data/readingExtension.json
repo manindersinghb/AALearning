@@ -1,0 +1,123 @@
+{
+  "graphemes": [
+    { "letter": "o", "capital": "O", "referenceCue": "reading2:word:pot" },
+    { "letter": "c", "capital": "C", "referenceCue": "reading2:word:cat" },
+    { "letter": "d", "capital": "D", "referenceCue": "reading2:word:dig" },
+    { "letter": "g", "capital": "G", "referenceCue": "reading2:word:gap" }
+  ],
+  "lines": {
+    "reading2:word:dot": "Dot.",
+    "reading2:word:pot": "Pot.",
+    "reading2:word:pod": "Pod.",
+    "reading2:word:cod": "Cod.",
+    "reading2:word:cot": "Cot.",
+    "reading2:word:cat": "Cat.",
+    "reading2:word:cap": "Cap.",
+    "reading2:word:gap": "Gap.",
+    "reading2:word:dig": "Dig.",
+    "reading2:sounds:intro": "Keep your first letters nearby. Explore four more letters with a grown-up. These clips say whole words. Your grown-up can model the sound at the start or in the middle before you choose its letter.",
+    "reading2:sounds:pot:prompt": "Hear the whole word pot. Which letter shows its middle sound? Ask a grown-up to model that sound.",
+    "reading2:sounds:pot:hint": "Look between the first and last letters. A grown-up can model the open middle sound of pot without saying the letter name.",
+    "reading2:sounds:pot:correct": "This letter shows the middle sound in pot. Point to the letter between p and t, then blend the whole word together.",
+    "reading2:sounds:cat:prompt": "Hear the whole word cat. Which letter shows its first sound? Ask a grown-up to model that sound.",
+    "reading2:sounds:cat:hint": "Listen before the middle sound. A grown-up can model the quick first sound of cat without adding a vowel after it.",
+    "reading2:sounds:cat:correct": "This letter shows the first sound in cat. Here c has its hard sound. Blend the word together with your grown-up.",
+    "reading2:sounds:dig:prompt": "Hear the whole word dig. Which letter shows its first sound? Ask a grown-up to model that sound.",
+    "reading2:sounds:dig:hint": "Listen at the start of dig. A grown-up can model the quick sound made with the tongue just behind the upper front teeth.",
+    "reading2:sounds:dig:correct": "This letter shows the first sound in dig. Keep that sound quick, then blend the word together with your grown-up.",
+    "reading2:sounds:gap:prompt": "Hear the whole word gap. Which letter shows its first sound? Ask a grown-up to model that sound.",
+    "reading2:sounds:gap:hint": "Listen at the start of gap. A grown-up can model the quick sound made farther back in the mouth, without an extra vowel.",
+    "reading2:sounds:gap:correct": "This letter shows the first sound in gap. Here g has its hard sound. Blend the word together with your grown-up.",
+    "reading2:builder:intro": "Hear each whole word and build it with letters. Each new word changes one letter from the last word. With your grown-up, notice what changed, then blend the word together. This is spelling practice.",
+    "reading2:builder:dot:hint": "This word has three sounds. A grown-up can help you hear the quick first sound, the middle sound from pot, and the quick sound at the end.",
+    "reading2:builder:dot:correct": "You built dot. Point to its first, middle and last letters as your grown-up helps you blend the word.",
+    "reading2:builder:pot:hint": "Compare pot with dot. Keep the last two letters. Change the first letter for the quick sound made by opening your lips.",
+    "reading2:builder:pot:correct": "You built pot. The first letter changed from dot. Blend both words and listen for the different first sounds.",
+    "reading2:builder:pod:hint": "Compare pod with pot. Keep the first two letters. Listen for the new quick sound at the end.",
+    "reading2:builder:pod:correct": "You built pod. The last letter changed from pot. Your grown-up can show you a seed pod and help you blend the word.",
+    "reading2:builder:cod:hint": "Compare cod with pod. Keep the last two letters. Listen for the hard sound from cat at the start.",
+    "reading2:builder:cod:correct": "You built cod. The first letter changed from pod. Cod is a kind of fish. Blend the word with your grown-up.",
+    "reading2:builder:cot:hint": "Compare cot with cod. Keep the first two letters. Listen for the quick new sound at the end.",
+    "reading2:builder:cot:correct": "You built cot. The last letter changed from cod. A cot is a small bed. Blend the word with your grown-up.",
+    "reading2:builder:cat:hint": "Compare cat with cot. Keep the first and last letters. Listen for the new vowel sound in the middle.",
+    "reading2:builder:cat:correct": "You built cat. The middle letter changed from cot. Blend both words and notice their different middle sounds.",
+    "reading2:builder:cap:hint": "Compare cap with cat. Keep the first two letters. Listen for the quick new sound made with your lips at the end.",
+    "reading2:builder:cap:correct": "You built cap. The last letter changed from cat. Blend both words and listen for their different endings.",
+    "reading2:builder:gap:hint": "Compare gap with cap. Keep the last two letters. Listen for the hard sound from gap at the start.",
+    "reading2:builder:gap:correct": "You built gap. The first letter changed from cap. A gap is a space between things. Blend the word with your grown-up.",
+    "reading2:texts:intro": "Read these short lines with a grown-up. Can tells what someone is able to do. Try the print first if you can. Choose Hear these lines for a whole-text model whenever you want help, then find who can do the action.",
+    "reading2:texts:dan-sam:reference": "Dan can dig. Sam can mop. Dan can sit.",
+    "reading2:texts:dan-sam:question": "Who can dig?",
+    "reading2:texts:dan-sam:hint": "Find the word dig in the first sentence. Read that sentence with your grown-up and look at the name before can.",
+    "reading2:texts:dan-sam:dan": "Dan can dig. His name begins the sentence about digging. Point to that sentence and read it with your grown-up.",
+    "reading2:texts:dan-sam:sam": "Sam can mop in these lines. Look at the sentence with dig to find the name connected to that action.",
+    "reading2:texts:sam-pam:reference": "Sam can dig. Pam can mop. Pam can sit.",
+    "reading2:texts:sam-pam:question": "Who can sit?",
+    "reading2:texts:sam-pam:hint": "Find the word sit in the last sentence. Read that sentence with your grown-up and look at the name before can.",
+    "reading2:texts:sam-pam:sam": "Sam can dig in these lines. Read the last sentence to find the name connected to sitting.",
+    "reading2:texts:sam-pam:pam": "Pam can sit. Her name begins the last sentence. Point to that sentence and read it with your grown-up."
+  },
+  "sounds": {
+    "id": "reading2-sound-links",
+    "title": "Link four more letters",
+    "objective": "Link o, c, d and g to sounds in short words, including a middle vowel, with a grown-up's model.",
+    "introCue": "reading2:sounds:intro",
+    "coachText": "Grown-up support: review m, a, s, t, p, i and n first. Introduce o/O using the middle sound of pot, c/C using the first sound of cat, d/D using the first sound of dig, and g/G using the first sound of gap. Here o represents /ɑ/, c represents /k/, d represents /d/ and g represents /ɡ/ in the General American references. These examples teach hard c and hard g only; the letters can represent other sounds in other words later. Model the sounds yourself: keep the stops quick and do not add an extra vowel or use a letter name as the sound. The clips say whole words. Respect home-accent differences; this activity checks a letter choice and does not assess the child's speech.",
+    "letters": ["o", "c", "d", "g"],
+    "rounds": [
+      { "id": "middle-in-pot", "word": "pot", "referenceCue": "reading2:word:pot", "position": "middle", "choices": ["a", "o", "i"], "answer": "o", "promptCue": "reading2:sounds:pot:prompt", "hintCue": "reading2:sounds:pot:hint", "correctCue": "reading2:sounds:pot:correct" },
+      { "id": "first-in-cat", "word": "cat", "referenceCue": "reading2:word:cat", "position": "first", "choices": ["c", "t", "g"], "answer": "c", "promptCue": "reading2:sounds:cat:prompt", "hintCue": "reading2:sounds:cat:hint", "correctCue": "reading2:sounds:cat:correct" },
+      { "id": "first-in-dig", "word": "dig", "referenceCue": "reading2:word:dig", "position": "first", "choices": ["g", "t", "d"], "answer": "d", "promptCue": "reading2:sounds:dig:prompt", "hintCue": "reading2:sounds:dig:hint", "correctCue": "reading2:sounds:dig:correct" },
+      { "id": "first-in-gap", "word": "gap", "referenceCue": "reading2:word:gap", "position": "first", "choices": ["c", "g", "p"], "answer": "g", "promptCue": "reading2:sounds:gap:prompt", "hintCue": "reading2:sounds:gap:hint", "correctCue": "reading2:sounds:gap:correct" }
+    ]
+  },
+  "builder": {
+    "id": "reading2-blend-and-build",
+    "title": "Build more short words",
+    "objective": "Spell eight heard words with the eleven introduced letters, changing one letter at a time, then blend with a grown-up.",
+    "introCue": "reading2:builder:intro",
+    "coachText": "Grown-up support: review all eleven links, including short o as in pot, hard c as in cat, d as in dig and hard g as in gap. The sequence is dot, pot, pod, cod, cot, cat, cap, gap; each step changes one letter. Explain pod as a case around plant seeds, cod as a kind of fish, cot as a small bed, cap as a hat and gap as a space between things. A pot can be a container for a plant or for cooking; choose one familiar meaning together. Build a heard word from left to right, then model blending while pointing to its letters. Keep stop sounds quick without an added vowel. This is spelling/encoding practice, not evidence that the child decoded an unseen word. A correct tile arrangement does not measure spoken pronunciation.",
+    "newLetters": ["o", "c", "d", "g"],
+    "rounds": [
+      { "id": "build-dot", "word": "dot", "referenceCue": "reading2:word:dot", "tiles": ["t", "p", "o", "d"], "hintCue": "reading2:builder:dot:hint", "correctCue": "reading2:builder:dot:correct" },
+      { "id": "build-pot", "word": "pot", "referenceCue": "reading2:word:pot", "tiles": ["o", "p", "d", "t"], "hintCue": "reading2:builder:pot:hint", "correctCue": "reading2:builder:pot:correct" },
+      { "id": "build-pod", "word": "pod", "referenceCue": "reading2:word:pod", "tiles": ["d", "t", "p", "o"], "hintCue": "reading2:builder:pod:hint", "correctCue": "reading2:builder:pod:correct" },
+      { "id": "build-cod", "word": "cod", "referenceCue": "reading2:word:cod", "tiles": ["p", "d", "o", "c"], "hintCue": "reading2:builder:cod:hint", "correctCue": "reading2:builder:cod:correct" },
+      { "id": "build-cot", "word": "cot", "referenceCue": "reading2:word:cot", "tiles": ["t", "c", "d", "o"], "hintCue": "reading2:builder:cot:hint", "correctCue": "reading2:builder:cot:correct" },
+      { "id": "build-cat", "word": "cat", "referenceCue": "reading2:word:cat", "tiles": ["o", "t", "c", "a"], "hintCue": "reading2:builder:cat:hint", "correctCue": "reading2:builder:cat:correct" },
+      { "id": "build-cap", "word": "cap", "referenceCue": "reading2:word:cap", "tiles": ["p", "t", "a", "c"], "hintCue": "reading2:builder:cap:hint", "correctCue": "reading2:builder:cap:correct" },
+      { "id": "build-gap", "word": "gap", "referenceCue": "reading2:word:gap", "tiles": ["a", "c", "p", "g"], "hintCue": "reading2:builder:gap:hint", "correctCue": "reading2:builder:gap:correct" }
+    ]
+  },
+  "texts": {
+    "id": "reading2-short-text",
+    "title": "Read who can do what",
+    "objective": "Try two short print-first texts with the introduced letters and connect each named person to an action.",
+    "introCue": "reading2:texts:intro",
+    "coachText": "Grown-up support: review all eleven letter/sound links. Introduce can as /kæn/ by blending its three sounds before the passage; it means being able to do something. In natural connected speech an unstressed can may sound reduced, so model the clear whole word and explain that connected speech can sound different. Do not mark a home accent wrong. Introduce Dan, Sam and Pam aloud; connect capital D, S and P to the lowercase letters, and explain that names start with capitals and periods end these sentences. Briefly act out dig, mop and sit before reading without pointing to any answer. The printed lines describe abilities, not completed events. Try reading before Hear these lines, with adult help or references whenever useful. Questions and feedback use richer language outside the controlled child text. A correct choice does not show independent reading, and listening to a reference does not measure decoding. Ask the child to point to the sentence that connects the name and action.",
+    "passages": [
+      {
+        "id": "dan-sam",
+        "text": "Dan can dig. Sam can mop. Dan can sit.",
+        "referenceCue": "reading2:texts:dan-sam:reference",
+        "questionCue": "reading2:texts:dan-sam:question",
+        "hintCue": "reading2:texts:dan-sam:hint",
+        "choices": [
+          { "id": "dan", "text": "Dan", "correct": true, "feedbackCue": "reading2:texts:dan-sam:dan" },
+          { "id": "sam", "text": "Sam", "correct": false, "feedbackCue": "reading2:texts:dan-sam:sam" }
+        ]
+      },
+      {
+        "id": "sam-pam",
+        "text": "Sam can dig. Pam can mop. Pam can sit.",
+        "referenceCue": "reading2:texts:sam-pam:reference",
+        "questionCue": "reading2:texts:sam-pam:question",
+        "hintCue": "reading2:texts:sam-pam:hint",
+        "choices": [
+          { "id": "sam", "text": "Sam", "correct": false, "feedbackCue": "reading2:texts:sam-pam:sam" },
+          { "id": "pam", "text": "Pam", "correct": true, "feedbackCue": "reading2:texts:sam-pam:pam" }
+        ]
+      }
+    ]
+  }
+}

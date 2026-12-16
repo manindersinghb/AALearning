@@ -1,7 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import type { GuideId } from '../data/model';
-import { readingPilot, readingCueText as readingLines, type ReadingKind } from '../data/readingPilot';
+import type { ReadingKind, ReadingGrapheme, ReadingSoundsLesson, ReadingBuilderLesson, ReadingTextsLesson } from '../data/readingPilot';
+import { readingLessonFor } from '../data/readingLessons';
 import { useLearning } from '../state/AppProvider';
 import { useLessonAudio } from '../services/AudioProvider';
 import { LearningCheckHeading } from '../ui/LearningCheckHeading';
@@ -18,10 +19,12 @@ function useReadingVoice(guideId: GuideId) {
 }
 type Voice = ReturnType<typeof useReadingVoice>;
 type Common = { guideId: GuideId; onBack: () => void };
+type Lines = Readonly<Record<string, string>>;
+type LessonContent<T> = { unit: T; lines: Lines; graphemes: ReadingGrapheme[] };
 
-function ReadingFrame({ title, objective, introCue, coachText, announcement, voice, guideId, onBack, onSupport, children }: Common & {
+function ReadingFrame({ title, objective, introCue, coachText, announcement, voice, guideId, onBack, onSupport, lines, children }: Common & {
   title: string; objective: string; introCue: string; coachText: string; announcement: string;
-  voice: Voice; onSupport?: () => void; children: React.ReactNode;
+  voice: Voice; lines: Lines; onSupport?: () => void; children: React.ReactNode;
 }) {
   const [coach, setCoach] = useState(false);
   return <View style={{ gap: 15 }}>
@@ -31,7 +34,7 @@ function ReadingFrame({ title, objective, introCue, coachText, announcement, voi
     </LearningCheckHeading>
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
       <Mascot size={66} guideId={guideId} floating={false} mood={voice.isPlaying ? 'listening' : 'thinking'} />
-      <Label style={[s.body, { flex: 1 }]}>{readingLines[introCue]}</Label>
+      <Label style={[s.body, { flex: 1 }]}>{lines[introCue]}</Label>
     </View>
     <Label style={{ fontSize: 13, lineHeight: 20 }}>Word buttons say the whole word. A grown-up can help you model the individual sounds.</Label>
     {children}
@@ -46,12 +49,12 @@ function ReadingFrame({ title, objective, introCue, coachText, announcement, voi
   </View>;
 }
 
-function LetterBoard({ letters, voice }: { letters: string[]; voice: Voice }) {
+function LetterBoard({ letters, voice, graphemes, lines }: { letters: string[]; voice: Voice; graphemes: ReadingGrapheme[]; lines: Lines }) {
   return <View style={{ gap: 9 }}>
     <Label style={{ fontFamily: fonts.bold }}>Letters to explore</Label>
     <View style={s.row}>{letters.map(letter => {
-      const item = readingPilot.graphemes.find(grapheme => grapheme.letter === letter)!;
-      const example = readingLines[item.referenceCue]!.replace(/[.?!]/g, '').trim();
+      const item = graphemes.find(grapheme => grapheme.letter === letter)!;
+      const example = lines[item.referenceCue]!.replace(/[.?!]/g, '').trim();
       const position = example.toLowerCase().indexOf(letter);
       const location = position === 0 ? 'at the start' : position === example.length - 1 ? 'at the end' : 'in the middle';
       return <Pressable key={letter} accessibilityRole="button" accessibilityLabel={`Whole-word example for ${letter}`} onPress={() => voice.hear(item.referenceCue)} style={s.letterCard}>
@@ -64,28 +67,28 @@ function LetterBoard({ letters, voice }: { letters: string[]; voice: Voice }) {
   </View>;
 }
 
-function SoundLinks(props: Common) {
-  const unit = readingPilot.sounds, voice = useReadingVoice(props.guideId);
+function SoundLinks({ unit, lines, graphemes, ...props }: Common & LessonContent<ReadingSoundsLesson>) {
+  const voice = useReadingVoice(props.guideId);
   const [index, setIndex] = useState(0), [selected, setSelected] = useState<string | null>(null);
   const [roundFocus, setRoundFocus] = useState(false);
   const round = unit.rounds[index]!;
   const correct = selected === round.answer;
   const next = () => { voice.stop(); setSelected(null); setRoundFocus(true); setIndex((index + 1) % unit.rounds.length); };
-  return <ReadingFrame {...props} {...unit} voice={voice} announcement={unit.title}>
-    <LetterBoard letters={unit.letters} voice={voice} />
+  return <ReadingFrame {...props} {...unit} lines={lines} voice={voice} announcement={unit.title}>
+    <LetterBoard letters={unit.letters} voice={voice} lines={lines} graphemes={graphemes} />
     <LearningCheckHeading announcement={`Sound link ${index + 1} of ${unit.rounds.length}`} autoFocus={roundFocus}>
     <Heading style={{ fontSize: 21 }}>{`Sound link ${index + 1} of ${unit.rounds.length}`}</Heading>
     </LearningCheckHeading>
-    <Label style={s.body}>{readingLines[round.promptCue]}</Label>
+    <Label style={s.body}>{lines[round.promptCue]}</Label>
     <View style={s.paper}><Label style={s.print}>{round.word}</Label><Button secondary onPress={() => voice.hear(round.referenceCue)}>Hear whole word</Button></View>
     <View style={s.row}>{round.choices.map(letter => <Button key={letter} secondary={selected !== letter} label={`Choose letter ${letter}${selected === letter ? ', selected' : ''}`} onPress={() => { setSelected(letter); voice.hear(letter === round.answer ? round.correctCue : round.hintCue); }} style={{ minWidth: 64 }}>{letter}</Button>)}</View>
-    {selected && <Label accessibilityLiveRegion="polite" style={s.feedback}>{readingLines[correct ? round.correctCue : round.hintCue]}</Label>}
+    {selected && <Label accessibilityLiveRegion="polite" style={s.feedback}>{lines[correct ? round.correctCue : round.hintCue]}</Label>}
     {correct && <Button onPress={next}>{index === unit.rounds.length - 1 ? 'Try sound links again' : 'Next sound link'}</Button>}
   </ReadingFrame>;
 }
 
-function WordBuilder(props: Common) {
-  const unit = readingPilot.builder, voice = useReadingVoice(props.guideId);
+function WordBuilder({ unit, lines, graphemes, ...props }: Common & LessonContent<ReadingBuilderLesson>) {
+  const voice = useReadingVoice(props.guideId);
   const [index, setIndex] = useState(0), [order, setOrder] = useState<string[]>([]);
   const [shown, setShown] = useState(false), [fits, setFits] = useState(false), [feedback, setFeedback] = useState<string | null>(null);
   const [roundFocus, setRoundFocus] = useState(false);
@@ -96,8 +99,8 @@ function WordBuilder(props: Common) {
     setFits(correct); setShown(true); const cue = correct ? round.correctCue : round.hintCue; setFeedback(cue); voice.hear(cue);
   };
   const next = () => { voice.stop(); setIndex((index + 1) % unit.rounds.length); setOrder([]); setShown(false); setFits(false); setFeedback(null); setRoundFocus(true); };
-  return <ReadingFrame {...props} {...unit} voice={voice} announcement={unit.title}>
-    <LetterBoard letters={unit.newLetters} voice={voice} />
+  return <ReadingFrame {...props} {...unit} lines={lines} voice={voice} announcement={unit.title}>
+    <LetterBoard letters={unit.newLetters} voice={voice} lines={lines} graphemes={graphemes} />
     <LearningCheckHeading announcement={`Build word ${index + 1} of ${unit.rounds.length}`} autoFocus={roundFocus}>
     <Heading style={{ fontSize: 21 }}>{`Build word ${index + 1} of ${unit.rounds.length}`}</Heading>
     </LearningCheckHeading>
@@ -112,30 +115,30 @@ function WordBuilder(props: Common) {
     <View style={s.row}>{round.tiles.map(letter => <Pressable key={letter} accessibilityRole="button" accessibilityLabel={`Add letter ${letter}`} accessibilityState={{ disabled: order.includes(letter) }} aria-disabled={order.includes(letter)} disabled={order.includes(letter)} onPress={() => edit([...order, letter])} style={[s.tile, order.includes(letter) && { opacity: 0.35 }]}><Label style={{ fontSize: 25, fontFamily: fonts.extra }}>{letter}</Label></Pressable>)}</View>
     <View style={s.row}><Button disabled={!order.length} onPress={check}>Check my word</Button><Button secondary disabled={!order.length} onPress={() => edit(order.slice(0, -1))}>Undo letter</Button><Button secondary onPress={() => edit([])}>Reset letters</Button></View>
     <Button secondary onPress={() => { setShown(true); setFeedback(round.hintCue); voice.hear(round.hintCue); }}>Show a word hint</Button>
-    {feedback && <Label accessibilityLiveRegion="polite" style={s.feedback}>{readingLines[feedback]}</Label>}
+    {feedback && <Label accessibilityLiveRegion="polite" style={s.feedback}>{lines[feedback]}</Label>}
     {fits && <><Label accessibilityLiveRegion="polite" style={{ fontFamily: fonts.extra }}>Letters fit the example word</Label><Button onPress={next}>{index === unit.rounds.length - 1 ? 'Try word building again' : 'Next word'}</Button></>}
   </ReadingFrame>;
 }
 
-function ShortText(props: Common) {
-  const unit = readingPilot.texts, voice = useReadingVoice(props.guideId);
+function ShortText({ unit, lines, ...props }: Common & LessonContent<ReadingTextsLesson>) {
+  const voice = useReadingVoice(props.guideId);
   const [index, setIndex] = useState(0), [question, setQuestion] = useState(false), [selected, setSelected] = useState<string | null>(null);
   const [referenceUsed, setReferenceUsed] = useState(false), [hintUsed, setHintUsed] = useState(false), [hint, setHint] = useState(false);
   const passage = unit.passages[index]!;
   const choice = passage.choices.find(item => item.id === selected);
   const next = () => { voice.stop(); setIndex((index + 1) % unit.passages.length); setQuestion(false); setSelected(null); setReferenceUsed(false); setHintUsed(false); setHint(false); };
-  return <ReadingFrame key={passage.id} {...props} {...unit} voice={voice} onSupport={() => setHintUsed(true)} announcement={`${unit.title} · ${question ? 'Question' : 'Read first'} · Passage ${index + 1}`}>
+  return <ReadingFrame key={passage.id} {...props} {...unit} lines={lines} voice={voice} onSupport={() => setHintUsed(true)} announcement={`${unit.title} · ${question ? 'Question' : 'Read first'} · Passage ${index + 1}`}>
     <Heading style={{ fontSize: 21 }}>Read before the reference, if you like</Heading>
     <View style={s.paper}><Label style={s.print}>{passage.text}</Label></View>
     <Button secondary icon="sound" onPress={() => { setReferenceUsed(true); voice.hear(passage.referenceCue); }}>Hear these lines</Button>
     <Button secondary onPress={() => { setHintUsed(true); setHint(true); voice.hear(passage.hintCue); }}>Show a reading hint</Button>
-    {hint && <Label style={s.feedback}>{readingLines[passage.hintCue]}</Label>}
+    {hint && <Label style={s.feedback}>{lines[passage.hintCue]}</Label>}
     <Label accessibilityLiveRegion="polite" style={{ fontSize: 13 }}>{referenceUsed || hintUsed ? 'Reference or support opened for this passage.' : 'Passage reference and hints are still closed.'}</Label>
     {!question ? <Button onPress={() => { voice.stop(); setQuestion(true); }}>Explore the question</Button> : <>
-      <Heading style={{ fontSize: 21 }}>{readingLines[passage.questionCue]}</Heading>
+      <Heading style={{ fontSize: 21 }}>{lines[passage.questionCue]}</Heading>
       {voice.sound && <Button secondary onPress={() => voice.hear(passage.questionCue)}>Hear the question</Button>}
       {passage.choices.map(item => <Button key={item.id} secondary={selected !== item.id} label={`${item.text}${selected === item.id ? ', selected' : ''}`} onPress={() => { setSelected(item.id); if (!item.correct) setHintUsed(true); voice.hear(item.feedbackCue); }}>{item.text}</Button>)}
-      {choice && <Label accessibilityLiveRegion="polite" style={s.feedback}>{readingLines[choice.feedbackCue]}</Label>}
+      {choice && <Label accessibilityLiveRegion="polite" style={s.feedback}>{lines[choice.feedbackCue]}</Label>}
       {choice?.correct && <><Label style={s.body}>Talk with your grown-up about how you read the lines. Try taking turns.</Label><Button onPress={next}>Try the other passage</Button></>}
     </>}
     <Button secondary onPress={() => { voice.stop(); setQuestion(false); setSelected(null); setHint(false); }}>Reset this passage</Button>
@@ -143,7 +146,12 @@ function ShortText(props: Common) {
 }
 
 export function ReadingPilot(props: Common & { kind: ReadingKind }) {
-  return props.kind === 'sound-links' ? <SoundLinks {...props} /> : props.kind === 'blend-and-build' ? <WordBuilder {...props} /> : <ShortText {...props} />;
+  const definition = readingLessonFor(props.kind);
+  const key = `${props.guideId}:${props.kind}`;
+  const content = { lines: definition.lines, graphemes: definition.graphemes };
+  return definition.mode === 'sounds' ? <SoundLinks key={key} {...props} {...content} unit={definition.lesson} />
+    : definition.mode === 'builder' ? <WordBuilder key={key} {...props} {...content} unit={definition.lesson} />
+    : <ShortText key={key} {...props} {...content} unit={definition.lesson} />;
 }
 const s = StyleSheet.create({
   row: { flexDirection: 'row', flexWrap: 'wrap', gap: 9 },

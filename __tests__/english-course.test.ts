@@ -6,7 +6,7 @@ import {
 import teacherOne from '../src/data/teacherLesson.json';
 import teacherTwo from '../src/data/teacherLevelTwo.json';
 import teacherThree from '../src/data/teacherLevelThree.json';
-import { readingPilot } from '../src/data/readingPilot';
+import { readingLessonFor } from '../src/data/readingLessons';
 
 const selection: EnglishCourseSelection = {
   choices: [
@@ -27,9 +27,9 @@ test('every offered chapter has a specific objective and real bundled practice',
     expect(chapter.example.trim().length).toBeGreaterThan(0);
     expect(chapter.lessonIds.length > 0 || chapter.teacherLevel !== undefined || chapter.readingLessonId !== undefined).toBe(true);
     if (chapter.readingLessonId) {
-      const reading = { 'sound-links': readingPilot.sounds, 'blend-and-build': readingPilot.builder, 'short-text': readingPilot.texts }[chapter.readingLessonId];
-      expect(reading.title.trim()).not.toBe('');
-      expect(readingPilot.lines[reading.introCue]?.trim().length).toBeGreaterThan(0);
+      const definition = readingLessonFor(chapter.readingLessonId);
+      expect(definition.lesson.title.trim()).not.toBe('');
+      expect(definition.lines[definition.lesson.introCue]?.trim().length).toBeGreaterThan(0);
     }
     expect(new Set(chapter.lessonIds).size).toBe(chapter.lessonIds.length);
     for (const id of chapter.lessonIds) {

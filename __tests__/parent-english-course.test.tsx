@@ -160,17 +160,17 @@ test('parents save and revisit the workshop starting style independently, and ca
   expect(courseFor('big-explorer')?.workshopMode).toBe('challenge');
 });
 
-test('a parent can start directly with the controlled text chapter without a test or automatic prerequisite unlock', async () => {
+test.each(['short-text', 'more-sound-links', 'change-short-words', 'read-for-meaning'])('a parent can start directly with %s without a test or automatic prerequisite unlock', async startChapterId => {
   await start(); await press('Choose English goals');
   const sounds = englishGoals.find(goal => goal.id === 'sounds')!;
-  const text = sounds.chapters.find(chapter => chapter.id === 'short-text')!;
+  const text = sounds.chapters.find(chapter => chapter.id === startChapterId)!;
   await fireEvent.press(screen.getByRole('checkbox', { name: `Choose ${sounds.title}` }));
   await fireEvent.press(screen.getByRole('radio', { name: `Start ${sounds.title} with ${text.title}` }));
   expect(screen.getByText(`1. ${text.title} · ${sounds.title}`)).toBeOnTheScreen();
   expect(screen.queryByText(`1. ${sounds.chapters[0]!.title} · ${sounds.title}`)).not.toBeOnTheScreen();
   await press('Save English course');
   await waitFor(() => expect(screen.getByTestId('save-status')).toHaveTextContent('saved'));
-  expect(courseFor('big-explorer')?.choices).toEqual([{ goalId: 'sounds', startChapterId: 'short-text' }]);
+  expect(courseFor('big-explorer')?.choices).toEqual([{ goalId: 'sounds', startChapterId }]);
   expect(saved().completions).toEqual(fixture().completions);
   expect(saved().profiles[1]!.learningPath).toBeUndefined();
 });

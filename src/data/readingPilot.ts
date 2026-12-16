@@ -1,9 +1,9 @@
 import data from './readingPilot.json';
 
-export type ReadingKind = 'sound-links' | 'blend-and-build' | 'short-text';
+export type ReadingKind = 'sound-links' | 'blend-and-build' | 'short-text' | 'more-sound-links' | 'more-blend-and-build' | 'more-short-text';
 export type ReadingLine = { cue: string; text: string };
 export type ReadingGrapheme = { letter: string; capital: string; referenceCue: string };
-export type ReadingSoundPosition = 'first' | 'last';
+export type ReadingSoundPosition = 'first' | 'middle' | 'last';
 export type ReadingSoundRound = {
   id: string; word: string; referenceCue: string; position: ReadingSoundPosition;
   choices: string[]; answer: string; promptCue: string; hintCue: string; correctCue: string;

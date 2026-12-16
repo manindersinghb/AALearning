@@ -5,6 +5,7 @@ import LearningEntry from '../app/index';
 import { initialState, reducer, restoreState, type Action, type AppState } from '../src/data/model';
 import { masteryLevels } from '../src/data/mastery';
 import { readingPilot } from '../src/data/readingPilot';
+import { readingExtension } from '../src/data/readingExtension';
 
 let mockLearning: { state: AppState; dispatch: React.Dispatch<Action>; loaded: true; saveStatus: 'saved'; error: null; retry: jest.Mock };
 const mockAudio = { play: jest.fn(), playUri: jest.fn(), playCue: jest.fn(), stop: jest.fn(), pause: jest.fn(), resume: jest.fn(), isPlaying: false, isPaused: false, error: null };
@@ -194,5 +195,37 @@ test('the real course opens parent-selected reading chapters without age placeme
   expect(screen.getByText('Sound link 1 of 4')).toBeOnTheScreen();
   expect(mockLearning.state.profiles[1]!.englishCourse?.choices[0]?.startChapterId).toBe('blend-and-build');
   expect(mockLearning.state.profiles[0]!.englishCourse?.choices[0]?.startChapterId).toBe('beginning-sounds');
+  expect(mockLearning.state.completions).toHaveLength(0);
+});
+
+test('a restored later reading start reaches middle sounds, changed spellings and ability meaning while retaining the sibling foundation', async () => {
+  const state = fixture(); delete state.profiles[1]!.learningPath;
+  state.profiles[1]!.guideId = 'chase';
+  state.profiles[1]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'more-sound-links' }] };
+  state.profiles[0]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'beginning-sounds' }] };
+  await render(<Harness state={restoreState(JSON.parse(JSON.stringify(state)))} />);
+  expect(screen.queryByRole('button', { name: 'Open chapter: Sounds and letters' })).not.toBeOnTheScreen();
+  expect(screen.queryByRole('button', { name: 'Open chapter: Read short lines' })).not.toBeOnTheScreen();
+  await press('Open my English course'); await press(`Start reading: ${readingExtension.sounds.title}`);
+  expect(screen.getByText('o is in the middle of pot.')).toBeOnTheScreen();
+  await press('Choose letter i');
+  expect(screen.getByText(readingExtension.lines[readingExtension.sounds.rounds[0]!.hintCue]!)).toBeOnTheScreen();
+  await press('Choose letter o');
+  expect(mockAudio.playCue).toHaveBeenLastCalledWith(readingExtension.sounds.rounds[0]!.correctCue, 'chase');
+  await press('Close dialog'); await press('Open chapter: Change one letter');
+  await press(`Start reading: ${readingExtension.builder.title}`);
+  await press('Hear whole word');
+  expect(mockAudio.playCue).toHaveBeenLastCalledWith('reading2:word:dot', 'chase');
+  for (const letter of 'dot') await press(`Add letter ${letter}`);
+  await press('Check my word'); expect(screen.getByText('Letters fit the example word')).toBeOnTheScreen();
+  await press('Close dialog'); mockAudio.playCue.mockClear();
+  await press('Open chapter: Read for meaning'); await press(`Start reading: ${readingExtension.texts.title}`);
+  expect(screen.getByText(readingExtension.texts.passages[0]!.text)).toBeOnTheScreen();
+  expect(screen.getByText('Passage reference and hints are still closed.')).toBeOnTheScreen();
+  expect(mockAudio.playCue).not.toHaveBeenCalled();
+  await press('Close dialog'); await switchTo('Little Explorer');
+  await press('Open my English course'); await press(`Start reading: ${readingPilot.sounds.title}`);
+  expect(screen.getByText('Sound link 1 of 4')).toBeOnTheScreen();
+  expect(mockLearning.state.profiles[1]!.englishCourse?.choices[0]?.startChapterId).toBe('more-sound-links');
   expect(mockLearning.state.completions).toHaveLength(0);
 });

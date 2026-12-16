@@ -16,7 +16,8 @@ import { workshopById } from '../data/sentenceWorkshop';
 import { SentenceWorkshop } from './SentenceWorkshop';
 import { LearningCheckHeading } from '../ui/LearningCheckHeading';
 import { ReadingPilot } from './ReadingPilot';
-import { readingPilot, type ReadingKind } from '../data/readingPilot';
+import type { ReadingKind } from '../data/readingPilot';
+import { readingLessonFor } from '../data/readingLessons';
 
 export type EnglishCourseHandle = { openStart: () => void };
 export const EnglishCourseShelf = forwardRef<EnglishCourseHandle, { openActivity: (id: string) => void }>(function EnglishCourseShelf({ openActivity }, ref) {
@@ -60,7 +61,7 @@ export const EnglishCourseShelf = forwardRef<EnglishCourseHandle, { openActivity
           <Heading style={{ fontSize: 21 }}>Reading together</Heading>
           <Label>Explore letters, build words and read with your grown-up.</Label>
         </LearningCheckHeading>
-        <Button onPress={() => { audio.stop(); setReadingKind(chapter.readingLessonId!); }}>{`Start reading: ${(chapter.readingLessonId === 'sound-links' ? readingPilot.sounds : chapter.readingLessonId === 'blend-and-build' ? readingPilot.builder : readingPilot.texts).title}`}</Button>
+        <Button onPress={() => { audio.stop(); setReadingKind(chapter.readingLessonId!); }}>{`Start reading: ${readingLessonFor(chapter.readingLessonId).lesson.title}`}</Button>
       </View>}
       {!!chapter.workshopLessonIds?.length && <View style={{ gap: 10 }}>
         <LearningCheckHeading announcement="Choose a Sentence Workshop" autoFocus={returningToChoices}>

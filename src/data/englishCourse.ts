@@ -27,13 +27,13 @@ export type EnglishCourseChapter = EnglishChapter & {
 };
 
 // Chapters connect reviewed lessons, recorded teachers and the authored workshop.
-// The first reading unit is included; further sound/spelling patterns remain.
+// Two cumulative reading units are included; further spelling patterns remain.
 // Choosing or opening chapters does not award mastery.
 export const englishGoals: EnglishGoal[] = [
   {
     id: 'sounds',
     title: 'Sounds & word patterns',
-    description: 'Explore first sound and letter links, build short words, read first lines and notice silent letters.',
+    description: 'Explore sound and letter links, change short words, read connected lines and notice silent letters.',
     chapters: [
       {
         id: 'beginning-sounds',
@@ -58,6 +58,30 @@ export const englishGoals: EnglishGoal[] = [
         example: 'Sit, Sam. Sam sat.',
         lessonIds: [],
         readingLessonId: 'short-text',
+      },
+      {
+        id: 'more-sound-links',
+        title: 'More sounds and letters',
+        objective: 'Add short-o, hard-c, d and hard-g to the first seven letter links with a grown-up.',
+        example: 'Find o in the middle of pot and c at the start of cat.',
+        lessonIds: [],
+        readingLessonId: 'more-sound-links',
+      },
+      {
+        id: 'change-short-words',
+        title: 'Change one letter',
+        objective: 'Change one letter to build eight short words, then blend and explain them together.',
+        example: 'Change cot into cat, then change cat into cap.',
+        lessonIds: [],
+        readingLessonId: 'more-blend-and-build',
+      },
+      {
+        id: 'read-for-meaning',
+        title: 'Read for meaning',
+        objective: 'Read two short texts using the eleven introduced letters and find who can do each action.',
+        example: 'Dan can dig. Sam can mop.',
+        lessonIds: [],
+        readingLessonId: 'more-short-text',
       },
       {
         id: 'word-patterns',
