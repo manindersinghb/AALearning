@@ -1,5 +1,11 @@
 # GitHub and Vercel release
 
+## Read and match plus Read little scenes — 17 December 2026
+
+Maninder explicitly approved merging the verified private browser update to GitHub main and publishing through the existing Vercel project. This supersedes the private V2 publication hold for this snapshot. Application source is e5cb53e03e9bf2eee469d696f455e066f9709704, following published main71a3067183d30f7b27a7585248e93e9acf945d94. The release adds the two parent-selectable chapters,300 unique MP3s and reviewed content/tests/guards; the unfinished Writing proposal and unrelated drafts are excluded. Repository visibility/history, existing hosting audience and v1.0.0 remain unchanged.
+
+Acceptance already passed:383 tests/50 suites, TypeScript, canonical-content guards, complete decoded/hash bank and synthetic parent/course/phone/keyboard/mute/sibling browser checks. All six guide routes match distinct intended clips. The clean reviewed export dist/qa-six-voices-scenes-dec17 contains4,191 files/283.22MiB, all3,446 MP3+710 WAV hashes and zero model weights. Its index SHA256 is9d211ecf71a8aeef01ad1f8f3b9a37871e9810c94cd679db77444f668ed49c77. Production must be built from tracked source into dist/web, with caches/models/metadata/recordings excluded. Confirm CI, Vercel completion and hosted application/audio bytes after the main push before declaring it live. Family listening, audible screen-reader and actual Android acceptance remain open; the native speech pilot stays disabled. Publication receipts are retained under the private project .cache/release-dec17-* paths.
+
 The user authorized v1, GitHub main and Vercel deployment on 4 November 2026. Target repository: https://github.com/manindersinghb/AALearning.git. Preserve existing remote history and visibility. Do not force-push, change live Supabase or register a hosted Site.
 
 ## Confirmed v1 release — 4 November 2026
