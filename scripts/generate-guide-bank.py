@@ -10,6 +10,7 @@ import re
 import tempfile
 from reading_catalog import reading_catalog
 from reading_extension_catalog import reading_extension_catalog
+from print_first_words_catalog import print_first_words_catalog
 
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "assets/audio/guide-bank"
@@ -282,6 +283,8 @@ def catalogs():
     for cue, line in reading_catalog(read_json(ROOT / "src/data/readingPilot.json")).items():
         add(common, cue, line)
     for cue, line in reading_extension_catalog(read_json(ROOT / "src/data/readingExtension.json")).items():
+        add(common, cue, line)
+    for cue, line in print_first_words_catalog(read_json(ROOT / "src/data/printFirstWords.json")).items():
         add(common, cue, line)
     full = {}
     for guide in GUIDES:

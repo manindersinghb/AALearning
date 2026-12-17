@@ -1,11 +1,13 @@
 import { readingPilot, type ReadingKind, type ReadingGrapheme, type ReadingSoundsLesson, type ReadingBuilderLesson, type ReadingTextsLesson } from './readingPilot';
 import { readingExtension } from './readingExtension';
+import { printFirstWords, type PrintFirstWordsUnit } from './printFirstWords';
 
 type ReadingContent = { lines: Readonly<Record<string, string>>; graphemes: ReadingGrapheme[] };
 export type ReadingLessonDefinition = ReadingContent & (
   { mode: 'sounds'; lesson: ReadingSoundsLesson } |
   { mode: 'builder'; lesson: ReadingBuilderLesson } |
-  { mode: 'texts'; lesson: ReadingTextsLesson }
+  { mode: 'texts'; lesson: ReadingTextsLesson } |
+  { mode: 'word-meaning'; lesson: PrintFirstWordsUnit }
 );
 
 // Parent chapter IDs select an authored unit; no age or completion inference.
@@ -16,5 +18,6 @@ const lessons: Record<ReadingKind, ReadingLessonDefinition> = {
   'more-sound-links': { ...readingExtension, mode: 'sounds', lesson: readingExtension.sounds },
   'more-blend-and-build': { ...readingExtension, mode: 'builder', lesson: readingExtension.builder },
   'more-short-text': { ...readingExtension, mode: 'texts', lesson: readingExtension.texts },
+  'print-first-words': { lines: printFirstWords.lines, graphemes: [], mode: 'word-meaning', lesson: printFirstWords },
 };
 export function readingLessonFor(kind: ReadingKind): ReadingLessonDefinition { return lessons[kind]; }

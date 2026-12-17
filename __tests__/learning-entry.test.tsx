@@ -6,6 +6,7 @@ import { initialState, reducer, restoreState, type Action, type AppState } from 
 import { masteryLevels } from '../src/data/mastery';
 import { readingPilot } from '../src/data/readingPilot';
 import { readingExtension } from '../src/data/readingExtension';
+import { printFirstWords } from '../src/data/printFirstWords';
 
 let mockLearning: { state: AppState; dispatch: React.Dispatch<Action>; loaded: true; saveStatus: 'saved'; error: null; retry: jest.Mock };
 const mockAudio = { play: jest.fn(), playUri: jest.fn(), playCue: jest.fn(), stop: jest.fn(), pause: jest.fn(), resume: jest.fn(), isPlaying: false, isPaused: false, error: null };
@@ -228,4 +229,30 @@ test('a restored later reading start reaches middle sounds, changed spellings an
   expect(screen.getByText('Sound link 1 of 4')).toBeOnTheScreen();
   expect(mockLearning.state.profiles[1]!.englishCourse?.choices[0]?.startChapterId).toBe('more-sound-links');
   expect(mockLearning.state.completions).toHaveLength(0);
+});
+
+test('the real parent-selected print-first entry models then checks pictures explicitly and clears its draft between learners', async () => {
+  const state = fixture(); delete state.profiles[1]!.learningPath;
+  state.profiles[1]!.guideId = 'labrador';
+  state.profiles[1]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'read-and-match' }] };
+  await render(<Harness state={restoreState(JSON.parse(JSON.stringify(state)))} />);
+  expect(screen.queryByRole('button', { name: 'Open chapter: More sounds and letters' })).not.toBeOnTheScreen();
+  await press('Open my English course'); await press(`Start reading: ${printFirstWords.title}`);
+  expect(screen.getByText('See one example')).toBeOnTheScreen();
+  await press('Hear the example');
+  expect(mockAudio.playCue).toHaveBeenLastCalledWith(printFirstWords.model.explanationCue, 'labrador');
+  await press('Try three words together');
+  expect(screen.getByText('Try together 1 of 3')).toBeOnTheScreen();
+  expect(screen.getByRole('button', { name: 'Check my picture' })).toBeDisabled();
+  await fireEvent.press(screen.getByRole('button', { name: /^Choose picture A:/ }));
+  expect(screen.queryByRole('button', { name: 'Next word' })).not.toBeOnTheScreen();
+  await press('Check my picture');
+  expect(screen.getByText(printFirstWords.lines[printFirstWords.guided[0]!.correctCue]!)).toBeOnTheScreen();
+  await press('Next word');
+  expect(screen.getByText('Try together 2 of 3')).toBeOnTheScreen();
+  await press('Close dialog'); await switchTo('Little Explorer'); await switchTo('Big Explorer');
+  await press('Open my English course'); await press(`Start reading: ${printFirstWords.title}`);
+  expect(screen.getByText('See one example')).toBeOnTheScreen();
+  expect(mockLearning.state.completions).toHaveLength(0);
+  expect(mockLearning.state.profiles[1]!.englishCourse?.choices[0]?.startChapterId).toBe('read-and-match');
 });

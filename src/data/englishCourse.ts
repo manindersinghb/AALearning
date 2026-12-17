@@ -84,6 +84,14 @@ export const englishGoals: EnglishGoal[] = [
         readingLessonId: 'more-short-text',
       },
       {
+        id: 'read-and-match',
+        title: 'Read and match',
+        objective: 'Try printed words before their references, match pictures and talk about meaning.',
+        example: 'Read map, then find the picture that shows a place.',
+        lessonIds: [],
+        readingLessonId: 'print-first-words',
+      },
+      {
         id: 'word-patterns',
         title: 'Word patterns',
         objective: 'Notice letters that are written but not heard in familiar words.',

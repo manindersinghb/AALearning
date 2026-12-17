@@ -3,6 +3,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import type { GuideId } from '../data/model';
 import type { ReadingKind, ReadingGrapheme, ReadingSoundsLesson, ReadingBuilderLesson, ReadingTextsLesson } from '../data/readingPilot';
 import { readingLessonFor } from '../data/readingLessons';
+import { PrintFirstWords } from './PrintFirstWords';
 import { useLearning } from '../state/AppProvider';
 import { useLessonAudio } from '../services/AudioProvider';
 import { LearningCheckHeading } from '../ui/LearningCheckHeading';
@@ -148,6 +149,7 @@ function ShortText({ unit, lines, ...props }: Common & LessonContent<ReadingText
 export function ReadingPilot(props: Common & { kind: ReadingKind }) {
   const definition = readingLessonFor(props.kind);
   const key = `${props.guideId}:${props.kind}`;
+  if (definition.mode === 'word-meaning') return <PrintFirstWords key={key} guideId={props.guideId} onBack={props.onBack} />;
   const content = { lines: definition.lines, graphemes: definition.graphemes };
   return definition.mode === 'sounds' ? <SoundLinks key={key} {...props} {...content} unit={definition.lesson} />
     : definition.mode === 'builder' ? <WordBuilder key={key} {...props} {...content} unit={definition.lesson} />
