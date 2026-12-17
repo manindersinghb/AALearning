@@ -1,6 +1,7 @@
 import { readingPilot, type ReadingKind, type ReadingGrapheme, type ReadingSoundsLesson, type ReadingBuilderLesson, type ReadingTextsLesson } from './readingPilot';
 import { readingExtension } from './readingExtension';
 import { printFirstWords, type PrintFirstWordsUnit } from './printFirstWords';
+import { readingScenes } from './readingScenes';
 
 type ReadingContent = { lines: Readonly<Record<string, string>>; graphemes: ReadingGrapheme[] };
 export type ReadingLessonDefinition = ReadingContent & (
@@ -19,5 +20,6 @@ const lessons: Record<ReadingKind, ReadingLessonDefinition> = {
   'more-blend-and-build': { ...readingExtension, mode: 'builder', lesson: readingExtension.builder },
   'more-short-text': { ...readingExtension, mode: 'texts', lesson: readingExtension.texts },
   'print-first-words': { lines: printFirstWords.lines, graphemes: [], mode: 'word-meaning', lesson: printFirstWords },
+  'scene-texts': { ...readingScenes, mode: 'texts', lesson: readingScenes.texts },
 };
 export function readingLessonFor(kind: ReadingKind): ReadingLessonDefinition { return lessons[kind]; }

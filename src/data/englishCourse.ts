@@ -92,6 +92,14 @@ export const englishGoals: EnglishGoal[] = [
         readingLessonId: 'print-first-words',
       },
       {
+        id: 'read-little-scenes',
+        title: 'Read little scenes',
+        objective: 'Read three short scenes and find details about place, order and who can do an action.',
+        example: 'Sam sat on a mat. A cat sat on Sam.',
+        lessonIds: [],
+        readingLessonId: 'scene-texts',
+      },
+      {
         id: 'word-patterns',
         title: 'Word patterns',
         objective: 'Notice letters that are written but not heard in familiar words.',

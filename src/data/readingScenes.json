@@ -1,0 +1,63 @@
+{
+  "graphemes": [],
+  "lines": {
+    "scenes:texts:intro": "Read three little scenes with your grown-up. Try the print before the reference if you like. Look for where something happens, what comes last, and which names belong to an action. You can hear the lines or open help whenever you want.",
+    "scenes:texts:cat-on-sam:reference": "Sam sat on a mat. A cat sat on Sam.",
+    "scenes:texts:cat-on-sam:question": "Where did the cat sit?",
+    "scenes:texts:cat-on-sam:hint": "Look at the last sentence. Find cat, then read the words after sat with your grown-up. Which words tell where the cat sat?",
+    "scenes:texts:cat-on-sam:on-sam": "The cat sat on Sam. Sam sat on a mat in the first sentence, but the last sentence tells where the cat sat. Point to on Sam.",
+    "scenes:texts:cat-on-sam:on-mat": "On a mat tells where Sam sat in the first sentence. Look at the last sentence to find where the cat sat.",
+    "scenes:texts:dan-cap-map:reference": "Dan got a cap. Dan got a map. Dan sat.",
+    "scenes:texts:dan-cap-map:question": "What did Dan get last?",
+    "scenes:texts:dan-cap-map:hint": "Find the two sentences with got. Read them in order with your grown-up. What does the second got sentence say Dan received?",
+    "scenes:texts:dan-cap-map:cap": "Dan got a cap first. Read the next sentence with got to find what he got after the cap. Sitting is the final action, but the question asks what he got last.",
+    "scenes:texts:dan-cap-map:map": "Dan got a map after the cap. The map is the last thing he got in these lines. Dan sat afterward, but sitting is an action, not another thing he got.",
+    "scenes:texts:pam-tim-dig:reference": "Pam can dig. Sam can mop. Pam and Tim can dig.",
+    "scenes:texts:pam-tim-dig:question": "Who can dig in the last sentence?",
+    "scenes:texts:pam-tim-dig:hint": "Read the last sentence with your grown-up. And joins two names before can dig. Point to each name on either side of and.",
+    "scenes:texts:pam-tim-dig:pam-tim": "Pam and Tim can dig in the last sentence. And joins their names so both people belong to can dig. These words tell what they are able to do, not that they have done it.",
+    "scenes:texts:pam-tim-dig:pam-sam": "Sam can mop in the middle sentence. Read the two names joined by and in the last sentence to find who can dig there. The question is about what those lines say."
+  },
+  "texts": {
+    "id": "reading-scene-texts",
+    "title": "Read little scenes",
+    "objective": "Try three print-first scenes and use their sentences to find a place, the last thing received and two people linked to an action.",
+    "introCue": "scenes:texts:intro",
+    "coachText": "Grown-up support: review the eleven earlier letter/sound links m, a, s, t, p, i, n, o, c, d and g, including short a/i/o and hard c/g. Introduce Sam, Dan, Pam and Tim aloud, connect their capitals to lowercase letters, and explain capital A at a sentence start and periods at sentence endings. Before the scenes, model the whole words a, on, and, sat and got with unrelated examples. A introduces one thing; natural unstressed a often has a reduced vowel rather than the earlier short-a sound. On describes a position. And links two names here; its final consonant blend and its natural reduced forms need adult modeling, not a claim that familiar letters alone make it easy. Sat is the past form of sit. Got is the past form of get; use received as its meaning in this scene. Review can as being able to do something, with a clear whole-word model before natural connected speech. Can does not show that an action happened or that two people acted at the same time. These new word uses, consonant blend and connected-speech forms need explicit support even though the child print uses the eleven earlier letters. No isolated sound clips are provided. Questions, hints and feedback use richer supported language outside that controlled child print. Read each scene before optional Hear these lines when useful, then point to the sentence that supports the answer. A reference or correct choice does not demonstrate independent reading, spoken pronunciation or fluency. Respect home-accent differences. Invite the child to tell or act out a different little scene afterward, with no speech score or required recording.",
+    "passages": [
+      {
+        "id": "cat-on-sam",
+        "text": "Sam sat on a mat. A cat sat on Sam.",
+        "referenceCue": "scenes:texts:cat-on-sam:reference",
+        "questionCue": "scenes:texts:cat-on-sam:question",
+        "hintCue": "scenes:texts:cat-on-sam:hint",
+        "choices": [
+          { "id": "on-sam", "text": "on Sam", "correct": true, "feedbackCue": "scenes:texts:cat-on-sam:on-sam" },
+          { "id": "on-mat", "text": "on a mat", "correct": false, "feedbackCue": "scenes:texts:cat-on-sam:on-mat" }
+        ]
+      },
+      {
+        "id": "dan-cap-map",
+        "text": "Dan got a cap. Dan got a map. Dan sat.",
+        "referenceCue": "scenes:texts:dan-cap-map:reference",
+        "questionCue": "scenes:texts:dan-cap-map:question",
+        "hintCue": "scenes:texts:dan-cap-map:hint",
+        "choices": [
+          { "id": "cap", "text": "a cap", "correct": false, "feedbackCue": "scenes:texts:dan-cap-map:cap" },
+          { "id": "map", "text": "a map", "correct": true, "feedbackCue": "scenes:texts:dan-cap-map:map" }
+        ]
+      },
+      {
+        "id": "pam-tim-dig",
+        "text": "Pam can dig. Sam can mop. Pam and Tim can dig.",
+        "referenceCue": "scenes:texts:pam-tim-dig:reference",
+        "questionCue": "scenes:texts:pam-tim-dig:question",
+        "hintCue": "scenes:texts:pam-tim-dig:hint",
+        "choices": [
+          { "id": "pam-tim", "text": "Pam and Tim", "correct": true, "feedbackCue": "scenes:texts:pam-tim-dig:pam-tim" },
+          { "id": "pam-sam", "text": "Pam and Sam", "correct": false, "feedbackCue": "scenes:texts:pam-tim-dig:pam-sam" }
+        ]
+      }
+    ]
+  }
+}

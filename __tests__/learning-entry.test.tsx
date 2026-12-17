@@ -7,6 +7,7 @@ import { masteryLevels } from '../src/data/mastery';
 import { readingPilot } from '../src/data/readingPilot';
 import { readingExtension } from '../src/data/readingExtension';
 import { printFirstWords } from '../src/data/printFirstWords';
+import { readingScenes } from '../src/data/readingScenes';
 
 let mockLearning: { state: AppState; dispatch: React.Dispatch<Action>; loaded: true; saveStatus: 'saved'; error: null; retry: jest.Mock };
 const mockAudio = { play: jest.fn(), playUri: jest.fn(), playCue: jest.fn(), stop: jest.fn(), pause: jest.fn(), resume: jest.fn(), isPlaying: false, isPaused: false, error: null };
@@ -255,4 +256,28 @@ test('the real parent-selected print-first entry models then checks pictures exp
   expect(screen.getByText('See one example')).toBeOnTheScreen();
   expect(mockLearning.state.completions).toHaveLength(0);
   expect(mockLearning.state.profiles[1]!.englishCourse?.choices[0]?.startChapterId).toBe('read-and-match');
+});
+
+test('a saved scene reading start opens the three passages and preserves the sibling course without recording progress', async () => {
+  const state = fixture(); delete state.profiles[1]!.learningPath;
+  state.profiles[1]!.guideId = 'doraemon';
+  state.profiles[1]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'read-little-scenes' }] };
+  state.profiles[0]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'read-and-match' }] };
+  await render(<Harness state={restoreState(JSON.parse(JSON.stringify(state)))} />);
+  expect(screen.queryByRole('button', { name: 'Open chapter: Read and match' })).not.toBeOnTheScreen();
+  await press('Open my English course'); await press(`Start reading: ${readingScenes.texts.title}`);
+  expect(mockAudio.playCue).not.toHaveBeenCalled();
+  for (const [index, passage] of readingScenes.texts.passages.entries()) {
+    expect(screen.getByText(passage.text)).toBeOnTheScreen();
+    await press('Explore the question');
+    await press(passage.choices.find(choice => choice.correct)!.text);
+    await press(index === readingScenes.texts.passages.length - 1 ? 'Read the scenes again' : 'Next passage');
+  }
+  expect(screen.getByText(readingScenes.texts.passages[0]!.text)).toBeOnTheScreen();
+  await press('Close dialog'); await switchTo('Little Explorer');
+  await press('Open my English course'); await press(`Start reading: ${printFirstWords.title}`);
+  expect(screen.getByText('See one example')).toBeOnTheScreen();
+  expect(mockLearning.state.completions).toHaveLength(0);
+  expect(mockLearning.state.profiles[1]!.englishCourse?.choices[0]?.startChapterId).toBe('read-little-scenes');
+  expect(mockLearning.state.profiles[0]!.englishCourse?.choices[0]?.startChapterId).toBe('read-and-match');
 });

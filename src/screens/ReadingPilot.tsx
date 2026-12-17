@@ -23,9 +23,9 @@ type Common = { guideId: GuideId; onBack: () => void };
 type Lines = Readonly<Record<string, string>>;
 type LessonContent<T> = { unit: T; lines: Lines; graphemes: ReadingGrapheme[] };
 
-function ReadingFrame({ title, objective, introCue, coachText, announcement, voice, guideId, onBack, onSupport, lines, children }: Common & {
+function ReadingFrame({ title, objective, introCue, coachText, announcement, voice, guideId, onBack, onSupport, lines, children, referenceNotice }: Common & {
   title: string; objective: string; introCue: string; coachText: string; announcement: string;
-  voice: Voice; lines: Lines; onSupport?: () => void; children: React.ReactNode;
+  voice: Voice; lines: Lines; onSupport?: () => void; children: React.ReactNode; referenceNotice?: string;
 }) {
   const [coach, setCoach] = useState(false);
   return <View style={{ gap: 15 }}>
@@ -37,7 +37,7 @@ function ReadingFrame({ title, objective, introCue, coachText, announcement, voi
       <Mascot size={66} guideId={guideId} floating={false} mood={voice.isPlaying ? 'listening' : 'thinking'} />
       <Label style={[s.body, { flex: 1 }]}>{lines[introCue]}</Label>
     </View>
-    <Label style={{ fontSize: 13, lineHeight: 20 }}>Word buttons say the whole word. A grown-up can help you model the individual sounds.</Label>
+    <Label style={{ fontSize: 13, lineHeight: 20 }}>{referenceNotice ?? 'Word buttons say the whole word. A grown-up can help you model the individual sounds.'}</Label>
     {children}
     <Button secondary onPress={() => { setCoach(!coach); if (!coach) onSupport?.(); }}>{coach ? 'Hide grown-up sound guide' : 'Grown-up sound guide'}</Button>
     {coach && <Label style={s.feedback}>{coachText}</Label>}
@@ -127,8 +127,9 @@ function ShortText({ unit, lines, ...props }: Common & LessonContent<ReadingText
   const [referenceUsed, setReferenceUsed] = useState(false), [hintUsed, setHintUsed] = useState(false), [hint, setHint] = useState(false);
   const passage = unit.passages[index]!;
   const choice = passage.choices.find(item => item.id === selected);
+  const nextLabel = unit.passages.length > 2 ? (index === unit.passages.length - 1 ? 'Read the scenes again' : 'Next passage') : 'Try the other passage';
   const next = () => { voice.stop(); setIndex((index + 1) % unit.passages.length); setQuestion(false); setSelected(null); setReferenceUsed(false); setHintUsed(false); setHint(false); };
-  return <ReadingFrame key={passage.id} {...props} {...unit} lines={lines} voice={voice} onSupport={() => setHintUsed(true)} announcement={`${unit.title} · ${question ? 'Question' : 'Read first'} · Passage ${index + 1}`}>
+  return <ReadingFrame key={passage.id} {...props} {...unit} lines={lines} voice={voice} onSupport={() => setHintUsed(true)} referenceNotice="Reading references say the whole printed passage. Try the print first, with grown-up help whenever useful." announcement={`${unit.title} · ${question ? 'Question' : 'Read first'} · Passage ${index + 1}`}>
     <Heading style={{ fontSize: 21 }}>Read before the reference, if you like</Heading>
     <View style={s.paper}><Label style={s.print}>{passage.text}</Label></View>
     <Button secondary icon="sound" onPress={() => { setReferenceUsed(true); voice.hear(passage.referenceCue); }}>Hear these lines</Button>
@@ -140,7 +141,7 @@ function ShortText({ unit, lines, ...props }: Common & LessonContent<ReadingText
       {voice.sound && <Button secondary onPress={() => voice.hear(passage.questionCue)}>Hear the question</Button>}
       {passage.choices.map(item => <Button key={item.id} secondary={selected !== item.id} label={`${item.text}${selected === item.id ? ', selected' : ''}`} onPress={() => { setSelected(item.id); if (!item.correct) setHintUsed(true); voice.hear(item.feedbackCue); }}>{item.text}</Button>)}
       {choice && <Label accessibilityLiveRegion="polite" style={s.feedback}>{lines[choice.feedbackCue]}</Label>}
-      {choice?.correct && <><Label style={s.body}>Talk with your grown-up about how you read the lines. Try taking turns.</Label><Button onPress={next}>Try the other passage</Button></>}
+      {choice?.correct && <><Label style={s.body}>{unit.passages.length > 2 ? 'Tell or act out a different little scene with your grown-up.' : 'Talk with your grown-up about how you read the lines. Try taking turns.'}</Label><Button onPress={next}>{nextLabel}</Button></>}
     </>}
     <Button secondary onPress={() => { voice.stop(); setQuestion(false); setSelected(null); setHint(false); }}>Reset this passage</Button>
   </ReadingFrame>;
