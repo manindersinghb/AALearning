@@ -1,5 +1,13 @@
 # GitHub and Vercel release
 
+## Ask, clarify and explain — 18 December 2026
+
+Maninder explicitly requested: "Go ahead and push this to Vercel and merge it to main in GitHub." This authorizes the verified Ask, clarify and explain checkpoint04ba964919d24ceb0ba18bcf2f9c662fc5aafb64 and its release documentation through the existing GitHub-main-to-Vercel pipeline. This supersedes earlier private-only hold statements for this exact snapshot. Remote maind02af1772486373fa60968b1a550671334fbfb32 is its ancestor; current GitHub CI and Vercel deployment succeeded and identify the existing b2-b-lead-generation-engine/aalearning project and https://aalearning.vercel.app/. Fast-forward without rewriting history; preserve repository visibility, hosting audience and v1.0.0. Do not stage concurrent Writing spec/tail, unrelated root drafts, caches, models, credentials or family recordings. The application's completed414-test/52-suite, final66 affected checks/TypeScript,15 post-bank audio checks,7 Python guards, full decoded bank/export and actual isolated browser acceptance remain applicable because application source has not changed. Publish only dist/web through the existing tracked Git build. Record exact main source, GitHub CI/Vercel completion and hosted application/228 new audio hashes before declaring the release live. Family listening, audible screen-reader and real Android gates remain open; the speech pilot stays disabled. Continue later curriculum work privately until its applicable review and release authorization.
+
+Reviewed export: dist/qa-six-voices-talk-dec18,4,419 files/290.07MiB,3,674 MP3+710 WAV,zero model weights. Index SHA25643be9ee14a273490f7bc2714b704e6d61507d7d397ecd85ed97505f2617b2620. Full bank3,722 guide/cue entries/3,674 unique MP3s/99,586,920 bytes, including228 new files/7,109,280 bytes; all3,494 previous records and settings preserved. Deployment and hosted acceptance are pending until evidence is recorded after the authorized push.
+
+
+
 ## Read and match plus Read little scenes — 17 December 2026
 
 Maninder explicitly approved merging the verified private browser update to GitHub main and publishing through the existing Vercel project. This supersedes the private V2 publication hold for this snapshot. Application source is e5cb53e03e9bf2eee469d696f455e066f9709704, following published main71a3067183d30f7b27a7585248e93e9acf945d94. The release adds the two parent-selectable chapters,300 unique MP3s and reviewed content/tests/guards; the unfinished Writing proposal and unrelated drafts are excluded. Repository visibility/history, existing hosting audience and v1.0.0 remain unchanged.

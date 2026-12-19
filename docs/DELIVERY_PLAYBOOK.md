@@ -3,6 +3,11 @@
 Last updated: 2026-12-18. Owner: Maninder. This is the working checklist for every human or agent iteration in this checkout.
 
 ## Current priority: parent-directed English courses, private V2
+## December18 conversation publication authorization
+
+Maninder explicitly requested: "Go ahead and push this to Vercel and merge it to main in GitHub." This authorizes the verified Ask, clarify and explain checkpoint04ba964919d24ceb0ba18bcf2f9c662fc5aafb64 and its release documentation through the existing GitHub-main-to-Vercel pipeline. This supersedes earlier private-only hold statements for this exact snapshot. Remote maind02af1772486373fa60968b1a550671334fbfb32 is its ancestor; current GitHub CI and Vercel deployment succeeded and identify the existing b2-b-lead-generation-engine/aalearning project and https://aalearning.vercel.app/. Fast-forward without rewriting history; preserve repository visibility, hosting audience and v1.0.0. Do not stage concurrent Writing spec/tail, unrelated root drafts, caches, models, credentials or family recordings. The application's completed414-test/52-suite, final66 affected checks/TypeScript,15 post-bank audio checks,7 Python guards, full decoded bank/export and actual isolated browser acceptance remain applicable because application source has not changed. Publish only dist/web through the existing tracked Git build. Record exact main source, GitHub CI/Vercel completion and hosted application/228 new audio hashes before declaring the release live. Family listening, audible screen-reader and real Android gates remain open; the speech pilot stays disabled. Continue later curriculum work privately until its applicable review and release authorization.
+
+
 
 ## Ask, clarify and explain — December18, 2026
 
