@@ -18,6 +18,8 @@ import { LearningCheckHeading } from '../ui/LearningCheckHeading';
 import { ReadingPilot } from './ReadingPilot';
 import type { ReadingKind } from '../data/readingPilot';
 import { readingLessonFor } from '../data/readingLessons';
+import { ConversationPractice } from './ConversationPractice';
+import { conversationPractice } from '../data/conversationPractice';
 
 export type EnglishCourseHandle = { openStart: () => void };
 export const EnglishCourseShelf = forwardRef<EnglishCourseHandle, { openActivity: (id: string) => void }>(function EnglishCourseShelf({ openActivity }, ref) {
@@ -29,12 +31,13 @@ export const EnglishCourseShelf = forwardRef<EnglishCourseHandle, { openActivity
   const [showGrammar, setShowGrammar] = useState(false);
   const [workshopId, setWorkshopId] = useState<string | null>(null);
   const [readingKind, setReadingKind] = useState<ReadingKind | null>(null);
+  const [conversationOpen, setConversationOpen] = useState(false);
   const [returningToChoices, setReturningToChoices] = useState(false);
-  useEffect(() => { setSelected(null); setShowGrammar(false); setWorkshopId(null); setReadingKind(null); setReturningToChoices(false); }, [profile?.id, profile?.englishCourse]);
+  useEffect(() => { setSelected(null); setShowGrammar(false); setWorkshopId(null); setReadingKind(null); setConversationOpen(false); setReturningToChoices(false); }, [profile?.id, profile?.englishCourse]);
   const keyFor = (chapter: typeof chapters[number]) => chapter.goalId + ':' + chapter.id;
   const chapter = chapters.find(item => keyFor(item) === selected);
   const workshop = workshopId ? workshopById(workshopId) : undefined;
-  const openChapter = (key: string) => { audio.stop(); setWorkshopId(null); setReadingKind(null); setReturningToChoices(false); setSelected(key); };
+  const openChapter = (key: string) => { audio.stop(); setWorkshopId(null); setReadingKind(null); setConversationOpen(false); setReturningToChoices(false); setSelected(key); };
   useImperativeHandle(ref, () => ({ openStart() { if (chapters[0]) openChapter(keyFor(chapters[0])); } }));
   if (!profile || !chapters.length) return null;
 
@@ -53,9 +56,16 @@ export const EnglishCourseShelf = forwardRef<EnglishCourseHandle, { openActivity
       {showGrammar && <MasteryLevels key={profile.id} openActivity={openActivity} />}
     </>}
     {chapter && <ModalShell visible onClose={() => setSelected(null)} title={chapter.title} subtitle={chapter.goalTitle}>
-      {readingKind ? <ReadingPilot key={`${profile.id}:${profile.guideId}:${readingKind}`} kind={readingKind} guideId={profile.guideId} onBack={() => { setReturningToChoices(true); setReadingKind(null); }} /> : workshop ? <SentenceWorkshop key={`${profile.id}:${profile.guideId}:${workshop.id}:${profile.englishCourse?.workshopMode}`} lesson={workshop} guideId={profile.guideId} mode={profile.englishCourse?.workshopMode ?? 'supported'} onBack={() => { setReturningToChoices(true); setWorkshopId(null); }} /> : <>
+      {conversationOpen ? <ConversationPractice key={`${profile.id}:${profile.guideId}:conversation:${profile.englishCourse?.workshopMode}`} guideId={profile.guideId} mode={profile.englishCourse?.workshopMode ?? 'supported'} onBack={() => { setReturningToChoices(true); setConversationOpen(false); }} /> : readingKind ? <ReadingPilot key={`${profile.id}:${profile.guideId}:${readingKind}`} kind={readingKind} guideId={profile.guideId} onBack={() => { setReturningToChoices(true); setReadingKind(null); }} /> : workshop ? <SentenceWorkshop key={`${profile.id}:${profile.guideId}:${workshop.id}:${profile.englishCourse?.workshopMode}`} lesson={workshop} guideId={profile.guideId} mode={profile.englishCourse?.workshopMode ?? 'supported'} onBack={() => { setReturningToChoices(true); setWorkshopId(null); }} /> : <>
       <Label style={{ lineHeight: 23 }}>{chapter.objective}</Label>
       <Label style={{ lineHeight: 23 }}>{chapter.example}</Label>
+      {chapter.conversationLessonId && <View style={{ gap: 10 }}>
+        <LearningCheckHeading announcement="Choose conversation practice" autoFocus={returningToChoices}>
+          <Heading style={{ fontSize: 21 }}>Conversation practice</Heading>
+          <Label>Ask, add a detail and give a reason, then try your own exchange together.</Label>
+        </LearningCheckHeading>
+        <Button onPress={() => { audio.stop(); setConversationOpen(true); }}>{`Start conversation: ${conversationPractice.title}`}</Button>
+      </View>}
       {chapter.readingLessonId && <View style={{ gap: 10 }}>
         <LearningCheckHeading announcement="Choose reading practice" autoFocus={returningToChoices}>
           <Heading style={{ fontSize: 21 }}>Reading together</Heading>

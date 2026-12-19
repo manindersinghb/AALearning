@@ -54,7 +54,7 @@ function EnglishCourseEditor({ profileId }: { profileId: string }) {
           <Label style={{ fontSize: 12, lineHeight: 20 }}>{`Example: ${chapter.example}`}</Label>
         </View>;
       }) : <Label style={{ fontSize: 13 }}>No English course chosen yet. You can keep browsing lessons or choose a starting point here.</Label>}
-      {current && <Label style={{ fontSize: 13 }}>{`Sentence Workshop: ${current.workshopMode === 'challenge' ? 'Fresh challenge' : 'Support first'}`}</Label>}
+      {current && <Label style={{ fontSize: 13 }}>{`Sentence & conversation practice: ${current.workshopMode === 'challenge' ? 'Fresh challenge' : 'Support first'}`}</Label>}
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 9 }}>
         <Button secondary disabled={disabled} onPress={begin}>{current ? 'Edit English course' : 'Choose English goals'}</Button>
         {current && <Button secondary disabled={disabled} onPress={() => {
@@ -86,10 +86,10 @@ function EnglishCourseEditor({ profileId }: { profileId: string }) {
         </View>;
       })}
       {goals.some(goal => goal === 'sentences' || goal === 'conversation') && <View style={{ gap: 9 }}>
-        <Heading style={{ fontSize: 19 }}>Sentence Workshop starting style</Heading>
+        <Heading style={{ fontSize: 19 }}>Sentence & conversation starting style</Heading>
         {([
-          ['supported', 'Support first', 'See an example, build together, then try a fresh sentence.'],
-          ['challenge', 'Fresh challenge', 'Start with a fresh sentence. Examples and hints are always available.'],
+          ['supported', 'Support first', 'See an example, practice together, then try a new sentence or conversation.'],
+          ['challenge', 'Fresh challenge', 'Start with a new sentence or conversation. Examples and hints are always available.'],
         ] as const).map(([mode, title, description]) => <Pressable key={mode} accessibilityRole="radio" accessibilityLabel={title} accessibilityState={{ checked: workshopMode === mode, disabled }} aria-checked={workshopMode === mode} aria-disabled={disabled} disabled={disabled} onPress={() => { if (!disabled) setWorkshopMode(mode); }} style={{ padding: 14, minHeight: 58, borderRadius: 14, borderWidth: 1, borderColor: workshopMode === mode ? colors.green : colors.line, backgroundColor: workshopMode === mode ? colors.mint : '#FFFFFF', gap: 5 }}>
           <Label style={{ fontFamily: fonts.bold }}>{title}</Label><Label style={{ lineHeight: 21 }}>{description}</Label>
         </Pressable>)}

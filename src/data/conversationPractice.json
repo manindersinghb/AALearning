@@ -1,0 +1,157 @@
+{
+  "id": "ask-clarify-explain",
+  "title": "Ask, clarify and explain",
+  "objective": "Make a useful request, answer a question with a clear detail and connect a reason with because.",
+  "intro": { "cue": "talk:intro", "text": "Let's take turns. Ask, add a detail and explain why. Build a reply, then try saying it with your grown-up. The buttons check your written choice." },
+  "model": {
+    "context": "You are drawing the sky and want to borrow a blue pencil. Watch how one request grows through three short turns.",
+    "turns": [
+      {
+        "id": "model-pencil-ask", "role": "ask",
+        "prompt": { "cue": "talk:model:ask:prompt", "text": "How could you ask to borrow a pencil?" },
+        "response": { "cue": "talk:model:ask:response", "text": "Could I borrow a pencil, please?" }
+      },
+      {
+        "id": "model-pencil-clarify", "role": "clarify",
+        "prompt": { "cue": "talk:model:clarify:prompt", "text": "Which pencil would you like?" },
+        "response": { "cue": "talk:model:clarify:response", "text": "The blue pencil, please." }
+      },
+      {
+        "id": "model-pencil-explain", "role": "explain",
+        "prompt": { "cue": "talk:model:explain:prompt", "text": "Why do you need it?" },
+        "response": { "cue": "talk:model:explain:response", "text": "I need it because I am drawing the sky." }
+      }
+    ]
+  },
+  "guided": {
+    "id": "library-book",
+    "context": { "cue": "talk:library-book:context", "text": "At the library, you would like to borrow the blue book about oceans. You want to learn about sea animals." },
+    "turns": [
+      {
+        "id": "library-book-ask", "role": "ask",
+        "prompt": { "cue": "talk:library-book:ask:prompt", "text": "What could you ask to borrow a book here? Build a request with Could I and please." },
+        "tiles": [
+          { "id": "borrow", "text": "borrow" }, { "id": "please", "text": "please?" },
+          { "id": "could", "text": "Could I" }, { "id": "extra", "text": "yesterday" },
+          { "id": "book", "text": "a book," }
+        ],
+        "acceptedOrders": [["could", "borrow", "book", "please"]],
+        "hint": { "cue": "talk:library-book:ask:hint", "text": "Begin with Could I. Say what you want to borrow, then finish with please. Leave yesterday out of this request." },
+        "explanation": { "cue": "talk:library-book:ask:explanation", "text": "That request tells the other person what you would like to borrow. Please can help make a friendly request." }
+      },
+      {
+        "id": "library-book-clarify", "role": "clarify",
+        "prompt": { "cue": "talk:library-book:clarify:prompt", "text": "Which book would you like? Describe the book in this scene by its color, what it is about, or both." },
+        "tiles": [
+          { "id": "book", "text": "book," }, { "id": "the", "text": "The" },
+          { "id": "blue", "text": "The blue" }, { "id": "please", "text": "please." },
+          { "id": "extra", "text": "red pencil," }, { "id": "oceans", "text": "book about oceans," }
+        ],
+        "acceptedOrders": [["blue", "book", "please"], ["the", "oceans", "please"], ["blue", "oceans", "please"]],
+        "hint": { "cue": "talk:library-book:clarify:hint", "text": "Describe the book by its blue color or its ocean topic. You can also put both details into one clear description." },
+        "explanation": { "cue": "talk:library-book:clarify:explanation", "text": "That detail helps identify the book. Its blue color or its ocean topic can make your request clearer." }
+      },
+      {
+        "id": "library-book-explain", "role": "explain",
+        "prompt": { "cue": "talk:library-book:explain:prompt", "text": "Why would you like that book? Use because and the reason from this scene." },
+        "tiles": [
+          { "id": "animals", "text": "about sea animals." }, { "id": "want", "text": "I would like it" },
+          { "id": "extra", "text": "before breakfast." }, { "id": "because", "text": "because" },
+          { "id": "learn", "text": "I want to learn" }
+        ],
+        "acceptedOrders": [["want", "because", "learn", "animals"]],
+        "hint": { "cue": "talk:library-book:explain:hint", "text": "Start with I would like it. Because introduces your reason: you want to learn about sea animals." },
+        "explanation": { "cue": "talk:library-book:explain:explanation", "text": "Because connects wanting the book with learning about sea animals. Your reason explains why this book would be useful." }
+      }
+    ]
+  },
+  "fresh": [
+    {
+      "id": "park-game",
+      "context": { "cue": "talk:park-game:context", "text": "Your friends are playing a ball game by the big tree. They are using a red ball. You would like to join because you enjoy playing with friends." },
+      "turns": [
+        {
+          "id": "park-game-ask", "role": "ask",
+          "prompt": { "cue": "talk:park-game:ask:prompt", "text": "What could you ask to join this game? Make a request with May I and please." },
+          "tiles": [
+            { "id": "game", "text": "the game," }, { "id": "join", "text": "join" },
+            { "id": "extra", "text": "next week." }, { "id": "please", "text": "please?" },
+            { "id": "may", "text": "May I" }
+          ],
+          "acceptedOrders": [["may", "join", "game", "please"]],
+          "hint": { "cue": "talk:park-game:ask:hint", "text": "Begin with May I. Join means take part in the game. Finish your request with please; leave next week out." },
+          "explanation": { "cue": "talk:park-game:ask:explanation", "text": "This request asks to take part in the game. Join fits an activity you want to do with other people." }
+        },
+        {
+          "id": "park-game-clarify", "role": "clarify",
+          "prompt": { "cue": "talk:park-game:clarify:prompt", "text": "Which game do you mean? Identify it by its place, the ball it uses, or both." },
+          "tiles": [
+            { "id": "tree", "text": "by the big tree" }, { "id": "game", "text": "game" },
+            { "id": "the", "text": "The" }, { "id": "extra", "text": "in the kitchen." },
+            { "id": "red", "text": "with the red ball" }, { "id": "ball-game", "text": "ball game" },
+            { "id": "end", "text": "." }
+          ],
+          "acceptedOrders": [["the", "ball-game", "tree", "end"], ["the", "game", "red", "end"], ["the", "game", "tree", "end"], ["the", "ball-game", "red", "end"], ["the", "ball-game", "tree", "red", "end"], ["the", "ball-game", "red", "tree", "end"], ["the", "game", "tree", "red", "end"], ["the", "game", "red", "tree", "end"]],
+          "hint": { "cue": "talk:park-game:clarify:hint", "text": "The game is by the big tree and uses a red ball. Give either detail, or both, and finish with a period. The kitchen is not in this scene." },
+          "explanation": { "cue": "talk:park-game:clarify:explanation", "text": "That detail identifies the game. A place or a detail about what people are using can help someone understand which activity you mean." }
+        },
+        {
+          "id": "park-game-explain", "role": "explain",
+          "prompt": { "cue": "talk:park-game:explain:prompt", "text": "Why would you like to join? Use because to connect your request with the reason in this scene." },
+          "tiles": [
+            { "id": "because", "text": "because" }, { "id": "friends", "text": "with friends." },
+            { "id": "like", "text": "I would like to join" }, { "id": "extra", "text": "under the sink." },
+            { "id": "enjoy", "text": "I enjoy playing" }
+          ],
+          "acceptedOrders": [["like", "because", "enjoy", "friends"]],
+          "hint": { "cue": "talk:park-game:explain:hint", "text": "Begin with I would like to join. After because, give the reason about enjoying play with friends." },
+          "explanation": { "cue": "talk:park-game:explain:explanation", "text": "This reason explains why joining matters to you. Because links the request to enjoying play with friends." }
+        }
+      ]
+    },
+    {
+      "id": "poster-brush",
+      "context": { "cue": "talk:poster-brush:context", "text": "You are painting a poster. You need the large paintbrush by the paint tray to cover a wide part of the poster." },
+      "turns": [
+        {
+          "id": "poster-brush-ask", "role": "ask",
+          "prompt": { "cue": "talk:poster-brush:ask:prompt", "text": "What could you ask to borrow the tool you need? Build a request for a paintbrush with Could I and please." },
+          "tiles": [
+            { "id": "please", "text": "please?" }, { "id": "brush", "text": "a paintbrush," },
+            { "id": "extra", "text": "after bedtime." }, { "id": "could", "text": "Could I" },
+            { "id": "borrow", "text": "borrow" }
+          ],
+          "acceptedOrders": [["could", "borrow", "brush", "please"]],
+          "hint": { "cue": "talk:poster-brush:ask:hint", "text": "Begin with Could I. Ask to borrow a paintbrush and finish with please. After bedtime does not belong to the request for this scene." },
+          "explanation": { "cue": "talk:poster-brush:ask:explanation", "text": "The request names the tool you need. Borrow means use something for a while and return it." }
+        },
+        {
+          "id": "poster-brush-clarify", "role": "clarify",
+          "prompt": { "cue": "talk:poster-brush:clarify:prompt", "text": "Which brush would you like? Name its size, where it is in this scene, or both." },
+          "tiles": [
+            { "id": "the", "text": "The" }, { "id": "large", "text": "The large" },
+            { "id": "please", "text": "please." }, { "id": "tray", "text": "brush by the paint tray," },
+            { "id": "extra", "text": "tiny spoon," }, { "id": "brush", "text": "brush," }
+          ],
+          "acceptedOrders": [["large", "brush", "please"], ["the", "tray", "please"], ["large", "tray", "please"]],
+          "hint": { "cue": "talk:poster-brush:clarify:hint", "text": "Describe the brush by its large size, its place by the paint tray, or both. A spoon is a different tool." },
+          "explanation": { "cue": "talk:poster-brush:clarify:explanation", "text": "That detail helps the other person find the brush. Its size or its place can make your request clearer." }
+        },
+        {
+          "id": "poster-brush-explain", "role": "explain",
+          "prompt": { "cue": "talk:poster-brush:explain:prompt", "text": "Why do you need that brush? Use because to connect needing it with what you are making." },
+          "tiles": [
+            { "id": "poster", "text": "a poster." }, { "id": "need", "text": "I need it" },
+            { "id": "because", "text": "because" }, { "id": "extra", "text": "to catch a ball." },
+            { "id": "painting", "text": "I am painting" }
+          ],
+          "acceptedOrders": [["need", "because", "painting", "poster"]],
+          "hint": { "cue": "talk:poster-brush:explain:hint", "text": "Start with I need it. Because introduces your reason: you are painting a poster." },
+          "explanation": { "cue": "talk:poster-brush:explain:explanation", "text": "Because links the brush to your purpose. Painting a poster explains why you need it in this scene." }
+        }
+      ]
+    }
+  ],
+  "ending": { "cue": "talk:ending", "text": "Take turns with your grown-up in a different situation. Make a request, answer a question about it and give a reason. Your grown-up can listen to your own words." },
+  "coachText": "Grown-up support: this is a sentence and conversation activity, not a beginner decoding text. Read the scene and phrase cards together when useful. The guide models another person's short turn; the example replies are models, not recordings of your child. Could I and May I can introduce a request for permission. Please is one way to make a friendly request, but these are not the only polite English forms. Direct language can be useful in an emergency; do not teach that a person is unkind simply because a request does not use this practice frame. Borrow means use something temporarily and return it; join means take part in an activity. Which asks for a useful identifying detail. Because connects an idea with a reason, and that reason should fit the scene. Color, topic, place or size can clarify a request; one detail or a combination can work. Each detail turn accepts several descriptions of the same intended object or game. Choose details that fit the scene and leave unrelated phrases out. A generic reply such as the book can be grammatical while still needing a detail for this practice question. Later, take both roles in an original exchange without requiring the example's exact words. Phrase-card checks concern the authored written task; they do not establish that the child spoke, understood independently or used fluent English. There is no speech recognition or pronunciation score in this lesson. A grown-up can listen to voluntary spoken practice. The references offer one General American model; respect home-accent and dialect differences. Keep help available and compare meaning without ranking children."
+}

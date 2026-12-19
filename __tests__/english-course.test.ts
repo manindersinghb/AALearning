@@ -7,6 +7,7 @@ import teacherOne from '../src/data/teacherLesson.json';
 import teacherTwo from '../src/data/teacherLevelTwo.json';
 import teacherThree from '../src/data/teacherLevelThree.json';
 import { readingLessonFor } from '../src/data/readingLessons';
+import { conversationPractice, conversationLines } from '../src/data/conversationPractice';
 
 const selection: EnglishCourseSelection = {
   choices: [
@@ -25,11 +26,18 @@ test('every offered chapter has a specific objective and real bundled practice',
     expect(chapter.title.trim().length).toBeGreaterThan(0);
     expect(chapter.objective.trim().length).toBeGreaterThan(0);
     expect(chapter.example.trim().length).toBeGreaterThan(0);
-    expect(chapter.lessonIds.length > 0 || chapter.teacherLevel !== undefined || chapter.readingLessonId !== undefined).toBe(true);
+    expect(chapter.lessonIds.length > 0 || chapter.teacherLevel !== undefined || chapter.readingLessonId !== undefined || chapter.conversationLessonId !== undefined).toBe(true);
     if (chapter.readingLessonId) {
       const definition = readingLessonFor(chapter.readingLessonId);
       expect(definition.lesson.title.trim()).not.toBe('');
       expect(definition.lines[definition.lesson.introCue]?.trim().length).toBeGreaterThan(0);
+    }
+    if (chapter.conversationLessonId) {
+      expect(chapter.conversationLessonId).toBe(conversationPractice.id);
+      expect(conversationPractice.guided.turns.map(turn => turn.role)).toEqual(['ask', 'clarify', 'explain']);
+      expect(conversationPractice.fresh).toHaveLength(2);
+      expect(conversationLines()).toHaveLength(38);
+      expect(conversationLines().every(line => line.cue.startsWith('talk:') && line.text.trim().length > 0)).toBe(true);
     }
     expect(new Set(chapter.lessonIds).size).toBe(chapter.lessonIds.length);
     for (const id of chapter.lessonIds) {

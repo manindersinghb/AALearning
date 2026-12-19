@@ -14,6 +14,7 @@ export type EnglishChapter = {
   teacherLevel?: 1 | 2 | 3;
   workshopLessonIds?: string[];
   readingLessonId?: ReadingKind;
+  conversationLessonId?: 'ask-clarify-explain';
 };
 export type EnglishGoal = {
   id: EnglishGoalId;
@@ -153,6 +154,14 @@ export const englishGoals: EnglishGoal[] = [
         example: 'Could you say that again, please?',
         lessonIds: ['english-helpful-phrases', 'english-words-in-the-world'],
         workshopLessonIds: ['ask-and-explain'],
+      },
+      {
+        id: 'ask-clarify-explain',
+        title: 'Ask, clarify and explain',
+        objective: 'Take turns making a request, adding a useful detail and explaining a reason.',
+        example: 'Could I borrow a pencil, please? Which pencil? The blue pencil, please.',
+        lessonIds: [],
+        conversationLessonId: 'ask-clarify-explain',
       },
       {
         id: 'explain-stories',
