@@ -1,8 +1,19 @@
 # AA Learning delivery playbook
 
-Last updated: 2026-12-18. Owner: Maninder. This is the working checklist for every human or agent iteration in this checkout.
+Last updated: 2026-12-19. Owner: Maninder. This is the working checklist for every human or agent iteration in this checkout.
 
 ## Current priority: parent-directed English courses, private V2
+
+## Tell, explain and imagine — December19, 2026
+
+**Verified and ready for private browser review:** Tell, explain and imagine adds a short model, guided story and two fresh story sets. Each set supports arranging three events, explaining a reason with a story clue and trying one of two coherent action/because plans when the situation changes. Parent-selected Support first/Fresh challenge remains revisitable. Written choices are not speech, independent-reading or fluency results. Production remainsd183e65; this new unit stays private for review.
+
+- Source: full447 tests/54 suites and TypeScript passed; final long-card wrapping polish passed TypeScript/70 affected behavior/real-entry/parent/course checks. Eight Python catalog guards/111 malformed or semantic cases passed. Post-bankTypeScript and15 audio/profile/routing tests passed. Frozen42cues: JSON95d59cd36ed330069b329afa270e7b6a605499ee3915bb4f94072c8a9a4795cb; line-arraye140110b097a38690b7192f931a3dc578d91d5211f0adcc9c0e8ab9261412e2f. No new source edits after these checks.
+- Audio:252 new unique MP3s/12,793,320 bytes; complete3,974 guide/cue entries/3,926 unique MP3s/112,380,240 bytes. Every3,722 prior record, voice/delivery setting and regular script was preserved. Complete decoded/hash validation passed with0 renders. Generation93195, decoded81076, post-bank62289 and export98052 finished; do not restart them.
+- Reviewed runner export: dist/qa-six-voices-storylab-dec19,4,671 files/302.36MiB,3,926MP3+710WAV,zero weights; release hash validation passed. Actual isolated8099 acceptance details are in .cache/storylab-dec19-browser.json. Six actual guide Hear instructions requests reached distinct intended storylab:intro files; HTTP200/audio MIME/bytes/SHA256 matched the manifest. .cache/storylab-dec19-browser-audio.json records all six. Playback failure behavior has automated coverage; browser route checks do not establish family listening quality.
+- Private8096 was restored after no-listener and exact previous43be9ee14a273490f7bc2714b704e6d61507d7d397ecd85ed97505f2617b2620 index checks. Promotion added255 files/index-last, preserving old assets and family tabs/storage. Exact served index and three scripts match the reviewed candidate; indexSHA2567d7c66a366194476c2d30c58cadb45ae4a1f17954a858b57a83e0ca2ba5eee8a. .cache/storylab-dec19-preview.json and storylab-dec19-served-checks.json are the receipts. Finish an active activity before refreshing the private preview.
+
+Full logs: .cache/storylab-full-tests.log, storylab-final-integration-tests.log, storylab-postbank-typecheck.log, storylab-audio-tests.log, storylab-python-guards.log, storylab-dec19-build.log and .cache/tts/storylab-verify-full.log / storylab-audio-evidence.json. Focused staging excludes the concurrent Writing spec and exact playbook tail, unrelated root drafts, caches, models, sidecars, credentials and recordings. No main push, Vercel deployment, Supabase or Android changes. Family listening/pronunciation, audible screen-reader and actual native/microphone/offline/backup/transfer/recognition gates remain open; the speech pilot is disabled and device testing deferred. This unit does not complete the whole curriculum or authorize Writing. Next bounded private curriculum work is the next reviewed reading/spelling extension, with richer sentence/conversation applications continuing afterward. Keep the existing four-hour development job and its review boundaries.
 
 ## Confirmed conversation deployment — December18, 2026
 

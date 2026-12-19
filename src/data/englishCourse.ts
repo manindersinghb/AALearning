@@ -15,6 +15,7 @@ export type EnglishChapter = {
   workshopLessonIds?: string[];
   readingLessonId?: ReadingKind;
   conversationLessonId?: 'ask-clarify-explain';
+  storyLessonId?: 'retell-explain-transfer';
 };
 export type EnglishGoal = {
   id: EnglishGoalId;
@@ -170,6 +171,14 @@ export const englishGoals: EnglishGoal[] = [
         example: 'Leaves blew across the path. That is a clue that it was windy.',
         lessonIds: ['story-missing-paintbrush', 'story-shadow-show'],
         teacherLevel: 3,
+      },
+      {
+        id: 'retell-explain-transfer',
+        title: 'Tell, explain and imagine',
+        objective: 'Retell three story events, explain a reason with a clue and try an idea in a new situation.',
+        example: 'What happened first? Why did the character change the plan? What could work in a different situation?',
+        lessonIds: [],
+        storyLessonId: 'retell-explain-transfer',
       },
     ],
   },

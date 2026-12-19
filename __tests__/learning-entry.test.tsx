@@ -9,6 +9,7 @@ import { readingExtension } from '../src/data/readingExtension';
 import { printFirstWords } from '../src/data/printFirstWords';
 import { readingScenes } from '../src/data/readingScenes';
 import { conversationPractice, conversationSentence } from '../src/data/conversationPractice';
+import { storyStudio, storyReply } from '../src/data/storyStudio';
 
 let mockLearning: { state: AppState; dispatch: React.Dispatch<Action>; loaded: true; saveStatus: 'saved'; error: null; retry: jest.Mock };
 const mockAudio = { play: jest.fn(), playUri: jest.fn(), playCue: jest.fn(), stop: jest.fn(), pause: jest.fn(), resume: jest.fn(), isPlaying: false, isPaused: false, error: null };
@@ -313,4 +314,36 @@ test('the saved conversation entry honors challenge mode, completes three explic
   expect(mockLearning.state.completions).toHaveLength(0);
   expect(mockLearning.state.profiles[1]!.englishCourse?.workshopMode).toBe('challenge');
   expect(mockLearning.state.learningPlans).toEqual(state.learningPlans);
+});
+
+test('parent-selected story practice reaches fresh retelling and a different situation, preserving sibling work and prior plans', async () => {
+  const state = fixture(); delete state.profiles[1]!.learningPath;
+  state.profiles[1]!.guideId = 'chase';
+  state.profiles[1]!.englishCourse = { choices: [{ goalId: 'conversation', startChapterId: 'retell-explain-transfer' }], workshopMode: 'challenge' };
+  state.profiles[0]!.englishCourse = { choices: [{ goalId: 'conversation', startChapterId: 'ask-clarify-explain' }] };
+  await render(<Harness state={restoreState(JSON.parse(JSON.stringify(state)))} />);
+  expect(screen.queryByRole('button', { name: 'Open chapter: Explain stories' })).not.toBeOnTheScreen();
+  await press('Open my English course'); await press(`Start story: ${storyStudio.title}`);
+  const scene = storyStudio.fresh[0]!;
+  expect(screen.getByText(scene.story.text)).toBeOnTheScreen();
+  expect(mockAudio.playCue).not.toHaveBeenCalled();
+  for (const [index, turn] of scene.turns.entries()) {
+    if (turn.role === 'transfer') expect(screen.getByText(scene.transfer.text)).toBeOnTheScreen();
+    const order = turn.role === 'transfer' ? turn.acceptedOrders[1]! : turn.acceptedOrders[0]!;
+    for (const id of order) await press(`Add ${turn.tiles.find(tile => tile.id === id)!.text}`);
+    await press('Check my reply');
+    expect(mockAudio.playCue).toHaveBeenLastCalledWith(turn.explanation.cue, 'chase');
+    await press(index < 2 ? 'Next turn' : 'Tell it your way');
+  }
+  expect(screen.getByText(storyReply(scene.turns[2]!, scene.turns[2]!.acceptedOrders[1]!))).toBeOnTheScreen();
+  expect(screen.getByText('These are written-choice observations, not a measure of speech, reading or fluency.')).toBeOnTheScreen();
+  await press('Close dialog'); await switchTo('Little Explorer');
+  await press('Open my English course'); await press(`Start conversation: ${conversationPractice.title}`);
+  expect(screen.getByText('Example turn 1 of 3')).toBeOnTheScreen();
+  await press('Close dialog'); await switchTo('Big Explorer');
+  await press('Open my English course'); await press(`Start story: ${storyStudio.title}`);
+  expect(screen.getByText('Your reply goes here.')).toBeOnTheScreen();
+  expect(mockLearning.state.completions).toEqual(state.completions);
+  expect(mockLearning.state.learningPlans).toEqual(state.learningPlans);
+  expect(mockLearning.state.profiles[0]!.englishCourse).toEqual(state.profiles[0]!.englishCourse);
 });

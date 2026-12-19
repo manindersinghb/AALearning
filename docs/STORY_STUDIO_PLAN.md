@@ -1,0 +1,44 @@
+# Tell, explain and imagine
+
+Original story/sentence unit authored December19, 2026, following the published conversation release `d183e65` and local evidence checkpoint `2271c4c`. The active playbook calls for richer original story explanation/retelling and transfer to a changed situation. This content is one bounded private application of that direction; it does not complete the curriculum or establish a spoken outcome.
+
+## Purpose and provenance
+
+The existing [English curriculum redesign](ENGLISH_CURRICULUM_REDESIGN.md) separates controlled reading from adult-supported oral language, meaningful reasons and original expression. These four short stories, task texts, phrase cards, coaching and new situations were authored for AA Learning. No external story, curriculum text, artwork, software or audio was imported. The particular sequence and interface are product choices, not evidence of teaching effectiveness or a claim that an outside curriculum uses this activity.
+
+Parent choice controls entry, including Support first or Fresh challenge. Adult reading support can be useful regardless of the child's decoding chapter. The vocabulary and connected sentences are **not** presented as beginner decodable texts. A correct arrangement of written cards does not prove independent reading, comprehension without support, spoken retelling, fluency or pronunciation. Spoken participation is voluntary and parent-observed.
+
+## One model, one guided story and two fresh stories
+
+| Story | Written retelling | Explain with a clue | Transfer to a changed situation |
+| --- | --- | --- | --- |
+| A dry place for a drawing, model | Rain comes through a window, Ava closes it and moves her drawing, then the drawing stays dry. | Ava moves the drawing because rain is blowing through the window. | Noah is outside with no window to close; a nearby porch roof can block the rain. |
+| The rolling crayons, guided | Crayons roll from Maya's flat tray, Maya uses a box, then its sides keep them from rolling away. | The box's sides support the reason for using it. | Leo needs to carry crayons but has no box. A closing pouch or tall-sided basket is available; explain the feature of the chosen container. |
+| The dry plant pot, fresh | Iris's soil is dry, she adds a little water, then it soaks in around the roots. | Dry soil supports the reason for watering. | Sam's soil is already wet beneath a drip. Move the pot away or catch the drip in a bowl; adding more water no longer fits. |
+| Blocks on the way to the mat, fresh | Blocks fall from Ben's arms, he uses a wide box, then the box keeps the loose pieces together. | The falling blocks support the change in carrying plan. | Jo has a finished delicate tower. A box would knock it apart. Ask a grown-up to move it on a supporting board, or use spare blocks to build another tower on the mat. |
+
+Every original task story contains exactly three complete event sentences: a starting problem, an action and a stated result. Retelling uses those three event cards in story order, with one unrelated event to leave out. The cards do not begin with First/Next/Finally; the child considers what happened when. The checker accepts this authored shortened written account. A child can retell in different words with a grown-up, and that voluntary account is not checked or recorded here.
+
+Each explanation task assembles an action + **because** + a supported reason. The extra phrase is unrelated to the story. Feedback identifies the relevant clue rather than claiming the app heard an explanation.
+
+Each transfer has its own visible/narrated new situation and changed constraint. The earlier action alone is no longer a suitable answer: a box is unavailable, more water is unhelpful, or loose pieces have become a delicate structure. There are exactly two authored coherent action-and-reason replies per transfer task. They use distinct action and reason cards. A crossed pair does not explain its chosen plan in these cards, and the hint tells the learner which feature belongs to which action. These are two bounded written options, not the only grammatical sentences or useful real-world solutions. The ending invites another situation and the child's own words; adult support distinguishes a stated story fact from an imagined addition.
+
+**Fresh** means another authored application of the skill. It does not mean globally unseen language, randomized testing, adaptive placement or proof of independent performance. Two stable fresh variants can repeat on later visits. Hints/examples remain available. Reset must not erase support/retry history for the same written task, and opening help after a correct check must not retroactively change that check's observation. Explicit checking and next-turn actions belong to the interaction layer.
+
+## Canonical data and narration
+
+[storyStudio.json](../src/data/storyStudio.json) is the sole authored source. The typed wrapper exports `storyStudio`, `storyStudioLines()`, `storyReply(turn, order)` and `storyFits(turn, order)`, plus line/role/turn/scenario/model/lesson types. The three roles remain **retell → explain → transfer**. Rendering a partial valid draft is allowed; duplicate or foreign picks render no reply, and the checker rejects missing, empty, duplicate, foreign or extra picks. Helpers do not mutate cards, accepted answers or caller orders. Returned line objects are detached from canonical data.
+
+There are exactly **42** ordinary-text `storylab:` cues: intro/ending (2), model story plus three prompt/reply pairs (7), and three scenarios each with a story, a new situation and prompt/hint/explanation for three turns (33). Adult support is visible prose and is not included in the narration catalog. Preserve all current3,722 guide/cue records/3,674 unique MP3 identities and settings before adding at most252 new bindings across the six approved guide voices. No isolated phoneme inputs, actor imitation, microphone, recording, transcription, recognition, speech/fluency score, completion event, schema change or hosted service is needed. Model weights, generation tooling and sidecars stay outside app output/Git.
+
+## Acceptance and limits
+
+Content checks cover exact story events and order, context-grounded because reasons, changed constraints, both valid transfer plans and rejected crossed reasons, bounded task solvability, extra-card exclusion, malformed picks, canonical cue coverage, detached narration, fresh-scenario differences and honest coaching. The independent catalog owner separately pins reviewed text and target sentences, validates strict structure and checks six-guide generation coverage.
+
+Integrated acceptance remains root-owned: real parent/course save/cancel/reload, each model/guided/fresh turn, explicit navigation, partial/reset/edit/support observations, both transfer solutions, narrator replay/pause/error/mute/cleanup, six exact guide audio routes, keyboard/focus/phone layout, sibling isolation, preserved old audio records, complete decoded/hash bank and a reviewed export. A passing content test does not substitute for those steps. Family listening/pronunciation, audible screen-reader and actual Android/microphone/offline/backup/transfer/recognition gates remain open until observed. Physical-device testing remains deferred and the Android speech pilot stays disabled. The separate concurrent Writing proposal is not implemented or authorized by this unit.
+
+Content-owner verification: all seven data/semantic tests and repository TypeScript passed after final wording review. Canonical narration is frozen at42 cues: JSON SHA256 `95d59cd36ed330069b329afa270e7b6a605499ee3915bb4f94072c8a9a4795cb`; SHA256 of `JSON.stringify(storyStudioLines())` is `e140110b097a38690b7192f931a3dc578d91d5211f0adcc9c0e8ab9261412e2f`. The exact canonical traversal equals the exported line array in the data test. These are authored-source/contract checks, not audio, browser, family listening or native acceptance.
+
+## Integrated acceptance — December19, 2026
+
+**Verified and ready for private browser review:** Tell, explain and imagine adds a short model, guided story and two fresh story sets. Each set supports arranging three events, explaining a reason with a story clue and trying one of two coherent action/because plans when the situation changes. Parent-selected Support first/Fresh challenge remains revisitable. Written choices are not speech, independent-reading or fluency results. Production remainsd183e65; this new unit stays private for review. Full447 tests/54 suites, final70 affected checks/TypeScript, post-bank15 audio checks,8 Python guards, full decoded bank and reviewed export passed. Actual isolated browser and six exact distinct voice routes passed; private8096 serves the reviewed index/three scripts. See delivery playbook and .cache/storylab-dec19-* receipts for limits and actual observations. Human listening, audible screen-reader and native gates remain open.

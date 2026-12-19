@@ -8,6 +8,7 @@ import teacherTwo from '../src/data/teacherLevelTwo.json';
 import teacherThree from '../src/data/teacherLevelThree.json';
 import { readingLessonFor } from '../src/data/readingLessons';
 import { conversationPractice, conversationLines } from '../src/data/conversationPractice';
+import { storyStudio, storyStudioLines } from '../src/data/storyStudio';
 
 const selection: EnglishCourseSelection = {
   choices: [
@@ -26,7 +27,7 @@ test('every offered chapter has a specific objective and real bundled practice',
     expect(chapter.title.trim().length).toBeGreaterThan(0);
     expect(chapter.objective.trim().length).toBeGreaterThan(0);
     expect(chapter.example.trim().length).toBeGreaterThan(0);
-    expect(chapter.lessonIds.length > 0 || chapter.teacherLevel !== undefined || chapter.readingLessonId !== undefined || chapter.conversationLessonId !== undefined).toBe(true);
+    expect(chapter.lessonIds.length > 0 || chapter.teacherLevel !== undefined || chapter.readingLessonId !== undefined || chapter.conversationLessonId !== undefined || chapter.storyLessonId !== undefined).toBe(true);
     if (chapter.readingLessonId) {
       const definition = readingLessonFor(chapter.readingLessonId);
       expect(definition.lesson.title.trim()).not.toBe('');
@@ -38,6 +39,13 @@ test('every offered chapter has a specific objective and real bundled practice',
       expect(conversationPractice.fresh).toHaveLength(2);
       expect(conversationLines()).toHaveLength(38);
       expect(conversationLines().every(line => line.cue.startsWith('talk:') && line.text.trim().length > 0)).toBe(true);
+    }
+    if (chapter.storyLessonId) {
+      expect(chapter.storyLessonId).toBe(storyStudio.id);
+      expect(storyStudio.guided.turns.map(turn => turn.role)).toEqual(['retell', 'explain', 'transfer']);
+      expect(storyStudio.fresh).toHaveLength(2);
+      expect(storyStudioLines()).toHaveLength(42);
+      expect(storyStudioLines().every(line => line.cue.startsWith('storylab:') && line.text.trim().length > 0)).toBe(true);
     }
     expect(new Set(chapter.lessonIds).size).toBe(chapter.lessonIds.length);
     for (const id of chapter.lessonIds) {
@@ -81,7 +89,7 @@ test('every visible starting chapter yields a nonempty plan beginning at that ch
 
 test('a saved story-language entry can skip earlier conversation practice without adding other goals', () => {
   const chosen: EnglishCourseSelection = { choices: [{ goalId: 'conversation', startChapterId: 'explain-stories' }] };
-  expect(chaptersForEnglishCourse(chosen).map(chapter => chapter.id)).toEqual(['explain-stories']);
+  expect(chaptersForEnglishCourse(chosen).map(chapter => chapter.id)).toEqual(['explain-stories', 'retell-explain-transfer']);
   expect(chaptersForEnglishCourse(chosen)[0]?.teacherLevel).toBe(3);
   expect(chaptersForEnglishCourse(chosen)[0]?.lessonIds).toEqual(['story-missing-paintbrush', 'story-shadow-show']);
 });

@@ -194,3 +194,23 @@ test('parents choose conversation entry and starting style for one learner witho
   expect(courseFor('little-explorer')?.workshopMode).toBe('challenge');
   expect(courseFor('little-explorer')?.choices[0]?.startChapterId).toBe('ask-clarify-explain');
 });
+
+test('a parent can save story transfer as the younger learner starting chapter and cancel changes independently', async () => {
+  await start(); await press('Pick Little'); await press('Choose English goals');
+  await fireEvent.press(screen.getByRole('checkbox', { name: 'Choose Conversation & stories' }));
+  await fireEvent.press(screen.getByRole('radio', { name: 'Start Conversation & stories with Tell, explain and imagine' }));
+  expect(screen.getByText('1. Tell, explain and imagine · Conversation & stories')).toBeOnTheScreen();
+  await fireEvent.press(screen.getByRole('radio', { name: 'Fresh challenge' }));
+  await press('Save English course');
+  await waitFor(() => expect(screen.getByTestId('save-status')).toHaveTextContent('saved'));
+  expect(courseFor('little-explorer')).toEqual({ choices: [{ goalId: 'conversation', startChapterId: 'retell-explain-transfer' }], workshopMode: 'challenge' });
+  expect(courseFor('big-explorer')).toBeUndefined();
+  expect(saved().completions).toEqual(fixture().completions);
+  expect(saved().learningPlans).toEqual(fixture().learningPlans);
+  await press('Edit English course');
+  await fireEvent.press(screen.getByRole('radio', { name: 'Support first' }));
+  await fireEvent.press(screen.getByRole('radio', { name: 'Start Conversation & stories with Explain stories' }));
+  await press('Cancel course changes');
+  expect(courseFor('little-explorer')?.workshopMode).toBe('challenge');
+  expect(courseFor('little-explorer')?.choices[0]?.startChapterId).toBe('retell-explain-transfer');
+});

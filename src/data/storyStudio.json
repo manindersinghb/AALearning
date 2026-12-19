@@ -1,0 +1,179 @@
+{
+  "id": "retell-explain-transfer",
+  "title": "Tell, explain and imagine",
+  "objective": "Put story events in order, explain an action with a clue and try a different solution when the situation changes.",
+  "intro": { "cue": "storylab:intro", "text": "Let's explore a short story with your grown-up. Put the events in order, explain a reason and try an idea in a new situation. The buttons check written choices. You can also tell the story in your own words." },
+  "model": {
+    "id": "rainy-drawing",
+    "title": "A dry place for a drawing",
+    "story": { "cue": "storylab:model:story", "text": "Rain blew through an open window beside Ava's drawing. Ava closed the window and moved the drawing to a dry table. The drawing stayed dry." },
+    "turns": [
+      {
+        "id": "model-rainy-drawing-retell", "role": "retell",
+        "prompt": { "cue": "storylab:model:retell:prompt", "text": "How could we tell the three events in order? Start with the problem, then tell the action and what happened afterward." },
+        "response": { "cue": "storylab:model:retell:response", "text": "Rain blew in beside Ava's drawing. Ava closed the window and moved the drawing. The drawing stayed dry." }
+      },
+      {
+        "id": "model-rainy-drawing-explain", "role": "explain",
+        "prompt": { "cue": "storylab:model:explain:prompt", "text": "Why did Ava move the drawing? Which detail gives us a reason?" },
+        "response": { "cue": "storylab:model:explain:response", "text": "Ava moved the drawing because rain was blowing through the window. The rain is a clue to her reason." }
+      },
+      {
+        "id": "model-rainy-drawing-transfer", "role": "transfer",
+        "prompt": { "cue": "storylab:model:transfer:prompt", "text": "Imagine Noah drawing outside when rain starts. There is no window to close, but a roofed porch is nearby. What could Noah do, and why?" },
+        "response": { "cue": "storylab:model:transfer:response", "text": "Noah could move under the porch roof because the roof blocks the rain. The place changed, so Noah needs a different action." }
+      }
+    ]
+  },
+  "guided": {
+    "id": "rolling-crayons", "title": "The rolling crayons",
+    "story": { "cue": "storylab:rolling-crayons:story", "text": "Round crayons rolled off Maya's flat tray. Maya put the crayons in a box on the table. The sides of the box kept them from rolling away." },
+    "transfer": { "cue": "storylab:rolling-crayons:transfer", "text": "Leo needs to carry crayons to another room, but no box is available. A cloth pouch that closes and a basket with tall sides are nearby. The crayons need to stay inside while Leo carries them." },
+    "turns": [
+      {
+        "id": "rolling-crayons-retell", "role": "retell",
+        "prompt": { "cue": "storylab:rolling-crayons:retell:prompt", "text": "Choose three event cards in story order. Begin with what went wrong, then show what Maya did and the result. Leave out the unrelated event." },
+        "tiles": [
+          { "id": "result", "text": "The sides of the box kept them from rolling away." },
+          { "id": "extra", "text": "Maya watered a plant." },
+          { "id": "problem", "text": "Round crayons rolled off Maya's flat tray." },
+          { "id": "action", "text": "Maya put the crayons in a box on the table." }
+        ],
+        "acceptedOrders": [["problem", "action", "result"]],
+        "hint": { "cue": "storylab:rolling-crayons:retell:hint", "text": "The crayons roll away before Maya finds a way to hold them. Put Maya's box action next, then the result. Watering a plant is not in this story." },
+        "explanation": { "cue": "storylab:rolling-crayons:retell:explanation", "text": "The order shows a problem, an action and its result. Maya uses a box after the crayons roll away. Then its sides keep them inside." }
+      },
+      {
+        "id": "rolling-crayons-explain", "role": "explain",
+        "prompt": { "cue": "storylab:rolling-crayons:explain:prompt", "text": "Why did Maya use a box? Build a because sentence using the clue about its sides." },
+        "tiles": [
+          { "id": "because", "text": "because" },
+          { "id": "reason", "text": "its sides kept the crayons from rolling away." },
+          { "id": "extra", "text": "the crayons needed water." },
+          { "id": "action", "text": "Maya used the box" }
+        ],
+        "acceptedOrders": [["action", "because", "reason"]],
+        "hint": { "cue": "storylab:rolling-crayons:explain:hint", "text": "Start with Maya used the box. Because introduces why. The sides stopped the rolling crayons; water is not a reason from this story." },
+        "explanation": { "cue": "storylab:rolling-crayons:explain:explanation", "text": "Because connects Maya's action with the useful sides of the box. That detail supports the reason in this written task." }
+      },
+      {
+        "id": "rolling-crayons-transfer", "role": "transfer",
+        "prompt": { "cue": "storylab:rolling-crayons:transfer:prompt", "text": "Leo has no box. Choose an available way to carry the crayons, then add a because reason that matches that choice. Either of two ideas can fit." },
+        "tiles": [
+          { "id": "basket-reason", "text": "its tall sides keep the crayons from falling out." },
+          { "id": "pouch", "text": "use the pouch" },
+          { "id": "lead", "text": "Leo could" },
+          { "id": "extra", "text": "leave them on the floor" },
+          { "id": "because", "text": "because" },
+          { "id": "basket", "text": "use the basket" },
+          { "id": "pouch-reason", "text": "a closed pouch keeps the crayons inside." }
+        ],
+        "acceptedOrders": [["lead", "pouch", "because", "pouch-reason"], ["lead", "basket", "because", "basket-reason"]],
+        "hint": { "cue": "storylab:rolling-crayons:transfer:hint", "text": "A box is unavailable here. A closed pouch holds crayons inside; a basket uses tall sides. Choose the reason that describes your container. Leaving crayons on the floor will not help Leo carry them." },
+        "explanation": { "cue": "storylab:rolling-crayons:transfer:explanation", "text": "A closed pouch or a tall-sided basket can hold the crayons. The reason needs to describe the choice you made. These are two fitting ideas; you and your grown-up may think of others." }
+      }
+    ]
+  },
+  "fresh": [
+    {
+      "id": "thirsty-plant", "title": "The dry plant pot",
+      "story": { "cue": "storylab:thirsty-plant:story", "text": "The soil around the roots of Iris's small plant was dry. Iris poured a little water onto the soil. The water soaked into the soil around the roots." },
+      "transfer": { "cue": "storylab:thirsty-plant:transfer", "text": "Sam's plant pot sits beneath a dripping tap, and its soil is already wet. Sam has space to move the small pot away from the drip or room to catch the drip in a bowl. The wet soil does not need more water now." },
+      "turns": [
+        {
+          "id": "thirsty-plant-retell", "role": "retell",
+          "prompt": { "cue": "storylab:thirsty-plant:retell:prompt", "text": "Put three event cards in the order of Iris's story. Show the dry soil, what Iris did and where the water went. Leave out the unrelated event." },
+          "tiles": [
+            { "id": "action", "text": "Iris poured a little water onto the soil." },
+            { "id": "extra", "text": "Iris painted the garden gate." },
+            { "id": "result", "text": "The water soaked into the soil around the roots." },
+            { "id": "problem", "text": "The soil around the roots of Iris's small plant was dry." }
+          ],
+          "acceptedOrders": [["problem", "action", "result"]],
+          "hint": { "cue": "storylab:thirsty-plant:retell:hint", "text": "The dry soil is the starting problem. Iris pours water next. The water soaks in afterward. Painting a gate is not an event in this story." },
+          "explanation": { "cue": "storylab:thirsty-plant:retell:explanation", "text": "Your cards show the dry soil before the watering, then the water soaking in. The order helps someone follow the change in the story." }
+        },
+        {
+          "id": "thirsty-plant-explain", "role": "explain",
+          "prompt": { "cue": "storylab:thirsty-plant:explain:prompt", "text": "Why did Iris water the soil? Use because and the detail that explains this action." },
+          "tiles": [
+            { "id": "extra", "text": "the garden gate needed paint." },
+            { "id": "action", "text": "Iris watered the soil" },
+            { "id": "reason", "text": "it was dry around the roots." },
+            { "id": "because", "text": "because" }
+          ],
+          "acceptedOrders": [["action", "because", "reason"]],
+          "hint": { "cue": "storylab:thirsty-plant:explain:hint", "text": "Look at the soil before Iris acts. It was dry around the roots. Connect watering to that clue with because, and leave out the gate." },
+          "explanation": { "cue": "storylab:thirsty-plant:explain:explanation", "text": "The dry soil explains Iris's watering. Because links her action to that story detail. The gate is unrelated to this reason." }
+        },
+        {
+          "id": "thirsty-plant-transfer", "role": "transfer",
+          "prompt": { "cue": "storylab:thirsty-plant:transfer:prompt", "text": "Sam's soil is already wet. Choose an action that keeps extra water out, then give the matching because reason. Think about what changed from Iris's story." },
+          "tiles": [
+            { "id": "catch", "text": "catch the drip in a bowl" },
+            { "id": "because", "text": "because" },
+            { "id": "move-reason", "text": "moving it stops the drip from reaching its wet soil." },
+            { "id": "lead", "text": "Sam could" },
+            { "id": "extra", "text": "add another cup of water" },
+            { "id": "catch-reason", "text": "the bowl keeps extra water out of the pot." },
+            { "id": "move", "text": "move the pot away" }
+          ],
+          "acceptedOrders": [["lead", "move", "because", "move-reason"], ["lead", "catch", "because", "catch-reason"]],
+          "hint": { "cue": "storylab:thirsty-plant:transfer:hint", "text": "Iris had dry soil; Sam already has wet soil. Match moving the pot with getting it away from the drip, or catching the drip with the bowl. More water does not fit this situation." },
+          "explanation": { "cue": "storylab:thirsty-plant:transfer:explanation", "text": "The soil changed from dry to wet, so repeating the watering is not useful here. Moving the pot or catching the drip can keep extra water out. Match your reason to your action." }
+        }
+      ]
+    },
+    {
+      "id": "scattered-blocks", "title": "Blocks on the way to the mat",
+      "story": { "cue": "storylab:scattered-blocks:story", "text": "Loose blocks fell from Ben's arms. Ben carried the blocks in a wide box. The box held the blocks together on the way to the play mat." },
+      "transfer": { "cue": "storylab:scattered-blocks:transfer", "text": "Jo has built a delicate tower on a table and wants a tower on the play mat. Putting this tower into Ben's box would knock it apart. A grown-up can help move it on a flat board, or Jo can use spare blocks to build another tower on the mat." },
+      "turns": [
+        {
+          "id": "scattered-blocks-retell", "role": "retell",
+          "prompt": { "cue": "storylab:scattered-blocks:retell:prompt", "text": "Choose three event cards in the order of Ben's story. Show the problem, the action and how the blocks reached the mat. Leave out the unrelated event." },
+          "tiles": [
+            { "id": "result", "text": "The box held the blocks together on the way to the play mat." },
+            { "id": "problem", "text": "Loose blocks fell from Ben's arms." },
+            { "id": "action", "text": "Ben carried the blocks in a wide box." },
+            { "id": "extra", "text": "Ben hung a picture on the wall." }
+          ],
+          "acceptedOrders": [["problem", "action", "result"]],
+          "hint": { "cue": "storylab:scattered-blocks:retell:hint", "text": "The loose blocks fall before Ben chooses a box. Put carrying them in the box next, then the result on the way to the mat. No picture is hung in this story." },
+          "explanation": { "cue": "storylab:scattered-blocks:retell:explanation", "text": "The falling blocks come before Ben's new carrying plan. The box then holds the blocks together. That order shows how his action addresses the problem." }
+        },
+        {
+          "id": "scattered-blocks-explain", "role": "explain",
+          "prompt": { "cue": "storylab:scattered-blocks:explain:prompt", "text": "Why did Ben carry the blocks in a box? Connect the action to the earlier problem with because." },
+          "tiles": [
+            { "id": "reason", "text": "loose blocks had fallen from his arms." },
+            { "id": "because", "text": "because" },
+            { "id": "action", "text": "Ben carried the blocks in a box" },
+            { "id": "extra", "text": "a picture needed a frame." }
+          ],
+          "acceptedOrders": [["action", "because", "reason"]],
+          "hint": { "cue": "storylab:scattered-blocks:explain:hint", "text": "Ben changes his plan after blocks fall from his arms. Use that problem after because. The picture and its frame are not part of his reason." },
+          "explanation": { "cue": "storylab:scattered-blocks:explain:explanation", "text": "Because connects Ben's carrying plan to the earlier falling blocks. The story gives that problem as a clue; the picture does not support this reason." }
+        },
+        {
+          "id": "scattered-blocks-transfer", "role": "transfer",
+          "prompt": { "cue": "storylab:scattered-blocks:transfer:prompt", "text": "Jo has a finished tower, not loose blocks. Choose a plan for having a tower on the mat, then add a matching because reason. Two plans can fit the changed situation." },
+          "tiles": [
+            { "id": "board-reason", "text": "the board supports the tower from below." },
+            { "id": "rebuild", "text": "build another tower on the mat" },
+            { "id": "lead", "text": "Jo could" },
+            { "id": "board", "text": "ask a grown-up to move the tower on a board" },
+            { "id": "extra", "text": "drop the tower into a box" },
+            { "id": "because", "text": "because" },
+            { "id": "rebuild-reason", "text": "it would not need to be moved." }
+          ],
+          "acceptedOrders": [["lead", "board", "because", "board-reason"], ["lead", "rebuild", "because", "rebuild-reason"]],
+          "hint": { "cue": "storylab:scattered-blocks:transfer:hint", "text": "Jo wants a tower on the mat. A grown-up and a board can support the finished tower, or a new tower can be built where it will stay. Dropping the tower into a box would knock it apart. Match each plan to its own reason." },
+          "explanation": { "cue": "storylab:scattered-blocks:transfer:explanation", "text": "A finished tower needs a different plan from loose blocks. Supported moving or building another tower on the mat can fit Jo's goal. These written options are not the only ideas you can discuss." }
+        }
+      ]
+    }
+  ],
+  "ending": { "cue": "storylab:ending", "text": "Choose a different everyday problem with your grown-up. Tell what happened, explain a reason with a clue and imagine what you could do if one detail changed. Your grown-up can listen to your own words." },
+  "adultSupport": "Read the story and phrase cards together as needed. This is supported story and sentence practice, not a beginner decoding text. Retell means tell events again in an order someone can follow; the three event cards are one shortened written account, not a test of the child's own spoken retelling. Explain means link an action to a reason supported by a detail. Because introduces the reason. In the new situation, notice the changed constraint before choosing an action: a box is unavailable, soil is already wet, or loose blocks have become a delicate tower. Do not assume the same action works everywhere. Each transfer task accepts two coherent action-and-reason pairs; crossing a reason from the other plan does not explain the chosen plan in these cards. These are bounded written options, not the only grammatical sentences or useful real-world solutions. Invite another idea in the child's own words and ask which detail supports it. Distinguish a story fact from an imagined addition; a different imagined ending can be discussed without claiming it occurred in the original story. A correct card arrangement does not establish that the child spoke, read independently, understood without help or used fluent English. There is no speech recognition, pronunciation score, fluency score or recorded spoken result. Spoken practice is voluntary and parent-observed. The General American references offer one model; respect home-accent and dialect differences. Keep hints and examples available without ranking or pressure."
+}
