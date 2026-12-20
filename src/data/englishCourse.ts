@@ -29,7 +29,7 @@ export type EnglishCourseChapter = EnglishChapter & {
 };
 
 // Chapters connect reviewed lessons, recorded teachers and the authored workshop.
-// Two cumulative reading units are included; further spelling patterns remain.
+// Cumulative reading units are included; further spelling patterns remain.
 // Choosing or opening chapters does not award mastery.
 export const englishGoals: EnglishGoal[] = [
   {
@@ -100,6 +100,30 @@ export const englishGoals: EnglishGoal[] = [
         example: 'Sam sat on a mat. A cat sat on Sam.',
         lessonIds: [],
         readingLessonId: 'scene-texts',
+      },
+      {
+        id: 'short-e-b-h',
+        title: 'Short e, b and h',
+        objective: 'Add short e, b and h to the earlier letter links with a grown-up.',
+        example: 'Find e in the middle of pen, b at the start of bin and h at the start of hat.',
+        lessonIds: [],
+        readingLessonId: 'short-e-links',
+      },
+      {
+        id: 'short-e-word-changes',
+        title: 'Change and blend more words',
+        objective: 'Change one letter at a time across eight words using fourteen introduced links.',
+        example: 'Change hen into pen, then change pen into pin.',
+        lessonIds: [],
+        readingLessonId: 'short-e-build',
+      },
+      {
+        id: 'short-e-stories',
+        title: 'Read with new letter links',
+        objective: 'Read two short texts with the new links and find who had or hid an object.',
+        example: 'Ben had a pen. Pam had a hat.',
+        lessonIds: [],
+        readingLessonId: 'short-e-text',
       },
       {
         id: 'word-patterns',

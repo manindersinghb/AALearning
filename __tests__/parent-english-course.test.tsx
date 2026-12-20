@@ -160,7 +160,7 @@ test('parents save and revisit the workshop starting style independently, and ca
   expect(courseFor('big-explorer')?.workshopMode).toBe('challenge');
 });
 
-test.each(['short-text', 'more-sound-links', 'change-short-words', 'read-for-meaning', 'read-and-match', 'read-little-scenes'])('a parent can start directly with %s without a test or automatic prerequisite unlock', async startChapterId => {
+test.each(['short-text', 'more-sound-links', 'change-short-words', 'read-for-meaning', 'read-and-match', 'read-little-scenes', 'short-e-b-h', 'short-e-word-changes', 'short-e-stories'])('a parent can start directly with %s without a test or automatic prerequisite unlock', async startChapterId => {
   await start(); await press('Choose English goals');
   const sounds = englishGoals.find(goal => goal.id === 'sounds')!;
   const text = sounds.chapters.find(chapter => chapter.id === startChapterId)!;

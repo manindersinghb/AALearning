@@ -2,6 +2,7 @@ import { readingPilot, type ReadingKind, type ReadingGrapheme, type ReadingSound
 import { readingExtension } from './readingExtension';
 import { printFirstWords, type PrintFirstWordsUnit } from './printFirstWords';
 import { readingScenes } from './readingScenes';
+import { readingNext } from './readingNext';
 
 type ReadingContent = { lines: Readonly<Record<string, string>>; graphemes: ReadingGrapheme[] };
 export type ReadingLessonDefinition = ReadingContent & (
@@ -21,5 +22,8 @@ const lessons: Record<ReadingKind, ReadingLessonDefinition> = {
   'more-short-text': { ...readingExtension, mode: 'texts', lesson: readingExtension.texts },
   'print-first-words': { lines: printFirstWords.lines, graphemes: [], mode: 'word-meaning', lesson: printFirstWords },
   'scene-texts': { ...readingScenes, mode: 'texts', lesson: readingScenes.texts },
+  'short-e-links': { ...readingNext, mode: 'sounds', lesson: readingNext.sounds },
+  'short-e-build': { ...readingNext, mode: 'builder', lesson: readingNext.builder },
+  'short-e-text': { ...readingNext, mode: 'texts', lesson: readingNext.texts },
 };
 export function readingLessonFor(kind: ReadingKind): ReadingLessonDefinition { return lessons[kind]; }

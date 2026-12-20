@@ -10,6 +10,7 @@ import { printFirstWords } from '../src/data/printFirstWords';
 import { readingScenes } from '../src/data/readingScenes';
 import { conversationPractice, conversationSentence } from '../src/data/conversationPractice';
 import { storyStudio, storyReply } from '../src/data/storyStudio';
+import { readingNext } from '../src/data/readingNext';
 
 let mockLearning: { state: AppState; dispatch: React.Dispatch<Action>; loaded: true; saveStatus: 'saved'; error: null; retry: jest.Mock };
 const mockAudio = { play: jest.fn(), playUri: jest.fn(), playCue: jest.fn(), stop: jest.fn(), pause: jest.fn(), resume: jest.fn(), isPlaying: false, isPaused: false, error: null };
@@ -346,4 +347,50 @@ test('parent-selected story practice reaches fresh retelling and a different sit
   expect(mockLearning.state.completions).toEqual(state.completions);
   expect(mockLearning.state.learningPlans).toEqual(state.learningPlans);
   expect(mockLearning.state.profiles[0]!.englishCourse).toEqual(state.profiles[0]!.englishCourse);
+});
+
+test('the next saved reading entry reaches the new vowel, one-letter spelling and two meaning texts while preserving the sibling story plan', async () => {
+  const state = fixture(); delete state.profiles[1]!.learningPath;
+  state.profiles[1]!.guideId = 'princess';
+  state.profiles[1]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'short-e-b-h' }] };
+  state.profiles[0]!.englishCourse = { choices: [{ goalId: 'conversation', startChapterId: 'retell-explain-transfer' }] };
+  await render(<Harness state={restoreState(JSON.parse(JSON.stringify(state)))} />);
+  expect(screen.queryByRole('button', { name: 'Open chapter: Sounds and letters' })).not.toBeOnTheScreen();
+  await press('Open my English course'); await press(`Start reading: ${readingNext.sounds.title}`);
+  const sound = readingNext.sounds.rounds[0]!;
+  expect(screen.getByText('Sound link 1 of 3')).toBeOnTheScreen();
+  expect(mockAudio.playCue).not.toHaveBeenCalled();
+  await press(`Choose letter ${sound.choices.find(letter => letter !== sound.answer)!}`);
+  expect(screen.getByText(readingNext.lines[sound.hintCue]!)).toBeOnTheScreen();
+  await press(`Choose letter ${sound.answer}`);
+  expect(mockAudio.playCue).toHaveBeenLastCalledWith(sound.correctCue, 'princess');
+  await press('Close dialog'); await press('Open chapter: Change and blend more words');
+  await press(`Start reading: ${readingNext.builder.title}`);
+  const word = readingNext.builder.rounds[0]!;
+  expect(screen.queryByText(`Target word: ${word.word}`)).not.toBeOnTheScreen();
+  await press('Hear whole word'); expect(mockAudio.playCue).toHaveBeenLastCalledWith(word.referenceCue, 'princess');
+  for (const letter of word.word) await press(`Add letter ${letter}`);
+  await press('Check my word'); expect(screen.getByText('Letters fit the example word')).toBeOnTheScreen();
+  await press('Close dialog'); mockAudio.playCue.mockClear();
+  await press('Open chapter: Read with new letter links'); await press(`Start reading: ${readingNext.texts.title}`);
+  expect(screen.getByText('Ben had a pen. Pam had a hat. Ben sat.')).toBeOnTheScreen();
+  expect(screen.getByText('Passage reference and hints are still closed.')).toBeOnTheScreen();
+  expect(mockAudio.playCue).not.toHaveBeenCalled();
+  for (const [index, passage] of readingNext.texts.passages.entries()) {
+    await press('Explore the question');
+    expect(screen.getByText(index === 0 ? 'Who had a hat?' : 'What did Ben hide?')).toBeOnTheScreen();
+    await press(passage.choices.find(choice => !choice.correct)!.text);
+    expect(screen.getByText('Reference or support opened for this passage.')).toBeOnTheScreen();
+    await press('Reset this passage');
+    expect(screen.getByText('Reference or support opened for this passage.')).toBeOnTheScreen();
+    await press('Explore the question'); await press(passage.choices.find(choice => choice.correct)!.text);
+    await press('Try the other passage');
+    expect(screen.getByText('Passage reference and hints are still closed.')).toBeOnTheScreen();
+  }
+  await press('Close dialog'); await switchTo('Little Explorer');
+  await press('Open my English course'); await press(`Start story: ${storyStudio.title}`);
+  expect(screen.getByText('Example story: Retell · 1 of 3')).toBeOnTheScreen();
+  expect(mockLearning.state.profiles[1]!.englishCourse?.choices[0]?.startChapterId).toBe('short-e-b-h');
+  expect(mockLearning.state.completions).toEqual(state.completions);
+  expect(mockLearning.state.learningPlans).toEqual(state.learningPlans);
 });

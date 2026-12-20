@@ -14,6 +14,7 @@ from print_first_words_catalog import print_first_words_catalog
 from reading_scenes_catalog import reading_scenes_catalog
 from conversation_practice_catalog import conversation_practice_catalog
 from story_studio_catalog import story_studio_catalog
+from reading_next_catalog import reading_next_catalog
 
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "assets/audio/guide-bank"
@@ -294,6 +295,8 @@ def catalogs():
     for cue, line in conversation_practice_catalog(read_json(ROOT / "src/data/conversationPractice.json")).items():
         add(common, cue, line)
     for cue, line in story_studio_catalog(read_json(ROOT / "src/data/storyStudio.json")).items():
+        add(common, cue, line)
+    for cue, line in reading_next_catalog(read_json(ROOT / "src/data/readingNext.json")).items():
         add(common, cue, line)
     full = {}
     for guide in GUIDES:

@@ -1,0 +1,117 @@
+{
+  "graphemes": [
+    { "letter": "e", "capital": "E", "referenceCue": "reading3:word:pen" },
+    { "letter": "b", "capital": "B", "referenceCue": "reading3:word:bin" },
+    { "letter": "h", "capital": "H", "referenceCue": "reading3:word:hat" }
+  ],
+  "lines": {
+    "reading3:word:hen": "Hen.",
+    "reading3:word:pen": "Pen.",
+    "reading3:word:pin": "Pin.",
+    "reading3:word:bin": "Bin.",
+    "reading3:word:bit": "Bit.",
+    "reading3:word:bat": "Bat.",
+    "reading3:word:hat": "Hat.",
+    "reading3:word:had": "Had.",
+    "reading3:sounds:intro": "Review your earlier letters with a grown-up, then explore three more links. These clips say whole words. Your grown-up can model the first or middle sound before you choose its letter.",
+    "reading3:sounds:pen:prompt": "Hear the whole word pen. Which letter shows its middle sound? Ask a grown-up to model that sound.",
+    "reading3:sounds:pen:hint": "Look between the first and last letters of pen. A grown-up can model the middle sound without saying a letter name.",
+    "reading3:sounds:pen:correct": "This letter shows the middle sound in pen in our reference. Point between p and n, then blend the whole word with your grown-up.",
+    "reading3:sounds:bin:prompt": "Hear the whole word bin. Which letter shows its first sound? Ask a grown-up to model that sound.",
+    "reading3:sounds:bin:hint": "Listen at the start of bin. A grown-up can model the quick sound made as the lips open, without adding a vowel.",
+    "reading3:sounds:bin:correct": "This letter shows the first sound in bin. Keep the sound quick, then blend the whole word with your grown-up.",
+    "reading3:sounds:hat:prompt": "Hear the whole word hat. Which letter shows its first sound? Ask a grown-up to model that sound.",
+    "reading3:sounds:hat:hint": "Listen at the start of hat. A grown-up can model the gentle breath before the middle sound, without adding a vowel.",
+    "reading3:sounds:hat:correct": "This letter shows the first sound in hat. Start with a gentle breath, then blend the whole word with your grown-up.",
+    "reading3:builder:intro": "Hear each whole word and build it with letters. Each next word changes one letter. Notice what changes, then blend the word with your grown-up. This is spelling practice.",
+    "reading3:builder:hen:hint": "Hen has three sounds. Start with the breath from hat, use the middle sound from pen, and listen for the sound at the end.",
+    "reading3:builder:hen:correct": "You built hen. A hen is an adult female chicken. Point to the three letters as your grown-up helps you blend the word.",
+    "reading3:builder:pen:hint": "Compare pen with hen. Keep the last two letters. Change the first letter for the quick sound made as the lips open.",
+    "reading3:builder:pen:correct": "You built pen. The first letter changed from hen. A pen is something you can write with. Blend both words with your grown-up.",
+    "reading3:builder:pin:hint": "Compare pin with pen. Keep the first and last letters. Change the middle letter for the middle sound from sit.",
+    "reading3:builder:pin:correct": "You built pin. The middle letter changed from pen. A pin can hold things together. Look at both middle letters with your grown-up.",
+    "reading3:builder:bin:hint": "Compare bin with pin. Keep the last two letters. Change the first letter for the quick first sound from bin.",
+    "reading3:builder:bin:correct": "You built bin. The first letter changed from pin. A bin is a container for things. Blend both words with your grown-up.",
+    "reading3:builder:bit:hint": "Compare bit with bin. Keep the first two letters. Change the last letter for the quick sound at the end of hat.",
+    "reading3:builder:bit:correct": "You built bit. The last letter changed from bin. A bit can mean a small amount. Blend the word with your grown-up.",
+    "reading3:builder:bat:hint": "Compare bat with bit. Keep the first and last letters. Change the middle letter for the middle sound from hat.",
+    "reading3:builder:bat:correct": "You built bat. The middle letter changed from bit. A bat can be an animal that flies at night. Blend both words with your grown-up.",
+    "reading3:builder:hat:hint": "Compare hat with bat. Keep the last two letters. Change the first letter for a gentle breath at the start.",
+    "reading3:builder:hat:correct": "You built hat. The first letter changed from bat. A hat is something you can wear on your head. Blend the word with your grown-up.",
+    "reading3:builder:had:hint": "Compare had with hat. Keep the first two letters. Change the last letter for the quick sound at the end of had.",
+    "reading3:builder:had:correct": "You built had. The last letter changed from hat. Here had means someone possessed something earlier. Blend the clear whole word with your grown-up.",
+    "reading3:texts:intro": "Read these short lines with a grown-up. Before reading, model a hat as a whole phrase, then use other people and objects to explain had, hid and sat. Try the print first. Choose Hear these lines for a whole-text model whenever you want help, then find the clue for the question.",
+    "reading3:texts:ben-pen:reference": "Ben had a pen. Pam had a hat. Ben sat.",
+    "reading3:texts:ben-pen:question": "Who had a hat?",
+    "reading3:texts:ben-pen:hint": "Find hat in the second sentence. Read that sentence with your grown-up and look at the name before had.",
+    "reading3:texts:ben-pen:pam": "Pam had a hat. Her name begins the sentence with hat. Point to that sentence and read it with your grown-up.",
+    "reading3:texts:ben-pen:ben": "Ben had a pen in these lines. Read the sentence with hat to find the name connected to that object.",
+    "reading3:texts:pam-hid:reference": "Pam hid a hat. Ben hid a pen. Pam sat.",
+    "reading3:texts:pam-hid:question": "What did Ben hide?",
+    "reading3:texts:pam-hid:hint": "Find Ben at the start of the second sentence. Read that sentence with your grown-up and look at the object after hid.",
+    "reading3:texts:pam-hid:hat": "Pam hid a hat in these lines. Read the sentence beginning with Ben to find the object he hid.",
+    "reading3:texts:pam-hid:pen": "Ben hid a pen. The words a pen come after hid in his sentence. Point to that sentence and read it with your grown-up."
+  },
+  "sounds": {
+    "id": "reading3-sound-links",
+    "title": "Short e, b and h",
+    "objective": "Link short e, b and h to sounds in whole-word examples with a grown-up's model.",
+    "introCue": "reading3:sounds:intro",
+    "coachText": "Grown-up support: review all fourteen links: m, a, s, t, p, i, n, o, c, d, g, e, b and h. Introduce e/E using the middle sound of pen, b/B using the first sound of bin, and h/H using the first sound of hat. Here e represents /ɛ/, b represents /b/ and h represents /h/ in the General American references. Adult models the sounds: keep b quick without an added uh or a letter name, and make h a gentle breath. The clips say whole words, not isolated phonemes. Letters can have other values in later patterns. Respect home accents, including a pen/pin merger; do not ask a child to change their home accent. This activity checks a letter choice and does not assess speech or accent.",
+    "letters": ["e", "b", "h"],
+    "rounds": [
+      { "id": "middle-in-pen", "word": "pen", "referenceCue": "reading3:word:pen", "position": "middle", "choices": ["i", "e", "a"], "answer": "e", "promptCue": "reading3:sounds:pen:prompt", "hintCue": "reading3:sounds:pen:hint", "correctCue": "reading3:sounds:pen:correct" },
+      { "id": "first-in-bin", "word": "bin", "referenceCue": "reading3:word:bin", "position": "first", "choices": ["p", "d", "b"], "answer": "b", "promptCue": "reading3:sounds:bin:prompt", "hintCue": "reading3:sounds:bin:hint", "correctCue": "reading3:sounds:bin:correct" },
+      { "id": "first-in-hat", "word": "hat", "referenceCue": "reading3:word:hat", "position": "first", "choices": ["h", "m", "t"], "answer": "h", "promptCue": "reading3:sounds:hat:prompt", "hintCue": "reading3:sounds:hat:hint", "correctCue": "reading3:sounds:hat:correct" }
+    ]
+  },
+  "builder": {
+    "id": "reading3-blend-and-build",
+    "title": "Change and blend more words",
+    "objective": "Spell eight heard CVC words with the fourteen introduced letters, changing one letter at a time, then blend with a grown-up.",
+    "introCue": "reading3:builder:intro",
+    "coachText": "Grown-up support: review all fourteen links: m, a, s, t, p, i, n, o, c, d, g, e, b and h, including short e in pen, b in bin and the breath of h in hat. The chain is hen, pen, pin, bin, bit, bat, hat, had; each step changes one letter. Explain a hen as an adult female chicken, a pen as a writing tool, a pin as something that can hold things together, a bin as a container, a bit as a small amount, a bat as a flying animal and a hat as something worn on the head. Here had means possessed earlier. Use safe pictures or adult explanations, not a sharp pin for play. Model clear whole-word had with short a; connected had can reduce and sound different. Build a heard word from left to right, then point and blend. Adult models b without an added uh and h as a gentle breath. Respect home accents, including a pen/pin merger; the different written middle letters remain available to point to. This is spelling/encoding practice, not evidence that the child decoded an unseen word. Correct tiles do not measure pronunciation or fluency.",
+    "newLetters": ["e", "b", "h"],
+    "rounds": [
+      { "id": "build-hen", "word": "hen", "referenceCue": "reading3:word:hen", "tiles": ["n", "b", "e", "h"], "hintCue": "reading3:builder:hen:hint", "correctCue": "reading3:builder:hen:correct" },
+      { "id": "build-pen", "word": "pen", "referenceCue": "reading3:word:pen", "tiles": ["e", "p", "h", "n"], "hintCue": "reading3:builder:pen:hint", "correctCue": "reading3:builder:pen:correct" },
+      { "id": "build-pin", "word": "pin", "referenceCue": "reading3:word:pin", "tiles": ["n", "e", "p", "i"], "hintCue": "reading3:builder:pin:hint", "correctCue": "reading3:builder:pin:correct" },
+      { "id": "build-bin", "word": "bin", "referenceCue": "reading3:word:bin", "tiles": ["i", "p", "n", "b"], "hintCue": "reading3:builder:bin:hint", "correctCue": "reading3:builder:bin:correct" },
+      { "id": "build-bit", "word": "bit", "referenceCue": "reading3:word:bit", "tiles": ["t", "b", "n", "i"], "hintCue": "reading3:builder:bit:hint", "correctCue": "reading3:builder:bit:correct" },
+      { "id": "build-bat", "word": "bat", "referenceCue": "reading3:word:bat", "tiles": ["i", "t", "b", "a"], "hintCue": "reading3:builder:bat:hint", "correctCue": "reading3:builder:bat:correct" },
+      { "id": "build-hat", "word": "hat", "referenceCue": "reading3:word:hat", "tiles": ["a", "h", "t", "b"], "hintCue": "reading3:builder:hat:hint", "correctCue": "reading3:builder:hat:correct" },
+      { "id": "build-had", "word": "had", "referenceCue": "reading3:word:had", "tiles": ["d", "t", "a", "h"], "hintCue": "reading3:builder:had:hint", "correctCue": "reading3:builder:had:correct" }
+    ]
+  },
+  "texts": {
+    "id": "reading3-short-text",
+    "title": "Read with new letter links",
+    "objective": "Try two short print-first texts, then connect a named person to the stated object using the printed clue.",
+    "introCue": "reading3:texts:intro",
+    "coachText": "Grown-up support: review all fourteen links: m, a, s, t, p, i, n, o, c, d, g, e, b and h, including short e in pen. Introduce the names Ben and Pam aloud, bridge capital B and P to lowercase b and p, and explain that names start with capitals and periods end these sentences. Blend the clear whole word had with short a; here it means possessed earlier. Explain hid as the past of hide and sat as the past of sit. Functional article a is separately modeled in the whole phrase a hat: it helps name one thing and often has a reduced vowel in connected speech, not the short-a sound from hat or the letter name. Connected had can reduce too; distinguish it from the clear whole-word Had reference. Before reading, model that phrase without attaching it to Ben or Pam, then use unrelated examples with a toy and different people to demonstrate had, hid and sat without revealing either answer. Coaching and questions use richer supported language outside the controlled child print; a is an explicitly taught function word, not a CVC decoding target. Try the print before Hear these lines; adult help, hints and references remain available. These are original texts newly offered here, not proof of unseen reading or measured performance. A correct choice does not show independent reading, and listening to a reference does not measure decoding, speech or fluency. Respect home accents, including a pen/pin merger. Ask the child to point to the sentence connecting the name and object; do not infer who still has an object or where it was hidden.",
+    "passages": [
+      {
+        "id": "ben-pen",
+        "text": "Ben had a pen. Pam had a hat. Ben sat.",
+        "referenceCue": "reading3:texts:ben-pen:reference",
+        "questionCue": "reading3:texts:ben-pen:question",
+        "hintCue": "reading3:texts:ben-pen:hint",
+        "choices": [
+          { "id": "pam", "text": "Pam", "correct": true, "feedbackCue": "reading3:texts:ben-pen:pam" },
+          { "id": "ben", "text": "Ben", "correct": false, "feedbackCue": "reading3:texts:ben-pen:ben" }
+        ]
+      },
+      {
+        "id": "pam-hid",
+        "text": "Pam hid a hat. Ben hid a pen. Pam sat.",
+        "referenceCue": "reading3:texts:pam-hid:reference",
+        "questionCue": "reading3:texts:pam-hid:question",
+        "hintCue": "reading3:texts:pam-hid:hint",
+        "choices": [
+          { "id": "hat", "text": "a hat", "correct": false, "feedbackCue": "reading3:texts:pam-hid:hat" },
+          { "id": "pen", "text": "a pen", "correct": true, "feedbackCue": "reading3:texts:pam-hid:pen" }
+        ]
+      }
+    ]
+  }
+}

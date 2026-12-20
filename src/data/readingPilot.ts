@@ -1,6 +1,6 @@
 import data from './readingPilot.json';
 
-export type ReadingKind = 'sound-links' | 'blend-and-build' | 'short-text' | 'more-sound-links' | 'more-blend-and-build' | 'more-short-text' | 'print-first-words' | 'scene-texts';
+export type ReadingKind = 'sound-links' | 'blend-and-build' | 'short-text' | 'more-sound-links' | 'more-blend-and-build' | 'more-short-text' | 'print-first-words' | 'scene-texts' | 'short-e-links' | 'short-e-build' | 'short-e-text';
 export type ReadingLine = { cue: string; text: string };
 export type ReadingGrapheme = { letter: string; capital: string; referenceCue: string };
 export type ReadingSoundPosition = 'first' | 'middle' | 'last';
