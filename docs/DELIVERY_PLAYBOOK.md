@@ -4,6 +4,16 @@ Last updated: 2026-12-19. Owner: Maninder. This is the working checklist for eve
 
 ## Current priority: parent-directed English courses, private V2
 
+## Story and cumulative reading publication authorized — December19, 2026
+
+Maninder requested: "Commit and push to main." This authorizes publication of the current verified checkpoint 680e58727d5e02703abda8d84ec725018e07e51e, including Tell, explain and imagine (f2fe5bb0bde02a491776b82b2cb8e244c4fd76e7) and the Short e, b and h reading unit, through the existing GitHub-main-to-Vercel pipeline. It supersedes the earlier private-only status for this exact reviewed snapshot. GitHub main d183e65489ad97244cf362abce9de396926e5c23 is its ancestor; connected status confirms the existing b2-b-lead-generation-engine/aalearning project and https://aalearning.vercel.app/. Fast-forward main without rewriting history; preserve repository visibility, hosting audience and the existing v1.0.0 tag. Only dist/web is published by the existing Git build.
+
+The complete application is unchanged since its accepted 479 tests/56 suites, TypeScript, boundary/whitespace, nine Python guards/166 malformed or semantic cases, post-bank TypeScript/15 audio checks, decoded/hash bank, release validation and actual isolated browser acceptance. The reviewed export dist/qa-six-voices-reading3-dec19 contains 4,941 files/310.81 MiB, 4,196 MP3 and 710 WAV, with zero model weights. Bank: 4,250 guide/cue entries/4,196 unique MP3s/121,162,680 bytes. The two completed units add 528 guide/cue bindings using 522 new unique MP3s and six exact old identities, preserving every 3,722 previously published entry and delivery setting. Hosted CI/deployment and exact reviewed application/audio checks remain pending until recorded below.
+
+Exclude the concurrent Writing spec and exact unstaged playbook tail, unrelated root drafts, caches, models, sidecars, credentials and recordings. Preserve family browser tabs/storage and private preview. No Supabase or Android change is authorized. Human listening/pronunciation, audible screen-reader and actual native/microphone/offline/backup/transfer/recognition gates remain open; speech pilot stays disabled and physical-device testing deferred. The whole playbook remains unfinished. Continue later curriculum work privately under the unchanged four-hour job; future units retain their own applicable acceptance and publication boundaries.
+
+
+
 ## Short e, b and h — December19, 2026
 
 **Verified and ready for private browser review:** the next cumulative reading unit adds Short e, b and h; Change and blend more words; and Read with new letter links. Parents can choose any of the three starts. Three new letter links, eight one-letter word changes and two literal subject/object passages extend the earlier eleven links. Whole-word references and written choices do not establish isolated sound quality, independent reading, speech or fluency. Article a, past forms, capital names and connected reduced forms have explicit adult support. Production remainsd183e65; this unit stays private for review.

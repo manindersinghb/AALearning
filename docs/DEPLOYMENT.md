@@ -1,5 +1,15 @@
 # GitHub and Vercel release
 
+## Story and cumulative reading publication authorized — December19, 2026
+
+Maninder requested: "Commit and push to main." This authorizes publication of the current verified checkpoint 680e58727d5e02703abda8d84ec725018e07e51e, including Tell, explain and imagine (f2fe5bb0bde02a491776b82b2cb8e244c4fd76e7) and the Short e, b and h reading unit, through the existing GitHub-main-to-Vercel pipeline. It supersedes the earlier private-only status for this exact reviewed snapshot. GitHub main d183e65489ad97244cf362abce9de396926e5c23 is its ancestor; connected status confirms the existing b2-b-lead-generation-engine/aalearning project and https://aalearning.vercel.app/. Fast-forward main without rewriting history; preserve repository visibility, hosting audience and the existing v1.0.0 tag. Only dist/web is published by the existing Git build.
+
+The complete application is unchanged since its accepted 479 tests/56 suites, TypeScript, boundary/whitespace, nine Python guards/166 malformed or semantic cases, post-bank TypeScript/15 audio checks, decoded/hash bank, release validation and actual isolated browser acceptance. The reviewed export dist/qa-six-voices-reading3-dec19 contains 4,941 files/310.81 MiB, 4,196 MP3 and 710 WAV, with zero model weights. Bank: 4,250 guide/cue entries/4,196 unique MP3s/121,162,680 bytes. The two completed units add 528 guide/cue bindings using 522 new unique MP3s and six exact old identities, preserving every 3,722 previously published entry and delivery setting. Hosted CI/deployment and exact reviewed application/audio checks remain pending until recorded below.
+
+Exclude the concurrent Writing spec and exact unstaged playbook tail, unrelated root drafts, caches, models, sidecars, credentials and recordings. Preserve family browser tabs/storage and private preview. No Supabase or Android change is authorized. Human listening/pronunciation, audible screen-reader and actual native/microphone/offline/backup/transfer/recognition gates remain open; speech pilot stays disabled and physical-device testing deferred. The whole playbook remains unfinished. Continue later curriculum work privately under the unchanged four-hour job; future units retain their own applicable acceptance and publication boundaries.
+
+
+
 ## Confirmed conversation deployment — December18, 2026
 
 **Published and verified:** GitHub main fast-forwarded fromd02af17 to [d183e65489ad97244cf362abce9de396926e5c23](https://github.com/manindersinghb/AALearning/commit/d183e65489ad97244cf362abce9de396926e5c23), containing the verified Ask, clarify and explain lesson04ba964 plus release authorization. [GitHub verification50437165459](https://github.com/manindersinghb/AALearning/actions/runs/50437165459) succeeded. [Vercel deployment](https://vercel.com/b2-b-lead-generation-engine/aalearning/Af7aboJrbLFn5tvdtLFWSaAz5MdR) completed in the existing project; production is [aalearning.vercel.app](https://aalearning.vercel.app/).
