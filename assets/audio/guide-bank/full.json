@@ -1,5 +1,5 @@
 {
-  "bytes": 127507080,
+  "bytes": 135816000,
   "codec": {
     "bitrate_mode": "CONSTANT",
     "compression_level": 0.8,
@@ -2799,6 +2799,328 @@
         "kbps": 40.0,
         "seconds": 1.152,
         "sha256": "f47da42890d514a9360619b406afc012e8dac38661132d9e80e699340bd14b5d"
+      },
+      "reading4:builder:fan:correct": {
+        "bytes": 35880,
+        "file": "clips/8bb2d5bbb7a7003c0d831e490b2a83fe0dfc062aa849494de2e254d61f069556.mp3",
+        "kbps": 40.0,
+        "seconds": 7.176,
+        "sha256": "00200de316035252c155a342ba8b1a2acf7ccaab41a7eca7b1c19b99cfab7fa0"
+      },
+      "reading4:builder:fan:hint": {
+        "bytes": 35400,
+        "file": "clips/f12d1a7dddeb1aab0d9ca117a40c01150f1766a87f5e7248486a814c47c5473d.mp3",
+        "kbps": 40.0,
+        "seconds": 7.08,
+        "sha256": "df28d21e5f6dc54c04e726dd56e1cb55f758c34d39833ad307ebdfebdcbaf912"
+      },
+      "reading4:builder:fin:correct": {
+        "bytes": 37560,
+        "file": "clips/6f07387532dc801e7048d5f5b9c8969898fbd681183115b7346ffecca7926a6a.mp3",
+        "kbps": 40.0,
+        "seconds": 7.512,
+        "sha256": "82248d07d5bd9102664a55494ff367ab5ed6d145327554fe7f8c9620d1af793b"
+      },
+      "reading4:builder:fin:hint": {
+        "bytes": 35280,
+        "file": "clips/dcb009c36176d9b1a1c98caf7078ec3b5a7df651867e24e6fcdf2858429c1903.mp3",
+        "kbps": 40.0,
+        "seconds": 7.056,
+        "sha256": "a5646d7fbb373778715da4cf6a57791f2d01e67dc22fe1bdf1802b2439d0de88"
+      },
+      "reading4:builder:fit:correct": {
+        "bytes": 38280,
+        "file": "clips/46998576ab120599fc6291ad3ad494823354955d491607b6dd95e9b9fd3e391e.mp3",
+        "kbps": 40.0,
+        "seconds": 7.656,
+        "sha256": "e3490c273a0e16157513ca7039f86f0b61c44604f11845d4bd9a2fdbe9fd74ac"
+      },
+      "reading4:builder:fit:hint": {
+        "bytes": 35760,
+        "file": "clips/3a639c936cf2ad3a772d3fa9860200e898312ecd9e7d7b4566e79d488ca6fe1a.mp3",
+        "kbps": 40.0,
+        "seconds": 7.152,
+        "sha256": "d919a47c3c33e0d65d30f22da1c26b2e5476824468ecb86f582203e3d43ba169"
+      },
+      "reading4:builder:fun:correct": {
+        "bytes": 38760,
+        "file": "clips/4a1ca0a6671345b457c2d6929e0e1857ff48d37616d3cd74f087af3a4a77c5a5.mp3",
+        "kbps": 40.0,
+        "seconds": 7.752,
+        "sha256": "9b8c7e13af09747bb8349e4689d099b82dc01a9ed500a480380cc51c166f8e28"
+      },
+      "reading4:builder:fun:hint": {
+        "bytes": 37680,
+        "file": "clips/9dcd945712a4c4a29a63757f7d5eb240d989ded610860f164455cd9b639fcedb.mp3",
+        "kbps": 40.0,
+        "seconds": 7.536,
+        "sha256": "a81afef144a5c6b981338e899c4460cb74386c1f2998b0efd64addf836cf10fa"
+      },
+      "reading4:builder:intro": {
+        "bytes": 47400,
+        "file": "clips/c76310ffa9753267dfff967968b5f56e98c96797953db81717a88067f4598411.mp3",
+        "kbps": 40.0,
+        "seconds": 9.48,
+        "sha256": "bdeb392f21907dbb1ed424016946c7a434200b2c073505f81c0174f059cdc7c8"
+      },
+      "reading4:builder:lit:correct": {
+        "bytes": 40680,
+        "file": "clips/eb8fda4fadc8c353502fe101008c455ca4b80e76f3932e7e9c8b0f95c376a4ad.mp3",
+        "kbps": 40.0,
+        "seconds": 8.136,
+        "sha256": "7b6e3ac8e9c7fcbeaa40e2300cc8ddd7c99233294e85bafe97eb2727f075dcff"
+      },
+      "reading4:builder:lit:hint": {
+        "bytes": 34920,
+        "file": "clips/391b5c36085f42f2371db862db37f0a2126d7d229aa115a3f323405e12ff376b.mp3",
+        "kbps": 40.0,
+        "seconds": 6.984,
+        "sha256": "192642d8df8de0e98070269e81d0e06eec09d35f3687d7be5d68d2d37d99a027"
+      },
+      "reading4:builder:log:correct": {
+        "bytes": 39360,
+        "file": "clips/9f5bdf9ebb08aabd48a43d86544d125990ba2c1f13e4285d5841b7c456afdf4d.mp3",
+        "kbps": 40.0,
+        "seconds": 7.872,
+        "sha256": "5d794476e9fdbc8a7e615169c91388ec04483043efa8212dcddac9f16214b5db"
+      },
+      "reading4:builder:log:hint": {
+        "bytes": 36960,
+        "file": "clips/fdebefa22f63da0b0a6e2e1e1ae2a8300fb4f0b64e479534699d12b397676787.mp3",
+        "kbps": 40.0,
+        "seconds": 7.392,
+        "sha256": "adb5ce412f895d2b49ade9a7dc2193c6488510ceeb28d28d5f46de10e172fff8"
+      },
+      "reading4:builder:lot:correct": {
+        "bytes": 39720,
+        "file": "clips/a1219adbf90d8a60b5be170c827f367b23425cd22fd7a54ac36fbfe926bcc2de.mp3",
+        "kbps": 40.0,
+        "seconds": 7.944,
+        "sha256": "1811f1afed2cd59134823050b2ed835148e1dd542cc96d92e6235bf54b60f3c4"
+      },
+      "reading4:builder:lot:hint": {
+        "bytes": 35880,
+        "file": "clips/0b77a24ef74f6e82e120acc821f7a563204e4b1bc2bf9323119d26cae43f3bd8.mp3",
+        "kbps": 40.0,
+        "seconds": 7.176,
+        "sha256": "6a1962bf95771239d36507d8296c762efd90468d95b5c9583b7af9737f635fea"
+      },
+      "reading4:builder:sun:correct": {
+        "bytes": 31800,
+        "file": "clips/3b32a63665e46f2c1095e883d4e6b6db215c4ed45a22cd6c512f186b7cd59633.mp3",
+        "kbps": 40.0,
+        "seconds": 6.36,
+        "sha256": "fbabaa71937990b2ab443ae6404db696e7fef2608525e40ab77625b126a3f1c5"
+      },
+      "reading4:builder:sun:hint": {
+        "bytes": 40920,
+        "file": "clips/bfb8e6067157b82ef382e7b2dfa073b820c04c0bcc35dc8ec31986f081f7f0a2.mp3",
+        "kbps": 40.0,
+        "seconds": 8.184,
+        "sha256": "7b0dfdd617b370c165507f896e95853dd3584bbf426491c6c149ae5b4db45529"
+      },
+      "reading4:sounds:fun:correct": {
+        "bytes": 34800,
+        "file": "clips/c9ed5a726a8db878c7e5afad34bad2f661e31cae9d740320e11dc58a29426e9d.mp3",
+        "kbps": 40.0,
+        "seconds": 6.96,
+        "sha256": "a4345cf7a0cbb9266760d6c52bdb0aedcac35ad3acd81ea52b2b0afa3163bf54"
+      },
+      "reading4:sounds:fun:hint": {
+        "bytes": 35880,
+        "file": "clips/db81b2b8c6fbeede0d874ab0efecc45054f5b3fd4c04f87763002eb40527db77.mp3",
+        "kbps": 40.0,
+        "seconds": 7.176,
+        "sha256": "2c6025360bffdf0e696d24e4c98386ef02d57ebbf03cec48417f6d31665d07ed"
+      },
+      "reading4:sounds:fun:prompt": {
+        "bytes": 33600,
+        "file": "clips/40138b87572d5e49bceddd17163e1d8d082641ab5ef4867c865b857446a38ca8.mp3",
+        "kbps": 40.0,
+        "seconds": 6.72,
+        "sha256": "f1f12cfdc4a7e400880fd4da02325df29f657904cd9776890ef02d2948df9358"
+      },
+      "reading4:sounds:intro": {
+        "bytes": 38160,
+        "file": "clips/1fec381f70cf58532ed85d36fba20bb630ebf874d1910f02721512406a58cf4f.mp3",
+        "kbps": 40.0,
+        "seconds": 7.632,
+        "sha256": "c525b0379073050b45c23b68a660c6e6aa08ec4eb5d533736c45d404757aa304"
+      },
+      "reading4:sounds:log:correct": {
+        "bytes": 33240,
+        "file": "clips/78ac087f09dae44cdc8b504c1d0e7c25d79feefa0b81ab3cd609d2c103a1cfc3.mp3",
+        "kbps": 40.0,
+        "seconds": 6.648,
+        "sha256": "c97ae0719d2e4128b30e6bf9b59565303cdd62e4818394065c7ea5c9a37348ff"
+      },
+      "reading4:sounds:log:hint": {
+        "bytes": 37320,
+        "file": "clips/57caa433c057ed7c4b4226f960c04967098bca927d6859f8cf107bc05d348fc6.mp3",
+        "kbps": 40.0,
+        "seconds": 7.464,
+        "sha256": "ea79e5433e1b0235e1ba67c124610b17d669339e4d4bfa2f9701d4e04d908a8f"
+      },
+      "reading4:sounds:log:prompt": {
+        "bytes": 32520,
+        "file": "clips/04e52c94d0b85d218633a6042652f556905a41db0077502492d5aa13c072532d.mp3",
+        "kbps": 40.0,
+        "seconds": 6.504,
+        "sha256": "d594f40a44c32673a47ad8b735917481156bd9d752e2393617944407b27e161f"
+      },
+      "reading4:sounds:sun:correct": {
+        "bytes": 34080,
+        "file": "clips/95ca18d808b00f31be8bf728aa5223d6c012c9971a7df8f6054ce24ce7dab786.mp3",
+        "kbps": 40.0,
+        "seconds": 6.816,
+        "sha256": "78f0b9e15ea64af785d21e0bb7c3d705a2b236e9892c4a562215bdfba6073036"
+      },
+      "reading4:sounds:sun:hint": {
+        "bytes": 37320,
+        "file": "clips/6add694d600685b26369f0d07817c5e2a73359f71e54ec5a6936ab52e532da01.mp3",
+        "kbps": 40.0,
+        "seconds": 7.464,
+        "sha256": "7c73e3ed8be8ab3e21d7ee8f4b4811dbe626b80f4ecc5f2a4ebbb9d155526264"
+      },
+      "reading4:sounds:sun:prompt": {
+        "bytes": 33960,
+        "file": "clips/fff678a35a2409043ae76252c3e39c753441943b8981470199bb9018a5690270.mp3",
+        "kbps": 40.0,
+        "seconds": 6.792,
+        "sha256": "e9056f22fc5e4780f51039b3de97171ef9423fff5910a64672c16fb764731e1b"
+      },
+      "reading4:texts:gus-fan:hint": {
+        "bytes": 33720,
+        "file": "clips/d3d700d647be9d36ef43adb0d1b4cd49b49e4884234c4562d76cea2c6d9c19d7.mp3",
+        "kbps": 40.0,
+        "seconds": 6.744,
+        "sha256": "d5656a30391e0dbef966e154bae95851ea0d7f2960c7bde3183fd1d1d35f3703"
+      },
+      "reading4:texts:gus-fan:log": {
+        "bytes": 32280,
+        "file": "clips/25de033dbf6704f071c42628df7d11f033daec49327c80daa0e5541c745e7b31.mp3",
+        "kbps": 40.0,
+        "seconds": 6.456,
+        "sha256": "868fb40d4cbd0d1eeb78e135c106c85ddcbd36737685f2c27856131b8819b4b8"
+      },
+      "reading4:texts:gus-fan:mat": {
+        "bytes": 31320,
+        "file": "clips/3de4b1621291e58cc8e4c264177e8fba039f2c03a1c432f16a58baf1b1f8b7a1.mp3",
+        "kbps": 40.0,
+        "seconds": 6.264,
+        "sha256": "d1730e7403f919f5712a0da90b9f4526eea30f4c17f8fd555e03e4ded05813f2"
+      },
+      "reading4:texts:gus-fan:question": {
+        "bytes": 13800,
+        "file": "clips/15d14234c7c3869170ad05419effa2c0c877d170b91f391905e3a0247b24cc45.mp3",
+        "kbps": 40.0,
+        "seconds": 2.76,
+        "sha256": "3851d38e87aad488aef36c62a8a297dd4a42999543e929cbc58fdfa0b810fbd2"
+      },
+      "reading4:texts:gus-fan:reference": {
+        "bytes": 21240,
+        "file": "clips/a6787b222208de6e014af518d76bf2019b8006a5b81c035908790e187aaece87.mp3",
+        "kbps": 40.0,
+        "seconds": 4.248,
+        "sha256": "e90fe85c59d01f92d6de10d456d6960c06b218e4ce12f37814d3c0b679929f41"
+      },
+      "reading4:texts:gus-lid:fan": {
+        "bytes": 33600,
+        "file": "clips/97dec0e9ecc6d7135dad2489e809ed730315d62fd6f410033841d4e9a4d0b4aa.mp3",
+        "kbps": 40.0,
+        "seconds": 6.72,
+        "sha256": "e13606f017a1f445da5732436ec0c018287df899e58d78947f38c14aa286d899"
+      },
+      "reading4:texts:gus-lid:hint": {
+        "bytes": 33360,
+        "file": "clips/eafa732ecd98ffdd6b54d57c9414c8d98e17c7de574dbac9cd061a9746ba0367.mp3",
+        "kbps": 40.0,
+        "seconds": 6.672,
+        "sha256": "1c81517a7a01ed15cafb9b25f089a219cba51c7b996b6918adf881bca1ee1907"
+      },
+      "reading4:texts:gus-lid:lid": {
+        "bytes": 36000,
+        "file": "clips/2ca37505aad8429efc94696c8a1774204e340257116193add7fb65883dc6a4cb.mp3",
+        "kbps": 40.0,
+        "seconds": 7.2,
+        "sha256": "d5667ff897c54386231e14acbfb2227e2382c5db9b86f8af0bb17d7929d537c1"
+      },
+      "reading4:texts:gus-lid:question": {
+        "bytes": 10200,
+        "file": "clips/98822bdf338ff12b129595b539c8b5b943a52066009118559d2e6645f1cc8701.mp3",
+        "kbps": 40.0,
+        "seconds": 2.04,
+        "sha256": "7793accd882cb7fb3ab9de530d88c25c3730de82edfe53f8986a97e323b06728"
+      },
+      "reading4:texts:gus-lid:reference": {
+        "bytes": 22680,
+        "file": "clips/d616e7841904d96127ace96763223ff7f7e92fad4e8de6127355cb738dfbea06.mp3",
+        "kbps": 40.0,
+        "seconds": 4.536,
+        "sha256": "4cd8e82f843b6e21e47771af08599c15810fc7b5fd6b622c76c9c5d85c03206e"
+      },
+      "reading4:texts:intro": {
+        "bytes": 63840,
+        "file": "clips/cf9132bdad2431808ed627e68bd26ebd1c906b2b6ae82f903a1633d3026048f4.mp3",
+        "kbps": 40.0,
+        "seconds": 12.768,
+        "sha256": "760cf4212855ff21b7523b2b4210b9dacb5c8fb60472e1ceaa87726bf679aeb2"
+      },
+      "reading4:word:fan": {
+        "bytes": 5640,
+        "file": "clips/f303bad16d98c90b711c10dddb4bb78bbc6a6bd4c21f80618a538f2e9b1946a1.mp3",
+        "kbps": 40.0,
+        "seconds": 1.128,
+        "sha256": "d43e8335068e9de06497145a79d620266f6597982be3b0175eeced153162d1a7"
+      },
+      "reading4:word:fin": {
+        "bytes": 5760,
+        "file": "clips/81b0a604377e9f2c61d2532bf71dcc6f02950716c778f95c523ce7be92b520e3.mp3",
+        "kbps": 40.0,
+        "seconds": 1.152,
+        "sha256": "bb12aea72354f432eb3e93c04b089c83b2164d26ae84f0ec09b2b9dadaad0391"
+      },
+      "reading4:word:fit": {
+        "bytes": 5280,
+        "file": "clips/abaf78a7d13fa05a2df286080973614a70f4ec97b8c323c5a64f1fe1fbcbc51f.mp3",
+        "kbps": 40.0,
+        "seconds": 1.056,
+        "sha256": "e12680dab71f61457874ceec23ed208082e314e87186616e03da38d0ddd9ad3a"
+      },
+      "reading4:word:fun": {
+        "bytes": 5760,
+        "file": "clips/9520ee236013d055b8f482655efbb5be121159cf14c38fabdd59289d19946a82.mp3",
+        "kbps": 40.0,
+        "seconds": 1.152,
+        "sha256": "a9aeb5a89100f8600bfb03adea6e23951d3d270f664e9b7d73e0f6e2cd174978"
+      },
+      "reading4:word:lit": {
+        "bytes": 5520,
+        "file": "clips/5a2dee90864226b4be2221636d7493e0919ccac71853d4f3e3ed0d88b2b2fffa.mp3",
+        "kbps": 40.0,
+        "seconds": 1.104,
+        "sha256": "04789b677ad3ac4eb693bbac5574a8cf94c6465db3614105d538420296d6cf49"
+      },
+      "reading4:word:log": {
+        "bytes": 5880,
+        "file": "clips/ec2a202ee00f68af54546815611316b63475dbbd53ef56780485f91b8d760743.mp3",
+        "kbps": 40.0,
+        "seconds": 1.176,
+        "sha256": "5b5662c4f35554adeb7f90d8f016da5faeddcef8982d8c5b70f534f7e1685717"
+      },
+      "reading4:word:lot": {
+        "bytes": 6000,
+        "file": "clips/5a867c0bb5b91ffb1861f4a04d08ec48d87b94451832b45c8634c2062d11f7cb.mp3",
+        "kbps": 40.0,
+        "seconds": 1.2,
+        "sha256": "9e9fbf3f121ee0c31f07dd0944f7fc54cbc99bd539b29ef495d7ea9dede63869"
+      },
+      "reading4:word:sun": {
+        "bytes": 5640,
+        "file": "clips/923513959120fce725120d1f88a50be6884e0d4be20386a61478050d742d9646.mp3",
+        "kbps": 40.0,
+        "seconds": 1.128,
+        "sha256": "2be218d6ee34c262b1c4101f7be795e14e42ea73098be337300f9a53ce69e06c"
       },
       "reading:builder:am:correct": {
         "bytes": 29520,
@@ -7898,6 +8220,328 @@
         "seconds": 0.984,
         "sha256": "3fb9af971e627907a1d1094133f93da5d535fc1a6be23e3f6a91b16ffd15e955"
       },
+      "reading4:builder:fan:correct": {
+        "bytes": 37320,
+        "file": "clips/db326efe8792d434dea7f3c7f9e7c7ea6989749e1d6121bdb6f6f724603e5177.mp3",
+        "kbps": 40.0,
+        "seconds": 7.464,
+        "sha256": "f18506b8724e6e4d60a84c8bb5b3094148a55a17a3e968084a791456e5a662ec"
+      },
+      "reading4:builder:fan:hint": {
+        "bytes": 36120,
+        "file": "clips/83256ecf5275167416ccaa8c3b3759b9dffeeca5a6cc8298913f92877af64e3f.mp3",
+        "kbps": 40.0,
+        "seconds": 7.224,
+        "sha256": "0590aa767803e1e2f298e441d94db757fd7e40660dd77f66f601aef884c2f803"
+      },
+      "reading4:builder:fin:correct": {
+        "bytes": 38160,
+        "file": "clips/85ca4e06004fd9611e4052d2d4b9785a57e48a4a66735e060ed273697b3b5c24.mp3",
+        "kbps": 40.0,
+        "seconds": 7.632,
+        "sha256": "27f33878c2c7b56941e7adf4c7c08886d7fe9621b19b991400e2ef177f67533e"
+      },
+      "reading4:builder:fin:hint": {
+        "bytes": 36360,
+        "file": "clips/44543734aed4d6791f6a91839bc80144f3f914c9a8528aaa5a87f0c6bda65684.mp3",
+        "kbps": 40.0,
+        "seconds": 7.272,
+        "sha256": "e7086d83276c425912d8324b710de4220d88c94a3597454e756023e6f8f95791"
+      },
+      "reading4:builder:fit:correct": {
+        "bytes": 37440,
+        "file": "clips/e1e48359ae216b512c1b91e4e05ef907a6628fd713c5d718d7e4a16b9861d2c1.mp3",
+        "kbps": 40.0,
+        "seconds": 7.488,
+        "sha256": "7c17922dc41a76aa8a1791c873d00532f9584637108f88ca68458f8d6a989d61"
+      },
+      "reading4:builder:fit:hint": {
+        "bytes": 36000,
+        "file": "clips/ed8500dd41d36302967a828cadd0898a15085cc0a7faa78619ad82491884d781.mp3",
+        "kbps": 40.0,
+        "seconds": 7.2,
+        "sha256": "12edc92d1211dae3d112cbca6450d89fc43c510a3e369466756a7e3cb2a07c63"
+      },
+      "reading4:builder:fun:correct": {
+        "bytes": 42000,
+        "file": "clips/cef48699bacb2db77ad951d0525b9390b9b4309257c6856eb4746d57214d66c2.mp3",
+        "kbps": 40.0,
+        "seconds": 8.4,
+        "sha256": "17c26d931c97ee54ecf0e6033b1bb787a01c2df1f959a35b5d915c2c9b1c55dd"
+      },
+      "reading4:builder:fun:hint": {
+        "bytes": 37680,
+        "file": "clips/76eca6fc4e562880838976f0cb4756aadc6e4b47a23d8dca558b26e3057aaf2a.mp3",
+        "kbps": 40.0,
+        "seconds": 7.536,
+        "sha256": "83e4ac0bc0cd60666c66d3db5cbc1cec98b5c94b8c697f552e94dc7c0caaf015"
+      },
+      "reading4:builder:intro": {
+        "bytes": 48720,
+        "file": "clips/59ff5617757480cc714d89459b9814c7c0cacb9b284f3ddceea38fefc96468e6.mp3",
+        "kbps": 40.0,
+        "seconds": 9.744,
+        "sha256": "d44623bc6e24eaf72bb3309bbda9085800fe1474cf4328e1a11afb6821c2621f"
+      },
+      "reading4:builder:lit:correct": {
+        "bytes": 41280,
+        "file": "clips/8eeea15b0f99ca025b869c862a99cc7827309e1f9ce0098ab3ea4a57cd6831a5.mp3",
+        "kbps": 40.0,
+        "seconds": 8.256,
+        "sha256": "6d40d2387d7c10f37ad519968ffa7b3f97642be5981aa2fd4101b597019057aa"
+      },
+      "reading4:builder:lit:hint": {
+        "bytes": 34200,
+        "file": "clips/696e60c0fce12745b1c4e8672da166e06ebddce4135089a8f48ad8d96918f647.mp3",
+        "kbps": 40.0,
+        "seconds": 6.84,
+        "sha256": "505e072733592276c312b1e9fd6e8272a4d162418f61a8d25a3a75c6b5609a50"
+      },
+      "reading4:builder:log:correct": {
+        "bytes": 39000,
+        "file": "clips/b950218ba9e6bfb5c0c68d4974c5f143be54a3a5b84a7c0a71fa6833dc4a370f.mp3",
+        "kbps": 40.0,
+        "seconds": 7.8,
+        "sha256": "7c1a7b3511c58596515996ca1953ae36419f62c8f4403b459d5a8ad6cebafa58"
+      },
+      "reading4:builder:log:hint": {
+        "bytes": 36720,
+        "file": "clips/32cc4a81db9bef2479a1a06769af579c70c59f0c92e356451cd86075b5fec0e5.mp3",
+        "kbps": 40.0,
+        "seconds": 7.344,
+        "sha256": "d18032beda97b5262e06e99400201a3d51fe31002e35b615cdbc4e6fbdcef962"
+      },
+      "reading4:builder:lot:correct": {
+        "bytes": 41760,
+        "file": "clips/750cf1bcaf9a799cfd279af3c161dcfdb62f1cbd581a91befc0a934203fed07a.mp3",
+        "kbps": 40.0,
+        "seconds": 8.352,
+        "sha256": "2ecb0a32f30d07dddd463bfa2c6fcdf6d795fd9f6457e1215476550c8e88609c"
+      },
+      "reading4:builder:lot:hint": {
+        "bytes": 36360,
+        "file": "clips/25d6555d2edd33aecb7e2532aacae3185a578c1a7cb208bc916ccb631844a973.mp3",
+        "kbps": 40.0,
+        "seconds": 7.272,
+        "sha256": "c4d7cc2ff4de7346b76e0d0f791a122c41a3b3148f7c63ca9afb4f00da161bc5"
+      },
+      "reading4:builder:sun:correct": {
+        "bytes": 34080,
+        "file": "clips/dce948f3bd302a38c7428149b1fdfd4b208638a6c1e357afc9d4a83bd8a96531.mp3",
+        "kbps": 40.0,
+        "seconds": 6.816,
+        "sha256": "9ad74653edd34ff51fc8e44eb9fbe7f778341ac7fc712da0689f7187b07e50e4"
+      },
+      "reading4:builder:sun:hint": {
+        "bytes": 43080,
+        "file": "clips/301ae848118a1b7e5ba4107969bab0aa3d0f2cdc6179676e8cb4006c332e730f.mp3",
+        "kbps": 40.0,
+        "seconds": 8.616,
+        "sha256": "85425d0ff8d4d710faa9344ebce0b45a15fca335657e592d0430e133d5b2cae9"
+      },
+      "reading4:sounds:fun:correct": {
+        "bytes": 35760,
+        "file": "clips/94d48b5cead2ba1eec1ba5ab2713dc937669cd59dee2774bd4188788b410c8bd.mp3",
+        "kbps": 40.0,
+        "seconds": 7.152,
+        "sha256": "2b2bc6455a9a9e79b81ca326a5c1fa0ce0a633d3abd802f0b8f56041180c9d51"
+      },
+      "reading4:sounds:fun:hint": {
+        "bytes": 36720,
+        "file": "clips/86d8d389809f88b512daa544d9735ed6de067c3c6bf36d3968b24a407311d9f5.mp3",
+        "kbps": 40.0,
+        "seconds": 7.344,
+        "sha256": "eb181089977c6d6f27344d123404ad98a3c45aa7b56646282ab13a6b93b8c857"
+      },
+      "reading4:sounds:fun:prompt": {
+        "bytes": 32160,
+        "file": "clips/9279847ee0f2a675c75d6f98ea7ea003ad00fbe647323fe097161afafae983ff.mp3",
+        "kbps": 40.0,
+        "seconds": 6.432,
+        "sha256": "410ddb02e62047b1d4035ef2c9c010a8b58afb83c194227f6e76e30a9b886ad1"
+      },
+      "reading4:sounds:intro": {
+        "bytes": 40320,
+        "file": "clips/7330cf7ffa64d612f97e9491f4ffe7d90a34af267f4ee43a3fa3989336e38c67.mp3",
+        "kbps": 40.0,
+        "seconds": 8.064,
+        "sha256": "5b1fdca89eb91781af0e51bca315126d2b010a30a4d9bd0972d30aa3df5df591"
+      },
+      "reading4:sounds:log:correct": {
+        "bytes": 32400,
+        "file": "clips/3451082b67d0094f77a36974efa704b6c6bcc0d760729281336f609fe540ebe3.mp3",
+        "kbps": 40.0,
+        "seconds": 6.48,
+        "sha256": "62bb63207b892f8a298382e0eacc41ac1aeb78b1253128854758518eb93159ec"
+      },
+      "reading4:sounds:log:hint": {
+        "bytes": 39480,
+        "file": "clips/a62dc78b4aebbab5f0245e41546cfb539064d001011617db4142109bce064a3f.mp3",
+        "kbps": 40.0,
+        "seconds": 7.896,
+        "sha256": "ceac7160d6eeb0aa36bbc1e16d4a625d8a9e62f6489fb122295274ec91b9c617"
+      },
+      "reading4:sounds:log:prompt": {
+        "bytes": 31920,
+        "file": "clips/70d406af1f2e7e84d6708abe355edb7d488c5c98f2dcd7bb0a9d0e88468ed961.mp3",
+        "kbps": 40.0,
+        "seconds": 6.384,
+        "sha256": "cfbac07c7b9d875d9f85fe50e912173665591953ecf389ba9d4bf14cf60e2cf1"
+      },
+      "reading4:sounds:sun:correct": {
+        "bytes": 34440,
+        "file": "clips/eba8f9834a3a40712c816162729a11de299eff6b9f180d4d843ebe0a9e24d72f.mp3",
+        "kbps": 40.0,
+        "seconds": 6.888,
+        "sha256": "c1cf0b06e0e9eedc51a49de09d3105a33818cd27da809898c2f5a03f28801f78"
+      },
+      "reading4:sounds:sun:hint": {
+        "bytes": 38160,
+        "file": "clips/73333d4ed6e5eaedc5bcd91d906847d4ead14d2123b7b18b3e73c3e2eb701a61.mp3",
+        "kbps": 40.0,
+        "seconds": 7.632,
+        "sha256": "a8178d5c768a9552fcd68f5a8c51c9d40f13bdb4abf228149e308003346eb742"
+      },
+      "reading4:sounds:sun:prompt": {
+        "bytes": 32640,
+        "file": "clips/ac95c630a52c102537fcc3a35e5fecabc62454dd30d8016f19cb4cbbb7d818f2.mp3",
+        "kbps": 40.0,
+        "seconds": 6.528,
+        "sha256": "aa6da6e47d6ac5cf00aaa5b1b8909127d4240b5ab8811b62548d8388d2fa91bc"
+      },
+      "reading4:texts:gus-fan:hint": {
+        "bytes": 34080,
+        "file": "clips/390a1038b3a16e2159be8464cba66288a7fd7a30fc204d3c9dbf404c01b0e5f0.mp3",
+        "kbps": 40.0,
+        "seconds": 6.816,
+        "sha256": "41162889f96772492d9889f9d6d3862c5f135ba2f27aab4763683fb826c5e62b"
+      },
+      "reading4:texts:gus-fan:log": {
+        "bytes": 30720,
+        "file": "clips/af821ba323cd281501ac07178528e5fbc771441319bef6fadb62aee8587dacaf.mp3",
+        "kbps": 40.0,
+        "seconds": 6.144,
+        "sha256": "d9e9d1e791bb16565549c56d31c1b1b0cbf4fad100e4c7096d8ba609c443b301"
+      },
+      "reading4:texts:gus-fan:mat": {
+        "bytes": 29160,
+        "file": "clips/e9e9c6d58d2bb32f69d69251e0775afac9f365b3f1652735ec4770fdedc0784e.mp3",
+        "kbps": 40.0,
+        "seconds": 5.832,
+        "sha256": "db8c95bb60d41d6dd3e6cff21b27b7e45784d462f6968833f60c8f644a28a3fd"
+      },
+      "reading4:texts:gus-fan:question": {
+        "bytes": 8880,
+        "file": "clips/ac2539297432c890d82203efe08d3cd56f7f7c281a4b9676e4837a8628f04c71.mp3",
+        "kbps": 40.0,
+        "seconds": 1.776,
+        "sha256": "01839b95caeea527f389bef3c24aee2220adf56e6410f1f128270b4b1eab435a"
+      },
+      "reading4:texts:gus-fan:reference": {
+        "bytes": 16560,
+        "file": "clips/7f555014a882aec902d6af420dea1caf319b9065070dabe31c3341e01c0019f8.mp3",
+        "kbps": 40.0,
+        "seconds": 3.312,
+        "sha256": "4e4b3a0b96fbf8a14e83db811ca094d0a53748b6eefbd221c47b2631d3a28a03"
+      },
+      "reading4:texts:gus-lid:fan": {
+        "bytes": 33360,
+        "file": "clips/00f464ffebc2ec225b9df8e2549227885b6ad7b342d065d49328bb9ac4471078.mp3",
+        "kbps": 40.0,
+        "seconds": 6.672,
+        "sha256": "acaf824f81c8868aee03742b6fccecec51997cd1017960a8f8abc018228f3e8c"
+      },
+      "reading4:texts:gus-lid:hint": {
+        "bytes": 33000,
+        "file": "clips/bc3ff4c04f2333d772020dedbe7ae0f6c31d4495980d38cf6174c0dd59e2c2aa.mp3",
+        "kbps": 40.0,
+        "seconds": 6.6,
+        "sha256": "6d0e5c7ac9cc7a21ed16c821dbc3023a034e3959bf132f67d9c48280941a0c60"
+      },
+      "reading4:texts:gus-lid:lid": {
+        "bytes": 34080,
+        "file": "clips/89af2b2f83511e71347613b9514c32ab1c92e450d936b9ff5d191c6b605bf6da.mp3",
+        "kbps": 40.0,
+        "seconds": 6.816,
+        "sha256": "94d97409b608e63b9d4dd7ba538b1f0dc8edca3b023b91817da6cd571e09ccb9"
+      },
+      "reading4:texts:gus-lid:question": {
+        "bytes": 7680,
+        "file": "clips/4ddd14f434b169ebb544d0ea1498defca5c3a07ae0d070adc1125db6c95538f2.mp3",
+        "kbps": 40.0,
+        "seconds": 1.536,
+        "sha256": "f85d967fa6a24c759f4738279719e8610cbc43f8a8c1ffa482fa2a09ecddf67e"
+      },
+      "reading4:texts:gus-lid:reference": {
+        "bytes": 18240,
+        "file": "clips/a903ad994f957ace6604d5b70baa55b352b91c910825f8b308bbe6bbe60e65ed.mp3",
+        "kbps": 40.0,
+        "seconds": 3.648,
+        "sha256": "cb4a39245f3195467f8bd99b27778cee282d16fa4e27d0462ef7dcc44ea2be58"
+      },
+      "reading4:texts:intro": {
+        "bytes": 70440,
+        "file": "clips/844b4199d2ebaf1b7669a1f027fa8441dba4101a073aae7010bce46b85c1c85e.mp3",
+        "kbps": 40.0,
+        "seconds": 14.088,
+        "sha256": "5552d7ae776d3e22ad352a356677e6d6dc17e67c706daf253083d8bce7f4d151"
+      },
+      "reading4:word:fan": {
+        "bytes": 5160,
+        "file": "clips/3c7346b1d267abda4706cccb08dd05fbc71fa0e11d27e54c29ef3ed50baa5abd.mp3",
+        "kbps": 40.0,
+        "seconds": 1.032,
+        "sha256": "b62ffe5b499d9248825dd3b805cd29a90165b18921b90ad9ccff468ee2b6708b"
+      },
+      "reading4:word:fin": {
+        "bytes": 5040,
+        "file": "clips/fa762bfa3f9854e35b1cca8d971d65265db1243c61240970265755cae1829ac8.mp3",
+        "kbps": 40.0,
+        "seconds": 1.008,
+        "sha256": "c63df7c30380347e66cdc8775e9126aca93813bdbfabaa7a9f5c5c6d39147801"
+      },
+      "reading4:word:fit": {
+        "bytes": 4920,
+        "file": "clips/60465577ea242b8adcb144c6d61bd1b16603d38ea430a94a8ea2946de64b08eb.mp3",
+        "kbps": 40.0,
+        "seconds": 0.984,
+        "sha256": "a827e559cd99668a05304b271ca159c08bc70b02c82d1660cc1606f666b7ed75"
+      },
+      "reading4:word:fun": {
+        "bytes": 4920,
+        "file": "clips/11c51ff36991ffde6b4e1e0d8d032857c5455448ecab09b424d4bee90e23a8fa.mp3",
+        "kbps": 40.0,
+        "seconds": 0.984,
+        "sha256": "48013eddae3b396cdca6b74dc2b17d3f5dd09dd1842ff1a9a8de5410cc642070"
+      },
+      "reading4:word:lit": {
+        "bytes": 5040,
+        "file": "clips/2f367f16bb81a9f79e95bd91e12962416edee1d2e718812c227834ae3f63739d.mp3",
+        "kbps": 40.0,
+        "seconds": 1.008,
+        "sha256": "604c3cdff891f91687282e42a78b952909d939b5814b8b5f56748b205c105e24"
+      },
+      "reading4:word:log": {
+        "bytes": 5160,
+        "file": "clips/0d5bba44b092b426a333ba89d11716a0b60b6664ad12fa817735bef62ccf33b2.mp3",
+        "kbps": 40.0,
+        "seconds": 1.032,
+        "sha256": "8e43da4ed7453a1c50f38e2edb65decbc513f7875f53e9f82504c79662fcb23f"
+      },
+      "reading4:word:lot": {
+        "bytes": 5160,
+        "file": "clips/25cc7afbcfe897dc927b55a3818b45c142cdb8676ed520ecd3f7df691f92643f.mp3",
+        "kbps": 40.0,
+        "seconds": 1.032,
+        "sha256": "db5bc8568cf94a7af4ce1270f9884b2b143fe13eeea875529c958c147c423343"
+      },
+      "reading4:word:sun": {
+        "bytes": 5160,
+        "file": "clips/6e48c114ba95bc51a19829b56de4ded56088015b501e242590d9bcdedf759a0a.mp3",
+        "kbps": 40.0,
+        "seconds": 1.032,
+        "sha256": "97cac299fe605a280a1c4043ea632d4daea1cdbdc41d300d2e1f7e7f0106a848"
+      },
       "reading:builder:am:correct": {
         "bytes": 27960,
         "file": "clips/a618738ccff54a4fc56b385b094f328d23ca22d7ca2135a3e0d3531c01605bef.mp3",
@@ -12995,6 +13639,328 @@
         "kbps": 40.0,
         "seconds": 0.936,
         "sha256": "550291bff4e86166407759b04dae4e727e806dc16aaa7275c25e040ac02b7ef4"
+      },
+      "reading4:builder:fan:correct": {
+        "bytes": 38640,
+        "file": "clips/dee8533e53bfe5c68149fce6a4e9d73ea09d579975f32991c80f47398c7a436b.mp3",
+        "kbps": 40.0,
+        "seconds": 7.728,
+        "sha256": "11ea50a0b64f06d2c97e4804d020bb47c1b29d3edd4651100b429cbbebd443e6"
+      },
+      "reading4:builder:fan:hint": {
+        "bytes": 35880,
+        "file": "clips/ced3eae7ccaac0273fbc9cc546813ee7a8439cd90def1ee2618c37eefa05eb82.mp3",
+        "kbps": 40.0,
+        "seconds": 7.176,
+        "sha256": "fb11014bab6cc5036cddeab75d382da9cd35aa9f6f3c4d577c9d703dfa76627b"
+      },
+      "reading4:builder:fin:correct": {
+        "bytes": 39120,
+        "file": "clips/e5f984576d2728bd91692e3878a620700db9027ae71ee872127fb94d51387101.mp3",
+        "kbps": 40.0,
+        "seconds": 7.824,
+        "sha256": "ced392b91dd930953a24d191b91efd8ddf7a1ba71689595a0e11c0ae376ee237"
+      },
+      "reading4:builder:fin:hint": {
+        "bytes": 35880,
+        "file": "clips/c51a06ecdae42b3028077478d05d92fe0eac4ec12f96eafd075217bae64ee840.mp3",
+        "kbps": 40.0,
+        "seconds": 7.176,
+        "sha256": "4749292f29c44d6a1d3a5a8a68e0651f18eb5133f376a69e6630a4dab329ebf2"
+      },
+      "reading4:builder:fit:correct": {
+        "bytes": 37560,
+        "file": "clips/76bb49829d588035010c97cfae9f213b8702f1a65e148efafda63973029604d4.mp3",
+        "kbps": 40.0,
+        "seconds": 7.512,
+        "sha256": "10e370433f34f0d205345739affedf578ba76fa00b2302749d124dc4c6550f13"
+      },
+      "reading4:builder:fit:hint": {
+        "bytes": 34320,
+        "file": "clips/510ca23d45ae07f919b5311a8d473daa0ea9569f6eea9d72dbffc678f67d657e.mp3",
+        "kbps": 40.0,
+        "seconds": 6.864,
+        "sha256": "c05984f1146007d462aa11898c1c18fa2d89509c3f99117192536cabcad88ac6"
+      },
+      "reading4:builder:fun:correct": {
+        "bytes": 42240,
+        "file": "clips/8369c4d8ed42893cf0f545178e7a13790296b6a59078e45a9ef54f60c6a8bdf7.mp3",
+        "kbps": 40.0,
+        "seconds": 8.448,
+        "sha256": "13d2b130e6295c88b13e5081ff452dbd668be5e2304f9ee5506c9a73d8861243"
+      },
+      "reading4:builder:fun:hint": {
+        "bytes": 36360,
+        "file": "clips/9b29d8c7ea29138a52e446d806fb7c1dedfabaa2cb2fdedeee39a6c56faf9202.mp3",
+        "kbps": 40.0,
+        "seconds": 7.272,
+        "sha256": "b8e711d5ea5506e5bc481cd0b99e484caac2446a662bfc37db070977445dbd2c"
+      },
+      "reading4:builder:intro": {
+        "bytes": 49920,
+        "file": "clips/8f73ac90ab7c19d80de83eaec7e53c9add04c5624001fdfc53191077c869d429.mp3",
+        "kbps": 40.0,
+        "seconds": 9.984,
+        "sha256": "767729841d454aef61cb804749256901784e53b1c8a70d33f5c9fe525d872f11"
+      },
+      "reading4:builder:lit:correct": {
+        "bytes": 42360,
+        "file": "clips/2e9748f4bdfeba157112ae12ceea93341613000d3d4689366fd6bbf999602ae4.mp3",
+        "kbps": 40.0,
+        "seconds": 8.472,
+        "sha256": "bb56319f13f55ba4df1ba5b576fca98bcc42f3ebf2764717650408922a4149ec"
+      },
+      "reading4:builder:lit:hint": {
+        "bytes": 33960,
+        "file": "clips/05efce8b9652c841407d2d1f5ca1f7c6de14cb37ebfe78b3a55585f85d93f89a.mp3",
+        "kbps": 40.0,
+        "seconds": 6.792,
+        "sha256": "f3aaed888923b199b6deed11391244c09de181c0225c80a4768f128a6878356e"
+      },
+      "reading4:builder:log:correct": {
+        "bytes": 40320,
+        "file": "clips/bd4908222d91d8f838854bc0762cd8463f1b30ca29b4fc5196cccedc05339dbc.mp3",
+        "kbps": 40.0,
+        "seconds": 8.064,
+        "sha256": "f81d6f9151142d612a3896e9a091a9b4ff60ca614221f6803a7b58f1e54ad7b4"
+      },
+      "reading4:builder:log:hint": {
+        "bytes": 36000,
+        "file": "clips/05743010c1c477dd34736a3e1a9ded1618edb56cd90707dd907f38decb82a3f6.mp3",
+        "kbps": 40.0,
+        "seconds": 7.2,
+        "sha256": "6247c009467560e8daf854cdb7b7c30c48b928c5c0308d3aedbe7f4fa23b028a"
+      },
+      "reading4:builder:lot:correct": {
+        "bytes": 42720,
+        "file": "clips/1aa5ef97eb70545ff5d25c0b275f4b38794031f32b811eda5a79f50f803e80ee.mp3",
+        "kbps": 40.0,
+        "seconds": 8.544,
+        "sha256": "4f8bfa10f12b4bf59b0469fe696198589f654f9e4c806ee11fea64992938a9ac"
+      },
+      "reading4:builder:lot:hint": {
+        "bytes": 35640,
+        "file": "clips/31d55ba06e2f08a64aea7add61b2a0d19ae14b7f5caf8aea974e24dfa69bc548.mp3",
+        "kbps": 40.0,
+        "seconds": 7.128,
+        "sha256": "ce70cfc69f4945b4e5ea37a12d7836f00587bd710974e865e260cd99ded5c2cd"
+      },
+      "reading4:builder:sun:correct": {
+        "bytes": 34920,
+        "file": "clips/ea25912355e74688e828ef97eeba1f2c88845d341271329919ec5afea913d265.mp3",
+        "kbps": 40.0,
+        "seconds": 6.984,
+        "sha256": "bacf513d9b42d27bbcd7b4cf2befca14e4a572641c59852c4afedf3d02092118"
+      },
+      "reading4:builder:sun:hint": {
+        "bytes": 45240,
+        "file": "clips/e2e64dcd4017be7cd771f98019ca80fece401a5132a644ef0bc70e5204915844.mp3",
+        "kbps": 40.0,
+        "seconds": 9.048,
+        "sha256": "4d47e2521597e25fedd346454dd5cfa29b6f4f3b6c876fb94f560c53c687a353"
+      },
+      "reading4:sounds:fun:correct": {
+        "bytes": 35520,
+        "file": "clips/97ff0c80028ba81da7cb3d456d92622059dab6d7746d80a97a992b380e2d8246.mp3",
+        "kbps": 40.0,
+        "seconds": 7.104,
+        "sha256": "b8f616346e4d92a97179c3b29a9c4940d54627896d13b9c720c4c01ed86412dc"
+      },
+      "reading4:sounds:fun:hint": {
+        "bytes": 34800,
+        "file": "clips/91792fcfbd0488e0561ae0f9769c08a8b5f15a1b9f9c5974817ebe26aea03913.mp3",
+        "kbps": 40.0,
+        "seconds": 6.96,
+        "sha256": "5a831f2128d624d913d8b70f50fcff3cea5e95965301f97aa235061110a93448"
+      },
+      "reading4:sounds:fun:prompt": {
+        "bytes": 32400,
+        "file": "clips/68d63b6c828eec1b344265e862a881c295635561c4a4a7235aa697d12aaee895.mp3",
+        "kbps": 40.0,
+        "seconds": 6.48,
+        "sha256": "8f6d74be6d3388efabafcc00c1688c0dfdeaaa59f827dc8ce7067c1823ba01b5"
+      },
+      "reading4:sounds:intro": {
+        "bytes": 40080,
+        "file": "clips/b48bb283b3ac10021d8e3b4f1337b8e0df4e4d0b5d301bd9f5e70e9166ac4251.mp3",
+        "kbps": 40.0,
+        "seconds": 8.016,
+        "sha256": "b8e9f081b08d44311506a2681969044927961b767fb3191a138bd07ed79da4e4"
+      },
+      "reading4:sounds:log:correct": {
+        "bytes": 33000,
+        "file": "clips/4b825bc1a8f0e68724e239fe1349298a92e5e3c2921ab76293426bd7cca910de.mp3",
+        "kbps": 40.0,
+        "seconds": 6.6,
+        "sha256": "07d611775119cb1bb098489f4ea9353a6efb67d7747f079bf56c92939ed94d18"
+      },
+      "reading4:sounds:log:hint": {
+        "bytes": 36960,
+        "file": "clips/e6a7eb5d5d9572f53fa5c978e6c7c77b280f1ca677e523a0ca97de48fc909410.mp3",
+        "kbps": 40.0,
+        "seconds": 7.392,
+        "sha256": "7b4639484b24ca10ff4845467681b4bb23d9d907666b5dcf69851d43e4aa7585"
+      },
+      "reading4:sounds:log:prompt": {
+        "bytes": 32400,
+        "file": "clips/68d047c8ca315ee8dd567467a821ecc4f19ab13b11978106e7162a0144be12f2.mp3",
+        "kbps": 40.0,
+        "seconds": 6.48,
+        "sha256": "fcde34b718bcc6b989e654c34300b4126611983775533b98b9fc1f5a9c1fac1a"
+      },
+      "reading4:sounds:sun:correct": {
+        "bytes": 33480,
+        "file": "clips/69a29cbed33af7e641cda28dca6a5002f1eabdcb639f1c98efddc39ceb0cb5d5.mp3",
+        "kbps": 40.0,
+        "seconds": 6.696,
+        "sha256": "e345ad8294a00c7572022bf0544092f8047758e51dd8eb9e747d999eba757293"
+      },
+      "reading4:sounds:sun:hint": {
+        "bytes": 37080,
+        "file": "clips/c0e7d305385319aa6c0448680358ab311803667f0c7fbaf7e645aba851e3ad45.mp3",
+        "kbps": 40.0,
+        "seconds": 7.416,
+        "sha256": "4d1ecb8ad3b7737f4d360013440d77552bc2967e07cf8e7db289b42df6828fec"
+      },
+      "reading4:sounds:sun:prompt": {
+        "bytes": 32520,
+        "file": "clips/93ffaae53ca03515b94df1929601f7599a35e4d05ba86771aebacb2b979d1b25.mp3",
+        "kbps": 40.0,
+        "seconds": 6.504,
+        "sha256": "3c4116cf3b8c6f7491d58037936cdc9dc317f309891e3264594884d2f00c91fd"
+      },
+      "reading4:texts:gus-fan:hint": {
+        "bytes": 34200,
+        "file": "clips/6652d630603375055765c243d38a6e823757afd0157d878917db1bd562c63bd6.mp3",
+        "kbps": 40.0,
+        "seconds": 6.84,
+        "sha256": "7b7ce272dea02f56d1f7355013fd3ffcb03739b4d3b4aa15a5d76473165a79ee"
+      },
+      "reading4:texts:gus-fan:log": {
+        "bytes": 31080,
+        "file": "clips/f0bd6e876884aff384a2779c37e5bcee19793ce7f6a16c477c8871f63a952a23.mp3",
+        "kbps": 40.0,
+        "seconds": 6.216,
+        "sha256": "6dc1f327f6dccc164c19b079025f67ba4f2ac885a5caa493e586dd8ad5bf9797"
+      },
+      "reading4:texts:gus-fan:mat": {
+        "bytes": 29280,
+        "file": "clips/f4fa65e4688754a0a68269119bf8ef8d2578750a704465755a4c6e74d3b7ce4c.mp3",
+        "kbps": 40.0,
+        "seconds": 5.856,
+        "sha256": "72ad187544b2bf96313a7fa2455115c5a889a70224f1725965737648287639f8"
+      },
+      "reading4:texts:gus-fan:question": {
+        "bytes": 8760,
+        "file": "clips/f5b3ec392ae2034c9d128cab61aa0833a3aaf4562ee239095cb90ebbfa809987.mp3",
+        "kbps": 40.0,
+        "seconds": 1.752,
+        "sha256": "f3ea46a78dbca0cfdf8c946a4e263044623cdcccdf157d5f14a0393e4a14ca1c"
+      },
+      "reading4:texts:gus-fan:reference": {
+        "bytes": 18480,
+        "file": "clips/db1e85228927715d013da1bbad52e425eb40c89cede933529c38ca5ca71c03d6.mp3",
+        "kbps": 40.0,
+        "seconds": 3.696,
+        "sha256": "5a0b82b81a36f69d5562b9de65cfeaa15997ea39c0a7dd5e1e2f736d3b12391e"
+      },
+      "reading4:texts:gus-lid:fan": {
+        "bytes": 33600,
+        "file": "clips/8239169938199c2bac7e0ef021938bd95ca4cd97e8d0a284f170f3609322ea68.mp3",
+        "kbps": 40.0,
+        "seconds": 6.72,
+        "sha256": "4f80b379a93fe93a4ab04a0dafee4de73b8e64764db044eca442a1883668f51d"
+      },
+      "reading4:texts:gus-lid:hint": {
+        "bytes": 32160,
+        "file": "clips/42e5a441aee8586d605d20d8b0cc902b6c7b0905f7a307ef9db9cb7a7d2ed529.mp3",
+        "kbps": 40.0,
+        "seconds": 6.432,
+        "sha256": "c4aee459a58f346719dce86be03c12321a3d0a2210dfcaffd17d577ad74bb697"
+      },
+      "reading4:texts:gus-lid:lid": {
+        "bytes": 34560,
+        "file": "clips/e762047a251527e01d054063b10a9340b4481f468dcebc3d824bf67bd032525e.mp3",
+        "kbps": 40.0,
+        "seconds": 6.912,
+        "sha256": "662778b9df09f6656fb4ebf7788176cf479b4ecf140289224f15f923368fd90a"
+      },
+      "reading4:texts:gus-lid:question": {
+        "bytes": 7440,
+        "file": "clips/78084f2118d69950d09deea4fe7c0d186bca9d613dd18a04e7a34a83fdff6630.mp3",
+        "kbps": 40.0,
+        "seconds": 1.488,
+        "sha256": "495f92fb14c078f5e3c2553b48b648e8daad332ecc1be75dbea33cf652850b8e"
+      },
+      "reading4:texts:gus-lid:reference": {
+        "bytes": 18960,
+        "file": "clips/96c28f534c13f6ec7cc9cb31d958c2b0efde74ec91f626884f03d027863a8492.mp3",
+        "kbps": 40.0,
+        "seconds": 3.792,
+        "sha256": "4bb4390e9f18c810a5a0334f704d374341847a870ad39b1524ae5f9b9d583f66"
+      },
+      "reading4:texts:intro": {
+        "bytes": 72600,
+        "file": "clips/4a919c5926e1936846921600e2987ef5b9a277fbd20b5d891e72aa7e1d37a495.mp3",
+        "kbps": 40.0,
+        "seconds": 14.52,
+        "sha256": "871f1fb07c8503645a478f7899bac250315a1cbe903789529608d4c041fbc96d"
+      },
+      "reading4:word:fan": {
+        "bytes": 4920,
+        "file": "clips/a8c544c5702a518f2b543ba58d607a1cdcb311c3c6e2b5aa14c8ab0c92c6cf4b.mp3",
+        "kbps": 40.0,
+        "seconds": 0.984,
+        "sha256": "da10b047949bb7349382a68a3e3ad8812ec493d792c5af81733b9fb422d40d37"
+      },
+      "reading4:word:fin": {
+        "bytes": 4920,
+        "file": "clips/b0f5e54daebced93fee1b4344afe2a105331e6523ba0394e4001e73b78f86c58.mp3",
+        "kbps": 40.0,
+        "seconds": 0.984,
+        "sha256": "af85c14f759c98ccb95ffc77ad6e9957b177c1f42b20a2d136495ffb40e42d6b"
+      },
+      "reading4:word:fit": {
+        "bytes": 4800,
+        "file": "clips/5c54608c083fc685af7c48baf9db42710cdbb957d825a9ae66c67632622b7a16.mp3",
+        "kbps": 40.0,
+        "seconds": 0.96,
+        "sha256": "91eb7500361ed8c1f26838f5a05cdf5f67b8b80a38d9621fd818298b3f3019a4"
+      },
+      "reading4:word:fun": {
+        "bytes": 4920,
+        "file": "clips/f0ea999b6d8a250d57622fbbbdfe7c6be31ee4677a5b42ee4c26a48af4bb5d85.mp3",
+        "kbps": 40.0,
+        "seconds": 0.984,
+        "sha256": "b79d3c60d1c5d73295cd7239dae4413660a12680f19600a05da0d62b59b6324e"
+      },
+      "reading4:word:lit": {
+        "bytes": 4680,
+        "file": "clips/218a42067cb356d556d6490fba273466acd857f6f359a664b4fe8d19b1353650.mp3",
+        "kbps": 40.0,
+        "seconds": 0.936,
+        "sha256": "0518716b2ab484d6e74a0b271dc0d933d34cd0f7a210908a7740a8d4be77d87a"
+      },
+      "reading4:word:log": {
+        "bytes": 4920,
+        "file": "clips/5fd96e96d5242dc9aa554063ef5321e3084d8450533164b77dca268ff3dfedb8.mp3",
+        "kbps": 40.0,
+        "seconds": 0.984,
+        "sha256": "12273cc5132cfda8bf72786162528d4265c170b3fbc837fa55684e48bfcf4e1e"
+      },
+      "reading4:word:lot": {
+        "bytes": 5040,
+        "file": "clips/abf1669994b0d7f51566b173896cd640b3f7d9471236018ead4aa6145d4ab0a9.mp3",
+        "kbps": 40.0,
+        "seconds": 1.008,
+        "sha256": "661c8532237a62979fbbfd2ac49a20c3240c644002e83dab2277ce5fb225a4c8"
+      },
+      "reading4:word:sun": {
+        "bytes": 4920,
+        "file": "clips/408b2d28b230e25b060718bc2db47ea3fb63cbdae559d51ccd3fb09655c9cec4.mp3",
+        "kbps": 40.0,
+        "seconds": 0.984,
+        "sha256": "71e7dec98f31f33ef55b230b839d91b5e20c79146a6d0c8833a3abaa416944ae"
       },
       "reading:builder:am:correct": {
         "bytes": 28680,
@@ -18094,6 +19060,328 @@
         "seconds": 1.032,
         "sha256": "78bf6a9b8e64359de0d9c0298c2f3a5de6a1cc2dcd5e7e9bdb07805cd1182390"
       },
+      "reading4:builder:fan:correct": {
+        "bytes": 37560,
+        "file": "clips/b4e711fe369e8e3bb2981b2a53e79a42997284284beec4798dc7afd184c0f7c5.mp3",
+        "kbps": 40.0,
+        "seconds": 7.512,
+        "sha256": "1905b43fce88303366a724c22ca2ae257d4cad8c66352068558e46a0ddd74bc5"
+      },
+      "reading4:builder:fan:hint": {
+        "bytes": 35760,
+        "file": "clips/fcfdfd159349965d5cbb72f2ecdd8b132f329665aab8993793f41558fb802814.mp3",
+        "kbps": 40.0,
+        "seconds": 7.152,
+        "sha256": "d15c018a938d778697ce47b883a75a4c86f13863ffeb179ca55c59ed35b5e4d6"
+      },
+      "reading4:builder:fin:correct": {
+        "bytes": 38640,
+        "file": "clips/c5f71debb8db561a56bce1135cb52109f7f9d4d52e79fb63429f1f1adc7afae8.mp3",
+        "kbps": 40.0,
+        "seconds": 7.728,
+        "sha256": "db9ede1cbbd708fdb1093be9b49d09567596bd7f8f790003b579c8c43e018692"
+      },
+      "reading4:builder:fin:hint": {
+        "bytes": 36120,
+        "file": "clips/0711d216c5e59c8413ac5f9398b8cba461095ff4f35ed67c0caf233d35d0c23e.mp3",
+        "kbps": 40.0,
+        "seconds": 7.224,
+        "sha256": "c31e11bb8797880b3158b56dd0738df0523158d45bdde999254e1a9b98c51a47"
+      },
+      "reading4:builder:fit:correct": {
+        "bytes": 37680,
+        "file": "clips/2c8d3f576f8f3f4e1068b6156fbfcd7452984d5607c32da319536ebfa0bda386.mp3",
+        "kbps": 40.0,
+        "seconds": 7.536,
+        "sha256": "eace73f8fe875c92277dff40bb4fa7688b879c11109203a0c57ef8b4665d704c"
+      },
+      "reading4:builder:fit:hint": {
+        "bytes": 35760,
+        "file": "clips/d01b64d96fd5c1fff242d32b5f0237fad5647b7f26e099e5681c68187ec83922.mp3",
+        "kbps": 40.0,
+        "seconds": 7.152,
+        "sha256": "91d8dac2d0df84848464447244e652502391aa54e7d21bddaa135fc889431299"
+      },
+      "reading4:builder:fun:correct": {
+        "bytes": 42000,
+        "file": "clips/054fad0ae7fb34aa15621a69d05af1575f4d3a69813a803648dcf449eedd4cb2.mp3",
+        "kbps": 40.0,
+        "seconds": 8.4,
+        "sha256": "9722a54e70a4e126d802a921e0345bbcda79e7b861d6594f9b55376ed925256a"
+      },
+      "reading4:builder:fun:hint": {
+        "bytes": 37320,
+        "file": "clips/057d4e3ed6eaeda67d1841c8244d3323aa03e9d1683cbe2712ee32921e929e8c.mp3",
+        "kbps": 40.0,
+        "seconds": 7.464,
+        "sha256": "cf6c213a5c904786d1b51a3fc6bee9393086ab68a600ebc936dc3d0506515a4a"
+      },
+      "reading4:builder:intro": {
+        "bytes": 49920,
+        "file": "clips/17f03fa96a936f42d793295ae14a0209c764ed247c88fdffa21707ea8a6970c9.mp3",
+        "kbps": 40.0,
+        "seconds": 9.984,
+        "sha256": "726fa31a1c00f32d4b1935fbda8658eff0004b2bf7ca3886cf3a248afa9c8c28"
+      },
+      "reading4:builder:lit:correct": {
+        "bytes": 42360,
+        "file": "clips/7e055d019039a5189b7cc0ffe8de6f1a376fc829431dc68c1ec914f1371d86c6.mp3",
+        "kbps": 40.0,
+        "seconds": 8.472,
+        "sha256": "63b0abef448f12358cf1a702ebcbd4e593dc0e0e6de3eb659c231a9614a7cd95"
+      },
+      "reading4:builder:lit:hint": {
+        "bytes": 35040,
+        "file": "clips/0e634fa6332d9ac1ec0bc569dc79bc36fad70a1a7ba2ef32e03fba1cac8718b8.mp3",
+        "kbps": 40.0,
+        "seconds": 7.008,
+        "sha256": "34651d2d455931b7f782124ff826288bb4ded26c19d88d820cf29f8bbbbdd855"
+      },
+      "reading4:builder:log:correct": {
+        "bytes": 39600,
+        "file": "clips/118144548155d19409f19cde8719c61797f4fa4c2fd35e537ac6dd5d09903e3f.mp3",
+        "kbps": 40.0,
+        "seconds": 7.92,
+        "sha256": "231cfb3c31fa2dacc27ccc4fa691e77e8b7558caf405947e653569b6e3e8ba19"
+      },
+      "reading4:builder:log:hint": {
+        "bytes": 37800,
+        "file": "clips/f8005363e865c69c59abeb294b95379c199eff132808af36cdc0006c3beda16b.mp3",
+        "kbps": 40.0,
+        "seconds": 7.56,
+        "sha256": "9cef2ea502b1e2e522e1e73a59c7ef8f59aed0b59e5742927254422fe1953ac9"
+      },
+      "reading4:builder:lot:correct": {
+        "bytes": 43080,
+        "file": "clips/9e671b017c5140c31c341807c742c9afd72503de66c9aae31c2f53e9b50bc67b.mp3",
+        "kbps": 40.0,
+        "seconds": 8.616,
+        "sha256": "0dcab6ccc242c64348f9536ead9f9a4095aefa885cd1993ab8bd77a02fd8bd49"
+      },
+      "reading4:builder:lot:hint": {
+        "bytes": 36960,
+        "file": "clips/5c8449eadbf1df940b7e86dff8714fc5d41f4b9896bb7cc835d83110ecd14c1b.mp3",
+        "kbps": 40.0,
+        "seconds": 7.392,
+        "sha256": "0d9ff28b56bbe9ff0086a749c14dde5d690b9f3f56dab38dcdad0e966a6e0159"
+      },
+      "reading4:builder:sun:correct": {
+        "bytes": 33480,
+        "file": "clips/b5635bfe2af0b650c72a3d4393efa002b908d0cbe01fa4cc72eabe2be72e175f.mp3",
+        "kbps": 40.0,
+        "seconds": 6.696,
+        "sha256": "0defa0284a9963b35ffbb1a3ec917628021fb36d7b5a423df2fde4d353534a9e"
+      },
+      "reading4:builder:sun:hint": {
+        "bytes": 43680,
+        "file": "clips/36dc5cd19ec5031e58e05c6c86f163dc4c462a76f9391760bf3f57dc0520f9d5.mp3",
+        "kbps": 40.0,
+        "seconds": 8.736,
+        "sha256": "2dd173b28f39a9429304e040f81d2c36c761134ebd205478c69b95b999b0c377"
+      },
+      "reading4:sounds:fun:correct": {
+        "bytes": 35640,
+        "file": "clips/5802f03ca0178f5a2558eea7b999b604b49cafb4c6e15081e2140da3d61459ac.mp3",
+        "kbps": 40.0,
+        "seconds": 7.128,
+        "sha256": "02da666943eb6c37ea7f25d2f8de223f49e2c0f1af61200d52e3e157b7c5e354"
+      },
+      "reading4:sounds:fun:hint": {
+        "bytes": 37200,
+        "file": "clips/e312ebb69a6117dfe8f2eb01f7ae17461279878f33f3f3978407978f9c9bcf51.mp3",
+        "kbps": 40.0,
+        "seconds": 7.44,
+        "sha256": "be627971c181d79949fb40a81deac3b8a3d5b661dacdc63b093dab7946b1b037"
+      },
+      "reading4:sounds:fun:prompt": {
+        "bytes": 31440,
+        "file": "clips/512db42ae30d73d4652bff712aed809e8ec819f415f98e145443bfd9e547e657.mp3",
+        "kbps": 40.0,
+        "seconds": 6.288,
+        "sha256": "66de1e50532cf17d2c57c6f586a183c59e8d1ce75784a79c0f97a495e4266a3c"
+      },
+      "reading4:sounds:intro": {
+        "bytes": 40920,
+        "file": "clips/056084f912bbf3f423862f99d8496f83bb6a63a6ebc453153a297681d582f84d.mp3",
+        "kbps": 40.0,
+        "seconds": 8.184,
+        "sha256": "f7017a6ef1bded83df6e0a2839427f567ab1650a56134f78cb9df1aafc54c6b3"
+      },
+      "reading4:sounds:log:correct": {
+        "bytes": 33000,
+        "file": "clips/3ec01bc49a63384b8dce948d0c9f599903236405fb44e129b292b9f1d90c4fde.mp3",
+        "kbps": 40.0,
+        "seconds": 6.6,
+        "sha256": "78bbcdcb65d660dcc09f07d878001c316b344c62812074c2b63c89992b254a69"
+      },
+      "reading4:sounds:log:hint": {
+        "bytes": 39840,
+        "file": "clips/1428e916e2947ce77654712ce478bdd51456266b49908dfef3885a739e63400c.mp3",
+        "kbps": 40.0,
+        "seconds": 7.968,
+        "sha256": "d34f705c4ed220837901e38ae8391946fb975d07683dfa330340b6a3cca67b5d"
+      },
+      "reading4:sounds:log:prompt": {
+        "bytes": 31080,
+        "file": "clips/9363f837e3298a7d40879bcb0d338d2c18e50101bf26345dd037c3797230ab41.mp3",
+        "kbps": 40.0,
+        "seconds": 6.216,
+        "sha256": "95dc6f076522d5376bb83c1b821f5c317580bf896e7b43e3b6439c0dafe86e45"
+      },
+      "reading4:sounds:sun:correct": {
+        "bytes": 33480,
+        "file": "clips/8bd3729b9eaa24bb83b5e81840225e40f379044a860d8993af46278f8946781c.mp3",
+        "kbps": 40.0,
+        "seconds": 6.696,
+        "sha256": "1aae516cb68652fd2e26d0656c9415b5276c0b0d4255760f266556f1a7c77efc"
+      },
+      "reading4:sounds:sun:hint": {
+        "bytes": 37680,
+        "file": "clips/8b8b6bce31dd5d5b431c3a07c974e16a949f413e8cc7632a49ecf124b5b38005.mp3",
+        "kbps": 40.0,
+        "seconds": 7.536,
+        "sha256": "908c91d5dcd2f312c9594b9ab1397d737e77233d32a11835a753c156a676922b"
+      },
+      "reading4:sounds:sun:prompt": {
+        "bytes": 31920,
+        "file": "clips/65b90523434babb5c35a199b0e21f424f65c301c0e759be61c01a42cc95dc191.mp3",
+        "kbps": 40.0,
+        "seconds": 6.384,
+        "sha256": "d311abfd50d1e47a09914b1818318c6191c28ed388290ef98f2ea538ad0075e7"
+      },
+      "reading4:texts:gus-fan:hint": {
+        "bytes": 33960,
+        "file": "clips/2c371a18c2410478253660b0597d802fdbf2381da509b3d270c62075ccba4f0d.mp3",
+        "kbps": 40.0,
+        "seconds": 6.792,
+        "sha256": "25876625dc33c16d1f4e240f7cfd949f427c1d3eacb90005844cd7fd78a19431"
+      },
+      "reading4:texts:gus-fan:log": {
+        "bytes": 32040,
+        "file": "clips/63da654e32d99892e9b40fbac35586c76fbb517a3d7bd689de44cc506675cfdd.mp3",
+        "kbps": 40.0,
+        "seconds": 6.408,
+        "sha256": "f50f18490e7482409bca01975d4c9ca411017048ec92d71d94942791fcb44a35"
+      },
+      "reading4:texts:gus-fan:mat": {
+        "bytes": 29640,
+        "file": "clips/a69e8c0193c7698002e7d98e713e17d0f779838c896ee51c405e6ea79b630f26.mp3",
+        "kbps": 40.0,
+        "seconds": 5.928,
+        "sha256": "b530d512386b99bf905f587a627b2645b75aff89eea8aafd99abb66988c93802"
+      },
+      "reading4:texts:gus-fan:question": {
+        "bytes": 9120,
+        "file": "clips/2f75e1977e6cd70ceb7f1336e677ddfb2fc03e874df66013c9a372908d7dfc36.mp3",
+        "kbps": 40.0,
+        "seconds": 1.824,
+        "sha256": "5e72dbe7b1624d2d5b2aae246436fa288554a3298e8d63794d6172344bb45a21"
+      },
+      "reading4:texts:gus-fan:reference": {
+        "bytes": 17040,
+        "file": "clips/ced3c9de71f4000493469362eccad1f40ec6cdebbe791032e48a4ce6a4c907b3.mp3",
+        "kbps": 40.0,
+        "seconds": 3.408,
+        "sha256": "5f74a3803fa805be74de9450054f387727add5cd3242aa8a986024e0a2935fdc"
+      },
+      "reading4:texts:gus-lid:fan": {
+        "bytes": 33240,
+        "file": "clips/6f8625fff49588519ef87b630508c1b2d7d5de7189b991eb181af4594607c464.mp3",
+        "kbps": 40.0,
+        "seconds": 6.648,
+        "sha256": "a17f6eb9b70ca3ba0a0e3c5dbd6bf219e0cad230202723a00f7e256910b96c7d"
+      },
+      "reading4:texts:gus-lid:hint": {
+        "bytes": 33120,
+        "file": "clips/46802bfdccb06b27b0c4633d880c2a83ef0a3a8d6e06ba0d3ffd703c27ab5f51.mp3",
+        "kbps": 40.0,
+        "seconds": 6.624,
+        "sha256": "9397f9ae05634846554c062c5467867c9116e50f103a2eef8dc1445446ed82a7"
+      },
+      "reading4:texts:gus-lid:lid": {
+        "bytes": 34200,
+        "file": "clips/c9eef7f3ee7dad278f58febd1950a38616536b4ee1b472875646eb423483e779.mp3",
+        "kbps": 40.0,
+        "seconds": 6.84,
+        "sha256": "0704409ebc356d769d6d0614871fe25c6e75d4a68b58cc3eeaffe5e9517a2fa3"
+      },
+      "reading4:texts:gus-lid:question": {
+        "bytes": 7680,
+        "file": "clips/5e74884d2085f1bdd51891e76fb40364a1776a6355ab473bcb44fa790f390828.mp3",
+        "kbps": 40.0,
+        "seconds": 1.536,
+        "sha256": "648f4e806299a617c764a7ae8c2ccf36841e4af4a700cdbd20db388583a33e25"
+      },
+      "reading4:texts:gus-lid:reference": {
+        "bytes": 16560,
+        "file": "clips/c7694a93ab39949464455a55ca2e72e7d163e42d293380b389e8d67928e8cb92.mp3",
+        "kbps": 40.0,
+        "seconds": 3.312,
+        "sha256": "f53da56adfeb29fac5e2271dc52294c66cfe290cd661ee904a4d8ef1aa19dc89"
+      },
+      "reading4:texts:intro": {
+        "bytes": 71880,
+        "file": "clips/6dbdde1e05e6aa8a1a740ef7fa6895d7b0a4cd1f338419929d2ddfd07eed48ff.mp3",
+        "kbps": 40.0,
+        "seconds": 14.376,
+        "sha256": "891423f522cb78425feb84f8b129b2870b2e93b3635090301182ce8d30ce7c3e"
+      },
+      "reading4:word:fan": {
+        "bytes": 5400,
+        "file": "clips/e595c56c408d512ad15ff66d85f95aa48a13a953ab97e1a2afecb45f85d9b11f.mp3",
+        "kbps": 40.0,
+        "seconds": 1.08,
+        "sha256": "36dfe24f1a67669b1ad5b37d14d99d69380808bb02ee9fd3c764e77ead4d5676"
+      },
+      "reading4:word:fin": {
+        "bytes": 5280,
+        "file": "clips/0e35fefcb9fe58802b65e0ef7d18efca63d9b42eea72aa9a2cca240ce346db4a.mp3",
+        "kbps": 40.0,
+        "seconds": 1.056,
+        "sha256": "77a894e030a934c3dbfce50a461aa29349f64ec1002642e63ac844066bd27172"
+      },
+      "reading4:word:fit": {
+        "bytes": 4920,
+        "file": "clips/91aebc0938c6482923836dee9452a90dd6bfa43ee87aac3eadcb312d1d0d6340.mp3",
+        "kbps": 40.0,
+        "seconds": 0.984,
+        "sha256": "fbb3f4ab863c276143b9192dd40c14a38f801046eedc40b818983712d881dd21"
+      },
+      "reading4:word:fun": {
+        "bytes": 5280,
+        "file": "clips/6ea5d471207f9c4643d343628135699dfed7acc1e43b8495f90067ac35e8268c.mp3",
+        "kbps": 40.0,
+        "seconds": 1.056,
+        "sha256": "1f46b9995b2e9c8fc58d71098a2b758100749e7bb7d3efe92a84c3aee121195b"
+      },
+      "reading4:word:lit": {
+        "bytes": 5280,
+        "file": "clips/8164cbfecec108cd98c0ff679d45ce4994a925e2dfd34cdba4bd5e4b9e52b4b9.mp3",
+        "kbps": 40.0,
+        "seconds": 1.056,
+        "sha256": "a101235604f7d21479f90eadc7a41e752ca1c43cd959d0ac389fb5ccba096e6e"
+      },
+      "reading4:word:log": {
+        "bytes": 5400,
+        "file": "clips/e85ba8b43868a025822c904b509f67ae58adefa3d13e9445f27b1fa3f4a83c3d.mp3",
+        "kbps": 40.0,
+        "seconds": 1.08,
+        "sha256": "a58f7742e3b6eaf3748436f0fac4f331561d6e08dd60964fca98ea44bd62d079"
+      },
+      "reading4:word:lot": {
+        "bytes": 5520,
+        "file": "clips/d5d03aa3d53e9a0a49d7c83ae4eff747414fbac47d63e0ac7f464116e2454058.mp3",
+        "kbps": 40.0,
+        "seconds": 1.104,
+        "sha256": "0617140268818cdbff12338becbe6bd0901bdce38320fbd9f988dd760f890746"
+      },
+      "reading4:word:sun": {
+        "bytes": 5280,
+        "file": "clips/8c5bbb04c8008e121da527f7b24c58791a9b16bc3c6a87fcfeff4b1fa5ad68b4.mp3",
+        "kbps": 40.0,
+        "seconds": 1.056,
+        "sha256": "c90971001881595e0e5e9f26db4630c048c461a3da3885c8af47959a3851836a"
+      },
       "reading:builder:am:correct": {
         "bytes": 28680,
         "file": "clips/25bd8093ac1b850fab2b5d67da8ebda5382d5f301f339baa646b5c68cbf2ec0f.mp3",
@@ -23191,6 +24479,328 @@
         "kbps": 40.0,
         "seconds": 1.08,
         "sha256": "4b970fc01d178ede122937345e80fc86e7d55f7a2398761116f0517570a1a217"
+      },
+      "reading4:builder:fan:correct": {
+        "bytes": 40800,
+        "file": "clips/fe869d3e7e09d8c3490fa71cc68c7ff4a1388a67ed24c10cefc725294ab18305.mp3",
+        "kbps": 40.0,
+        "seconds": 8.16,
+        "sha256": "284124fe9227256f0c59c94172b51877f59e35b4698c37f0bf1edb792b26f8b7"
+      },
+      "reading4:builder:fan:hint": {
+        "bytes": 39000,
+        "file": "clips/843e51650fbb411339ec48e3490eb9e808ee2074375463a473c0258512005249.mp3",
+        "kbps": 40.0,
+        "seconds": 7.8,
+        "sha256": "bd8b57c19408c2c642dd7a2ac06a07680c4b8a1e6dcbc1d1d78c4db908620e2c"
+      },
+      "reading4:builder:fin:correct": {
+        "bytes": 41640,
+        "file": "clips/b51a46e9595b1d4bf503b40b8a5d0f2507bdff5f0e082b452adbb84d777626e5.mp3",
+        "kbps": 40.0,
+        "seconds": 8.328,
+        "sha256": "5a4e3a00fd51475f502c5d56f777c20c67a3c88642cb261670ccec7f7874f694"
+      },
+      "reading4:builder:fin:hint": {
+        "bytes": 39360,
+        "file": "clips/8cb5c309bf1565b26b0363f9ac40ff26eb33cade0f838e24e6c5e9aed1b6ec1d.mp3",
+        "kbps": 40.0,
+        "seconds": 7.872,
+        "sha256": "a473efb6773817b3548c5e58d470f87fdf732ebe7b752a97d7c185b5d52e5918"
+      },
+      "reading4:builder:fit:correct": {
+        "bytes": 39240,
+        "file": "clips/081442cd709a97102f9082d112a252762e99d407c29c28485c88f5daa3b72d18.mp3",
+        "kbps": 40.0,
+        "seconds": 7.848,
+        "sha256": "2e58be7e216add27d5f35b8372d7df926be010ee84b12c46f6531bbf0a33f5ad"
+      },
+      "reading4:builder:fit:hint": {
+        "bytes": 39480,
+        "file": "clips/9c5ad4399f8aa42531e5baeb1eaca6da3ded0bb066c0e041eedd1d5029c63721.mp3",
+        "kbps": 40.0,
+        "seconds": 7.896,
+        "sha256": "15a96ddecf3078604f20c5422a795b7f8ab184b88b4d1b917c3aa272e599c593"
+      },
+      "reading4:builder:fun:correct": {
+        "bytes": 45720,
+        "file": "clips/398e9ba4f013520660f912aa2366395f93d234c8fb6d1622a4ced2e9a15eaad4.mp3",
+        "kbps": 40.0,
+        "seconds": 9.144,
+        "sha256": "4b18e3cd47c4e288eb5eef668076f16332be2700348fc199794cc19e17540127"
+      },
+      "reading4:builder:fun:hint": {
+        "bytes": 41280,
+        "file": "clips/f862509ba361a4e83889f11eae5e9b38c53dc7de45389b231e43c7e0c55003be.mp3",
+        "kbps": 40.0,
+        "seconds": 8.256,
+        "sha256": "69d57976aecbe503716f97dcb0df9046fabd6a7e46a0172ac2f5996a29f74100"
+      },
+      "reading4:builder:intro": {
+        "bytes": 55200,
+        "file": "clips/ef45598e122eb689ccbd18e3aea70b01f8504ebb8ba31351bc28173997e1324c.mp3",
+        "kbps": 40.0,
+        "seconds": 11.04,
+        "sha256": "0b7354c62ae134cf73e70aab8c85646a5f810717a8dea62e4246199a5c1d735f"
+      },
+      "reading4:builder:lit:correct": {
+        "bytes": 45480,
+        "file": "clips/fa7d4ecbf87cb937ef463a0c0f8b8985010b681015b850f13a7a3d6a959286b1.mp3",
+        "kbps": 40.0,
+        "seconds": 9.096,
+        "sha256": "aabca619f456537565ad8fe19c1c58a865a5855672ff4f3deaf85b22955b49b3"
+      },
+      "reading4:builder:lit:hint": {
+        "bytes": 37200,
+        "file": "clips/c80f53028605f7f87db7f37efa7c02ba753bc68263a790ba416fa85a5c590af2.mp3",
+        "kbps": 40.0,
+        "seconds": 7.44,
+        "sha256": "a715523668dcb7f94371140a7f5a62d91e2f24b0c2fa529d38f1ed24c042665f"
+      },
+      "reading4:builder:log:correct": {
+        "bytes": 43320,
+        "file": "clips/a2dc60e7eaebb4c040671ec45d1c8d9c44a6edbb23e014c44765ca641e6392dd.mp3",
+        "kbps": 40.0,
+        "seconds": 8.664,
+        "sha256": "bbf36b272b813e1e4f0afd8339a54ef773fb31e9e4ed3d26ecb81bc69247e17c"
+      },
+      "reading4:builder:log:hint": {
+        "bytes": 40440,
+        "file": "clips/b07d082bce48639a79e2d45a649f3158b7c1446acae80ecc59f24ad2e353a63d.mp3",
+        "kbps": 40.0,
+        "seconds": 8.088,
+        "sha256": "44d8894f4b79c1f8149812eb161803627b0e95ab3f6d2deb3b48715078c8716a"
+      },
+      "reading4:builder:lot:correct": {
+        "bytes": 45960,
+        "file": "clips/d07b92949418441bf583ef01702b571faa7706ea7f12e4c507b2e1455ca421d8.mp3",
+        "kbps": 40.0,
+        "seconds": 9.192,
+        "sha256": "cd0f91ddf4c0a9b07bc869bbc0f31f9a557424fc46ecb95ecbd872d76ee71745"
+      },
+      "reading4:builder:lot:hint": {
+        "bytes": 39360,
+        "file": "clips/52351cc4857d5028228cb7d4ef6c8cc5c22cf71c5f8b417dd6618df6eececbc1.mp3",
+        "kbps": 40.0,
+        "seconds": 7.872,
+        "sha256": "bf370d9bee53267b53c93f5c7666d8aab82be65933f949f145beb79ee26e5a9f"
+      },
+      "reading4:builder:sun:correct": {
+        "bytes": 37440,
+        "file": "clips/0fc7aaaa6277be8ff5c8d88716ae7578e2c5bf5a08a23c79cbf10a2711ba502a.mp3",
+        "kbps": 40.0,
+        "seconds": 7.488,
+        "sha256": "b0cdd3b56305ef6d6d3f4f101e142f8000c18ff0fdd48edf33f0f6a5ece61992"
+      },
+      "reading4:builder:sun:hint": {
+        "bytes": 46560,
+        "file": "clips/dc72256c3964482618ec28822222afbf4ac03373bda9b242c9fb3e35633ea5ad.mp3",
+        "kbps": 40.0,
+        "seconds": 9.312,
+        "sha256": "88f68dd184013d6f1cc076ad48be84061a8f412fdd466232fe7e58f62f4a6c81"
+      },
+      "reading4:sounds:fun:correct": {
+        "bytes": 40200,
+        "file": "clips/5d4d3f77b85556e6bb7ab4c7505104e18fbede59b2b703a81bd0ad82d7df621f.mp3",
+        "kbps": 40.0,
+        "seconds": 8.04,
+        "sha256": "580bd747f2eb23a1b5598943bc51b6d9373d83fefdc6a540b561e42cbe1c6f84"
+      },
+      "reading4:sounds:fun:hint": {
+        "bytes": 38520,
+        "file": "clips/4142ee42c81fee30099954337decdb238ee622199d41c796f60ec4f25702bb94.mp3",
+        "kbps": 40.0,
+        "seconds": 7.704,
+        "sha256": "5e5ae56752000b95547cad4d5553d3d463d3769ae9e3bfb1db393bd2e7b51fa6"
+      },
+      "reading4:sounds:fun:prompt": {
+        "bytes": 34920,
+        "file": "clips/8bbd417de05bda02fbc857336520405c8ed65084774c2423ecdbea36c90be83a.mp3",
+        "kbps": 40.0,
+        "seconds": 6.984,
+        "sha256": "80834179076a04549b6b1705d5233785f64edd2653026a41166814bc8ea3702b"
+      },
+      "reading4:sounds:intro": {
+        "bytes": 44160,
+        "file": "clips/af0147d1be4acca5502b0d1994d6bd6d0c629d7d64ba1574e3fff80d6640537f.mp3",
+        "kbps": 40.0,
+        "seconds": 8.832,
+        "sha256": "c11549e5d00f8a16fc8c76e42887e1ca839b071a5db2b2bde27a4d7cf155075b"
+      },
+      "reading4:sounds:log:correct": {
+        "bytes": 36480,
+        "file": "clips/c59fc12c6d120514e8f5bcbaccee3f010fc34a90e0d7169d1f43780b49d68156.mp3",
+        "kbps": 40.0,
+        "seconds": 7.296,
+        "sha256": "de8039344f744608ce40b14109fe5d6def8b6022bbccd3152952a73dccdacb43"
+      },
+      "reading4:sounds:log:hint": {
+        "bytes": 40560,
+        "file": "clips/b0594aa4ac7389db1d6c6128e16ac0f41290cba074e52de10f4675ffe6a4ddf0.mp3",
+        "kbps": 40.0,
+        "seconds": 8.112,
+        "sha256": "ed2cd05f8a097ab586afa3ea8ab42ac7d6cb495c1d23ecabc67e7e41b5baa7a0"
+      },
+      "reading4:sounds:log:prompt": {
+        "bytes": 35040,
+        "file": "clips/59fca131f25021e8648a9a10ac4c82247efd6e3ec52846231b06e58348bc01d3.mp3",
+        "kbps": 40.0,
+        "seconds": 7.008,
+        "sha256": "9c7b22366c3c22700d1c07ef1a8981cfffdb2e1927e36bf8b713e60711934d15"
+      },
+      "reading4:sounds:sun:correct": {
+        "bytes": 36960,
+        "file": "clips/420c937662effcf9d664328efa97efacc8c56be4ecd9eaf919c724de56c13e23.mp3",
+        "kbps": 40.0,
+        "seconds": 7.392,
+        "sha256": "a0e4b80891a385aa7b9aa3b671876ee2d357b84cbcb051496c6b76325881136f"
+      },
+      "reading4:sounds:sun:hint": {
+        "bytes": 40080,
+        "file": "clips/1f5cec0f8bd567417f2a251dffef9061360dd3253813d73fff672b5fee96f71a.mp3",
+        "kbps": 40.0,
+        "seconds": 8.016,
+        "sha256": "5ed66b349a9a5ca3ad8f6a3783de93769b12928bddbe4ddf5f47e2fb095785ab"
+      },
+      "reading4:sounds:sun:prompt": {
+        "bytes": 35520,
+        "file": "clips/e53fbbefaa6757ee10f3a6c291769a0bf5f8f619f254d2688fc15994ae1f6d86.mp3",
+        "kbps": 40.0,
+        "seconds": 7.104,
+        "sha256": "995068c793e3e1883697e7c118f015ba09b62d7945c19d87d5150dfab0b06ec8"
+      },
+      "reading4:texts:gus-fan:hint": {
+        "bytes": 37440,
+        "file": "clips/81505b83fe854ac9fd541757d860cfc9eee3208351f158e3dfc56ed9431b86b2.mp3",
+        "kbps": 40.0,
+        "seconds": 7.488,
+        "sha256": "f8b102ba0330839de72c6db49d98c8f69aef0b06285c8e767ae56fcd9bd76608"
+      },
+      "reading4:texts:gus-fan:log": {
+        "bytes": 33360,
+        "file": "clips/129fe7565076052efbf24b5f930f207604de60a3a28afe23d7b05a7a3527d98b.mp3",
+        "kbps": 40.0,
+        "seconds": 6.672,
+        "sha256": "c451d782af56c16f58557238c0ae96b109d94a1223909a1bcac05a309522d79b"
+      },
+      "reading4:texts:gus-fan:mat": {
+        "bytes": 32160,
+        "file": "clips/33b8dacf80a9748add2147363e207ee508b21ea91a9b5fce78a792a9e594fee8.mp3",
+        "kbps": 40.0,
+        "seconds": 6.432,
+        "sha256": "07fdb9a3f979ca90c45aff6d30ff6349e9fcd4bfb6843ed2cb4f77a6c52025bb"
+      },
+      "reading4:texts:gus-fan:question": {
+        "bytes": 10920,
+        "file": "clips/6a617f2407e95b9b7977ec30e0712e395ffd7a5df8dd5d2f33bf474fea5a8781.mp3",
+        "kbps": 40.0,
+        "seconds": 2.184,
+        "sha256": "58bda68f4e1d47da17f90b58b4bc46cce6ac208d3d21f46bfac66c17d1a2f19e"
+      },
+      "reading4:texts:gus-fan:reference": {
+        "bytes": 20040,
+        "file": "clips/be348b1e9345722cc530ac5768bd98291765e1a25d23da5bf16f0b98595dfd3a.mp3",
+        "kbps": 40.0,
+        "seconds": 4.008,
+        "sha256": "01c0d38b9c06dec6241e5c1ffd768af9262df3c8c1e3dc351fb321678a70d533"
+      },
+      "reading4:texts:gus-lid:fan": {
+        "bytes": 36240,
+        "file": "clips/096534ac324ecbfbfdeac67483adfd2ebeed091df524eb6431bc4b66ee570bf3.mp3",
+        "kbps": 40.0,
+        "seconds": 7.248,
+        "sha256": "2f3cc6e9caa685f57caea8c5d0fb6828a8b8f844c3252cce5a5bcbdd1052fed5"
+      },
+      "reading4:texts:gus-lid:hint": {
+        "bytes": 35040,
+        "file": "clips/73db48a3625293c884c33982a72dac6deec3fcd4513a9dd67d4a41b9742f3b0e.mp3",
+        "kbps": 40.0,
+        "seconds": 7.008,
+        "sha256": "aa5b5cd090a1400d6c5fd835d6a0471e8684741211bea792ce88200373192f6d"
+      },
+      "reading4:texts:gus-lid:lid": {
+        "bytes": 37200,
+        "file": "clips/039bf9a136046b200c27a01b31440d3093be017e6287ca80477572f8dddd4255.mp3",
+        "kbps": 40.0,
+        "seconds": 7.44,
+        "sha256": "66cb72e573feb11d575bf97f9eaea1660ac9075e4abb0b67f6504ceff32881f5"
+      },
+      "reading4:texts:gus-lid:question": {
+        "bytes": 9360,
+        "file": "clips/3d94a49cbdb08674c42c47b9f5bd907dbe27138ab7f5d69cae5610db0bbd3925.mp3",
+        "kbps": 40.0,
+        "seconds": 1.872,
+        "sha256": "801bbcb742dc70d2c4f618772c19480aad443681d019396ce83c38f7e2a21cf4"
+      },
+      "reading4:texts:gus-lid:reference": {
+        "bytes": 19920,
+        "file": "clips/7d040a14128d16a5df26f18d3c73ef0ae5b4df92c5ea993d2bfcd6f3267e2e43.mp3",
+        "kbps": 40.0,
+        "seconds": 3.984,
+        "sha256": "a72d3f3c56f49444b37045fa20fdfb6ee571c1aa7181c576a50e4dfd1c6ade46"
+      },
+      "reading4:texts:intro": {
+        "bytes": 76920,
+        "file": "clips/ea386241539d51186c0e8e97058d458a1768bdd1b3af3b25866daa54eb004907.mp3",
+        "kbps": 40.0,
+        "seconds": 15.384,
+        "sha256": "d1595bf6d590a35ea055fe9b9a6683f878bdbce728501c0928989947938fbb82"
+      },
+      "reading4:word:fan": {
+        "bytes": 5640,
+        "file": "clips/a9b9ce51b1d4a73405af0a809b5ea7089ec78fef92cf7f88ba7b0cc92b50b022.mp3",
+        "kbps": 40.0,
+        "seconds": 1.128,
+        "sha256": "5986057f98a24b5209b9e1eea8fc7b9c93127c26a7e17ae3c8b73482c6bd1d5d"
+      },
+      "reading4:word:fin": {
+        "bytes": 5760,
+        "file": "clips/8be2ed309fcf63d2dee82815e2ea6c8beaa283acac7718620f176e0c493bf0e1.mp3",
+        "kbps": 40.0,
+        "seconds": 1.152,
+        "sha256": "ab37dc8b533fbe453ed06f09c8228394ce096f685b74dde43113d4cf8cbefb85"
+      },
+      "reading4:word:fit": {
+        "bytes": 5520,
+        "file": "clips/97a1808d41d9141e408826db6aa409aca8d2913465bba7ce0a25caaff2e4eb91.mp3",
+        "kbps": 40.0,
+        "seconds": 1.104,
+        "sha256": "83e7482031cb945107b3f1aa7423440825a9f3f2275fc1dfb2b4c38ec47e0fd2"
+      },
+      "reading4:word:fun": {
+        "bytes": 5640,
+        "file": "clips/83218eaf84b43c13b86fa52be1a2e3df7d5a10882f046405c8de99d3a26d075a.mp3",
+        "kbps": 40.0,
+        "seconds": 1.128,
+        "sha256": "c474af6594822e2d7623c979166966f6fea97ff5a574c8cd105b21952933e244"
+      },
+      "reading4:word:lit": {
+        "bytes": 5640,
+        "file": "clips/3f601e276614fad14c05cfca95344c25c16413b4f55f8d35b521ca6428b4c248.mp3",
+        "kbps": 40.0,
+        "seconds": 1.128,
+        "sha256": "68bb0743c053da60edc7d4916c4d54dd0e81d1205ca1ee918139a7ac6a3396ed"
+      },
+      "reading4:word:log": {
+        "bytes": 5880,
+        "file": "clips/7be1e318750c0c65a6d9fc64d27cb540345ca1ab3c2ad95a55b22a34e15402fb.mp3",
+        "kbps": 40.0,
+        "seconds": 1.176,
+        "sha256": "3605a10ad1df2c7b062298856de506f3433d3457617bf8a2f03d97f5f1d3abaf"
+      },
+      "reading4:word:lot": {
+        "bytes": 5880,
+        "file": "clips/90a893092cc97eeb12d5ba5e420616b34ec4cce8a218641fbbda900de78c8651.mp3",
+        "kbps": 40.0,
+        "seconds": 1.176,
+        "sha256": "a599cc491c94d985e33fec4096e9efdc993476f218de79b8683fa98134a499db"
+      },
+      "reading4:word:sun": {
+        "bytes": 5520,
+        "file": "clips/0d770fb8bf877cd2cbaedb82f199602475f276963bbde95316c149eab797358c.mp3",
+        "kbps": 40.0,
+        "seconds": 1.104,
+        "sha256": "0b1dcb50402964f6a7b25f791cb9aa5226498cc36259db69d87e243b098422b8"
       },
       "reading:builder:am:correct": {
         "bytes": 31080,
@@ -28290,6 +29900,328 @@
         "seconds": 1.032,
         "sha256": "9c9e069cec17be6e5972984937e158ebfe6c988f80e09f6fb26f4ed2be2d999c"
       },
+      "reading4:builder:fan:correct": {
+        "bytes": 36360,
+        "file": "clips/4a0bc127ecd989fc39d6a8c43641dc65179b58806a4a11dd55d79e6b5f08ff76.mp3",
+        "kbps": 40.0,
+        "seconds": 7.272,
+        "sha256": "81a6887ac25633aaa83498c319b5ae8a36f3ef0fce4d2eeae9dbf346aff7f293"
+      },
+      "reading4:builder:fan:hint": {
+        "bytes": 34560,
+        "file": "clips/8daa8d08617ebea38204b8e05af121b703ea94a0809246414da12fd2dfb1e673.mp3",
+        "kbps": 40.0,
+        "seconds": 6.912,
+        "sha256": "a25c2c126b190e660ca6205319ad84614a4699fe71cb94f7105638dbb538cee3"
+      },
+      "reading4:builder:fin:correct": {
+        "bytes": 37680,
+        "file": "clips/3e16996e8af9bb772969f69f35ce709e83e399fb5498feb02197ba91bbc10f9d.mp3",
+        "kbps": 40.0,
+        "seconds": 7.536,
+        "sha256": "7f03525178e1ab7ae9139ec3ecb5fde6fe31ae2b164a3836b2887957849e3a34"
+      },
+      "reading4:builder:fin:hint": {
+        "bytes": 34680,
+        "file": "clips/84ef3f196d89f887688ed88522eb9c1ae4ca168d9292d2985f101870e66a0a34.mp3",
+        "kbps": 40.0,
+        "seconds": 6.936,
+        "sha256": "c0ade97a5a14c43da897d2dd3f70e42472d4b4ba33e1e19e0ec725b68a557bc2"
+      },
+      "reading4:builder:fit:correct": {
+        "bytes": 35640,
+        "file": "clips/289d8aabceb9fc531e1f6eb42300a570a36540d4dea341864f2809fd08a03f2f.mp3",
+        "kbps": 40.0,
+        "seconds": 7.128,
+        "sha256": "c14bdff2a35f7888446e7044ceda8fae1376bfd6c47afdd210d24baccef9b9e7"
+      },
+      "reading4:builder:fit:hint": {
+        "bytes": 33840,
+        "file": "clips/f4314b3b0f8e61f99a53312f4a4ccca1559d5b7e185e68f9b79d129c68a17f9d.mp3",
+        "kbps": 40.0,
+        "seconds": 6.768,
+        "sha256": "0dc30b8c9ba689da8e0c3e230a267e5eb952153982c861df3d6c6aa125df1238"
+      },
+      "reading4:builder:fun:correct": {
+        "bytes": 40560,
+        "file": "clips/b3c327c92543a8d9b8b12829894c647074c844f5f3f80dcad7c3a707a8766fb1.mp3",
+        "kbps": 40.0,
+        "seconds": 8.112,
+        "sha256": "bc58805f86a3f67c4f16f3245e916194397e2beeae7c8a0bbe83005197bc30ef"
+      },
+      "reading4:builder:fun:hint": {
+        "bytes": 36000,
+        "file": "clips/93c1c4035355133ce7d5fc68b6ecf5077d22150f19e0b3655d34861b9a4658f4.mp3",
+        "kbps": 40.0,
+        "seconds": 7.2,
+        "sha256": "3512067047520a18762a59b6d3f55dbd081581690b9072006df25d90236c87fa"
+      },
+      "reading4:builder:intro": {
+        "bytes": 48360,
+        "file": "clips/ffdaee831612f995c6e71c429c8915278bb359c739c7af1fdb72113dcb8a4c13.mp3",
+        "kbps": 40.0,
+        "seconds": 9.672,
+        "sha256": "6a3d01a1f2c6e19bef84ce53a78a312816abdafb6beb58f0ca5558bc26df6e40"
+      },
+      "reading4:builder:lit:correct": {
+        "bytes": 39360,
+        "file": "clips/815ec1b92f0f757834ecd18c60f3366db28e5697675f289af015c1c71d7c28e0.mp3",
+        "kbps": 40.0,
+        "seconds": 7.872,
+        "sha256": "4027afe163dbf3d70ad4ec665e449ae21ad3c734d02a7bbf1ef303d822212719"
+      },
+      "reading4:builder:lit:hint": {
+        "bytes": 33000,
+        "file": "clips/d95fbd5fb4299aad1eaab155cd1cc4f325d806cb27611255c22be9d945ecb814.mp3",
+        "kbps": 40.0,
+        "seconds": 6.6,
+        "sha256": "175e84fb08ce11ea1a9a54ed1378bd191a5eeb7523aa4862b049694a81dcc0ba"
+      },
+      "reading4:builder:log:correct": {
+        "bytes": 38520,
+        "file": "clips/70dc37b3a19d8fdc844bcccaacc7ff674814b8902cca772398e77bf78238b882.mp3",
+        "kbps": 40.0,
+        "seconds": 7.704,
+        "sha256": "381e6cfe1d7d6efc12f40cc57f8e52414358b88710078751223eaf967787e553"
+      },
+      "reading4:builder:log:hint": {
+        "bytes": 35040,
+        "file": "clips/315900814fea8b7d5d073b2bd623bca17836a436bc2d20084322260bdf76ec55.mp3",
+        "kbps": 40.0,
+        "seconds": 7.008,
+        "sha256": "eeb73b35935abc93fc73928657e224effa4a538a72539dd24f2be4ccebb2dd37"
+      },
+      "reading4:builder:lot:correct": {
+        "bytes": 40800,
+        "file": "clips/39d67e2b4396f3b892976f2f86cb709606475c53f02dffba458e869bc2dfd8b3.mp3",
+        "kbps": 40.0,
+        "seconds": 8.16,
+        "sha256": "0c1295d5be8d3d0ee26f24ccad0de04f8ae4ee153f364e7404efcd824f7fa55b"
+      },
+      "reading4:builder:lot:hint": {
+        "bytes": 34560,
+        "file": "clips/9e958259920bc9f631271b377e55311a071a9b913fac56c237ad993b435225bb.mp3",
+        "kbps": 40.0,
+        "seconds": 6.912,
+        "sha256": "e82f391ec23cd359c9c2455eef3a56cf295281806b478eb27c35bd42a5ef279e"
+      },
+      "reading4:builder:sun:correct": {
+        "bytes": 33720,
+        "file": "clips/cbdbcc1ebcb338bd49a8a4050b0073830797ee75138323e1c5f5773c5bb20ff8.mp3",
+        "kbps": 40.0,
+        "seconds": 6.744,
+        "sha256": "7734655ce679f249649fafdabff7cb6e66a87aace335e9c99d4e62fed5100d91"
+      },
+      "reading4:builder:sun:hint": {
+        "bytes": 43080,
+        "file": "clips/02c2c1b1d0332bee18aff00d737d93df2833f3dcd39c6c7fbbc3dbc8ea2a2fc3.mp3",
+        "kbps": 40.0,
+        "seconds": 8.616,
+        "sha256": "09c45e61682b179821f25a248138d8466996e66d1a9ceadc1b3feb5724b11516"
+      },
+      "reading4:sounds:fun:correct": {
+        "bytes": 34080,
+        "file": "clips/b9118e657317010a861f3a1c5eb29cb61de33acfe4f26f2806c0f20a98eff789.mp3",
+        "kbps": 40.0,
+        "seconds": 6.816,
+        "sha256": "fd5429a6fd269c970eefcf90d11edaa7bd7723cab053af9987b4925cfdcfdac0"
+      },
+      "reading4:sounds:fun:hint": {
+        "bytes": 35160,
+        "file": "clips/83bd0d3a51fbbca45c4f57a7d38785175cea53e60535a2b670027d53157665b5.mp3",
+        "kbps": 40.0,
+        "seconds": 7.032,
+        "sha256": "291764aef3e639c086ac6c59eface7d7f3fe74322ca6b9fc214590a00327062e"
+      },
+      "reading4:sounds:fun:prompt": {
+        "bytes": 31200,
+        "file": "clips/106915527b1057b5cdea282e1f22703673a0e64ccfec8d7354c4bab21c69c8f6.mp3",
+        "kbps": 40.0,
+        "seconds": 6.24,
+        "sha256": "7680653b954d3b71d5f4cabf930be9a6e41adc20729b5c5623842c8e3d288811"
+      },
+      "reading4:sounds:intro": {
+        "bytes": 39120,
+        "file": "clips/3320493dca968672f1ac9389b2762ca9b8e311610a377ef1b7892f5303ab82da.mp3",
+        "kbps": 40.0,
+        "seconds": 7.824,
+        "sha256": "7421cd4cad365c3239de47d85dcc56949c6bcd461022d570eba84cbad6befa46"
+      },
+      "reading4:sounds:log:correct": {
+        "bytes": 31560,
+        "file": "clips/aebc28aefd220aa1d33cdfb6f87f54e571419aa5b3b236a15df47028cb68e052.mp3",
+        "kbps": 40.0,
+        "seconds": 6.312,
+        "sha256": "e77e5c6a3bad8365265d568f58bd1530ece9d9fb67e49a45fe738311139e3c53"
+      },
+      "reading4:sounds:log:hint": {
+        "bytes": 36720,
+        "file": "clips/98a0ea49d652cab061ab42a3d84ee326b6fa5b6e7cf3021513ffbeafcad35174.mp3",
+        "kbps": 40.0,
+        "seconds": 7.344,
+        "sha256": "97a67ed3a9980ade70687dbf987ec3b6f7e14a699d536e97e1e319b46da5518d"
+      },
+      "reading4:sounds:log:prompt": {
+        "bytes": 31200,
+        "file": "clips/efbb754d31a0a4e4ba2fce5718217aead5816c58e7af6f103db692ca7467f1af.mp3",
+        "kbps": 40.0,
+        "seconds": 6.24,
+        "sha256": "8cf68de724b70d4d9abc252ca8dc62c6da723e4cf592dc92456c4f38bab1272d"
+      },
+      "reading4:sounds:sun:correct": {
+        "bytes": 32400,
+        "file": "clips/7c1acb2ae06a5217f6d35a9f482a7927d3301ecfe391d86cf9913b08cc6c5dca.mp3",
+        "kbps": 40.0,
+        "seconds": 6.48,
+        "sha256": "1c82c6be8d01cbe3ae6972a418165d7d1489d8388e43f2a8c05bd72793f97d00"
+      },
+      "reading4:sounds:sun:hint": {
+        "bytes": 36720,
+        "file": "clips/ab6038a6b53ed000357224eabd0ddfef9f5cd5db17252e609f63e9ae85def0d4.mp3",
+        "kbps": 40.0,
+        "seconds": 7.344,
+        "sha256": "31993cc188bda670ec7077bf8ac9fcdaccfadc94342bf507b7b8ed5bf1765e01"
+      },
+      "reading4:sounds:sun:prompt": {
+        "bytes": 31440,
+        "file": "clips/0be85fe743c8d56951c9d6dd66e2c8e94453b46a084d129612a06269e53d2241.mp3",
+        "kbps": 40.0,
+        "seconds": 6.288,
+        "sha256": "10ffe2e920541fb8ba6bf8cb1cd93dcebd36dd5311df93066775f0336d2d5076"
+      },
+      "reading4:texts:gus-fan:hint": {
+        "bytes": 33480,
+        "file": "clips/0e187326939d3be5ca494b0064b1469aceeeaba8d6dd5a9bf67b136fa216d1fc.mp3",
+        "kbps": 40.0,
+        "seconds": 6.696,
+        "sha256": "41b129f2007df1d593199f7f02294448d1b4d814e1c526bd3424265eba9e352c"
+      },
+      "reading4:texts:gus-fan:log": {
+        "bytes": 30600,
+        "file": "clips/2dc9b1dafabd979ac5c1b22aec4d454f882942c4e5269d3d273bd14eacceb733.mp3",
+        "kbps": 40.0,
+        "seconds": 6.12,
+        "sha256": "32c80a98d630f7c7306f0f080585f953e22fd8d61eed71465363f23d91f6963d"
+      },
+      "reading4:texts:gus-fan:mat": {
+        "bytes": 28200,
+        "file": "clips/e0dde77513e2daaf23602f41e97b916b4d4434cc1a67391567b214fbd0cc7a3f.mp3",
+        "kbps": 40.0,
+        "seconds": 5.64,
+        "sha256": "a6c4dc9c832178c560c7e267082f402500e583dd4693d2af41be2231d438002e"
+      },
+      "reading4:texts:gus-fan:question": {
+        "bytes": 9240,
+        "file": "clips/a1aa0f69690fa0f65406bbca9890c08c6638f370501020c52d1e585b4270d932.mp3",
+        "kbps": 40.0,
+        "seconds": 1.848,
+        "sha256": "5ca4184e5ca49c327b035bfb3276b1b7f2e95cc07f67e608dcaf67c533b5c81a"
+      },
+      "reading4:texts:gus-fan:reference": {
+        "bytes": 18840,
+        "file": "clips/0e94961bc161a152482681c92cfb4b3e8f78a124c5d42cec17932d189468f6d0.mp3",
+        "kbps": 40.0,
+        "seconds": 3.768,
+        "sha256": "d05964b31e27ae81833c5af13882f2fa219e566da3bef787c6731e278e9dad78"
+      },
+      "reading4:texts:gus-lid:fan": {
+        "bytes": 31920,
+        "file": "clips/d741eea2bd16354afba8c6095b1b9df0180cfd05a1431b2311f05ad29d2a2b4f.mp3",
+        "kbps": 40.0,
+        "seconds": 6.384,
+        "sha256": "23491c1480170a84daec667a4e21b191d60d90547b94e01def544e7cf81ab264"
+      },
+      "reading4:texts:gus-lid:hint": {
+        "bytes": 31800,
+        "file": "clips/d57f7eb6246b514126f4343fd1c3026d9bd11c53beda724406f462592abdea67.mp3",
+        "kbps": 40.0,
+        "seconds": 6.36,
+        "sha256": "9ffce1a9677488928be4d93408cc146059a16385ae96ded30c968d5d77a17c3e"
+      },
+      "reading4:texts:gus-lid:lid": {
+        "bytes": 33600,
+        "file": "clips/9158d7acf3f285d7eb7360e2a48813c64b49dade7e17091c0330fa98d26b17ce.mp3",
+        "kbps": 40.0,
+        "seconds": 6.72,
+        "sha256": "c9b020be48de9116446ee7278939635d757d51b68d329b2eb5e371309ef3712e"
+      },
+      "reading4:texts:gus-lid:question": {
+        "bytes": 7920,
+        "file": "clips/31072f5e059b9c1597cfd9ca8d565138c983b715d5d377bd7d6b2ee25efea0d7.mp3",
+        "kbps": 40.0,
+        "seconds": 1.584,
+        "sha256": "76393a4d292ab4052d1c9f1571570d50cd2646bae2868513d2f8c9295050a629"
+      },
+      "reading4:texts:gus-lid:reference": {
+        "bytes": 18600,
+        "file": "clips/93419b4f55296e68b7f56abbadc62dc0d0baf07e2a0e1bbd47c9f7daf9429c3a.mp3",
+        "kbps": 40.0,
+        "seconds": 3.72,
+        "sha256": "c6ca1a0b8c2d35226fd64c003e2694cb29b6602cf74b75a6c67ef30065aafe8c"
+      },
+      "reading4:texts:intro": {
+        "bytes": 69480,
+        "file": "clips/2dc3f52bcf6929b96f0c36eab42e48d2f38df48c8c026ada488fb1265e69589c.mp3",
+        "kbps": 40.0,
+        "seconds": 13.896,
+        "sha256": "20526f02430149f049de3fa4867957e761815efe5dc67565868b748e99a3eee4"
+      },
+      "reading4:word:fan": {
+        "bytes": 5520,
+        "file": "clips/ed983d07387d6287dec120247a85c20149d1229c1f0721014869531835f37a0d.mp3",
+        "kbps": 40.0,
+        "seconds": 1.104,
+        "sha256": "c4c38675cd82febfae0cda8241507a12edf079b7ec4ea69adc0503550b1ab016"
+      },
+      "reading4:word:fin": {
+        "bytes": 5280,
+        "file": "clips/d1cb27c0ea7eef56690df34eb4a2e3c12935c61d18511cf02504fb4c56f83c22.mp3",
+        "kbps": 40.0,
+        "seconds": 1.056,
+        "sha256": "7c0005d1945d49b5725fe006ab37205b654ae9b9f00dbaaee1071aae8ea62629"
+      },
+      "reading4:word:fit": {
+        "bytes": 5160,
+        "file": "clips/f1a82d2b4c1b2e49a98a07e6dcceca4519b93293e44dff4a57a60b64e48fd117.mp3",
+        "kbps": 40.0,
+        "seconds": 1.032,
+        "sha256": "d51637b0af854646a5d43bb101b7b44b458a8d06bf597a74280387881c546db4"
+      },
+      "reading4:word:fun": {
+        "bytes": 5280,
+        "file": "clips/c679f9e04909158122a7259b1f7b9b99a3b03d8fa2499609f7591815456ae758.mp3",
+        "kbps": 40.0,
+        "seconds": 1.056,
+        "sha256": "a1312fea03011f66f19d9fd93f628d13cc16e9bee3a56683618a4e6abcfe240e"
+      },
+      "reading4:word:lit": {
+        "bytes": 5280,
+        "file": "clips/31e021b922efe69f9e16b2203e1015cdf5526f658ae2747c3456fee1ad00e89d.mp3",
+        "kbps": 40.0,
+        "seconds": 1.056,
+        "sha256": "09e5dfc9876ef4b435017e95855ba5db5ec134d186060a2e96dbde5232929878"
+      },
+      "reading4:word:log": {
+        "bytes": 5520,
+        "file": "clips/03091c2f418f5ab078ac9a19f8059d377ed8e2f8e087822a40077d882595a086.mp3",
+        "kbps": 40.0,
+        "seconds": 1.104,
+        "sha256": "02dd8f5f8fb143aaf442026693061dfcc9a6812ca69a3b7988517c9016779fdd"
+      },
+      "reading4:word:lot": {
+        "bytes": 5520,
+        "file": "clips/6392429980153f945f740d5db1064d79ffdf4d2d15089eae492b475440a2156a.mp3",
+        "kbps": 40.0,
+        "seconds": 1.104,
+        "sha256": "7996c53d5019017015360f272b0a6d874318997411bc7aeaa777c5a16b631e10"
+      },
+      "reading4:word:sun": {
+        "bytes": 5280,
+        "file": "clips/9ce5cfce598a3ac3a6fc621bbe3fc2a1514ea222d2dfd8a351c1fc1e90dd9012.mp3",
+        "kbps": 40.0,
+        "seconds": 1.056,
+        "sha256": "3ab6718cfd09d004aec6bbf04d71fde29dd1126f55ad563fab83a0811598be6c"
+      },
       "reading:builder:am:correct": {
         "bytes": 28320,
         "file": "clips/ed1d855bedbef58c492e03dd60539074589958581e450d40ca4a821252b5631d.mp3",
@@ -30620,7 +32552,7 @@
   "schema": 1,
   "soundfile": "0.13.1",
   "speed": 0.92,
-  "unique_files": 4316,
+  "unique_files": 4592,
   "voices": {
     "chase": "am_onyx",
     "doraemon": "am_fenrir",

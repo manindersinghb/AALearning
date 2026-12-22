@@ -1,0 +1,117 @@
+{
+  "graphemes": [
+    { "letter": "u", "capital": "U", "referenceCue": "reading4:word:sun" },
+    { "letter": "f", "capital": "F", "referenceCue": "reading4:word:fun" },
+    { "letter": "l", "capital": "L", "referenceCue": "reading4:word:log" }
+  ],
+  "lines": {
+    "reading4:word:sun": "Sun.",
+    "reading4:word:fun": "Fun.",
+    "reading4:word:fan": "Fan.",
+    "reading4:word:fin": "Fin.",
+    "reading4:word:fit": "Fit.",
+    "reading4:word:lit": "Lit.",
+    "reading4:word:lot": "Lot.",
+    "reading4:word:log": "Log.",
+    "reading4:sounds:intro": "Let's add three letter links. Hear the whole words, then ask your grown-up to model the first or middle sound before you choose.",
+    "reading4:sounds:sun:prompt": "Hear the whole word sun. Which letter shows its middle sound? Your grown-up can model that sound.",
+    "reading4:sounds:sun:hint": "Listen between the first and last sounds in sun. Ask your grown-up to model the middle sound without a letter name.",
+    "reading4:sounds:sun:correct": "This letter shows the middle sound in sun. Point to the middle, then blend the whole word with your grown-up.",
+    "reading4:sounds:fun:prompt": "Hear the whole word fun. Which letter shows its first sound? Your grown-up can model that sound.",
+    "reading4:sounds:fun:hint": "Listen at the start of fun. Your grown-up can model a soft stream of air with the upper teeth near the lower lip.",
+    "reading4:sounds:fun:correct": "This letter shows the first sound in fun. Keep the air flowing without adding a vowel, then blend the word.",
+    "reading4:sounds:log:prompt": "Hear the whole word log. Which letter shows its first sound? Your grown-up can model that sound.",
+    "reading4:sounds:log:hint": "Listen at the start of log. Your grown-up can model the sound with the tongue touching just behind the upper front teeth.",
+    "reading4:sounds:log:correct": "This letter shows the first sound in log. Start with your grown-up's model, then blend the whole word.",
+    "reading4:builder:intro": "Let's build a word trail from sun to log. Hear each whole word, choose its letters, then blend with your grown-up. Each next word changes one letter.",
+    "reading4:builder:sun:hint": "Sun has three sounds. Listen for the first sound, the middle sound from sun, and the sound at the end. Build from left to right.",
+    "reading4:builder:sun:correct": "You built sun. The sun gives Earth light and warmth. Point to the three letters and blend with your grown-up.",
+    "reading4:builder:fun:hint": "Compare fun with sun. Keep the last two letters. Change the first letter for the flowing sound at the start of fun.",
+    "reading4:builder:fun:correct": "You built fun. The first letter changed from sun. Fun is enjoyment, like playing a game together. Blend both words.",
+    "reading4:builder:fan:hint": "Compare fan with fun. Keep the first and last letters. Change the middle letter for the middle sound from hat.",
+    "reading4:builder:fan:correct": "You built fan. The middle letter changed from fun. Here a fan is something that moves air. Blend both words.",
+    "reading4:builder:fin:hint": "Compare fin with fan. Keep the first and last letters. Change the middle letter for the middle sound from sit.",
+    "reading4:builder:fin:correct": "You built fin. The middle letter changed from fan. A fin helps a fish move through water. Blend both words.",
+    "reading4:builder:fit:hint": "Compare fit with fin. Keep the first two letters. Change the last letter for the quick sound at the end of hat.",
+    "reading4:builder:fit:correct": "You built fit. The last letter changed from fin. Shoes that fit are the right size. Blend both words.",
+    "reading4:builder:lit:hint": "Compare lit with fit. Keep the last two letters. Change the first letter for the first sound from log.",
+    "reading4:builder:lit:correct": "You built lit. The first letter changed from fit. A lamp lit the room means it made the room bright. Blend both words.",
+    "reading4:builder:lot:hint": "Compare lot with lit. Keep the first and last letters. Change the middle letter for the middle sound from hot.",
+    "reading4:builder:lot:correct": "You built lot. The middle letter changed from lit. In a lot of shells, a lot means a large amount. Blend both words.",
+    "reading4:builder:log:hint": "Compare log with lot. Keep the first two letters. Change the last letter for the quick sound at the end of log.",
+    "reading4:builder:log:correct": "You built log. The last letter changed from lot. A log is a thick piece of wood from a tree. Blend both words.",
+    "reading4:texts:intro": "Try these short lines with a grown-up. First, use other people and objects to explain set it and got up. Read the print, then find the clue for the question. Hear these lines whenever you want a whole-text model.",
+    "reading4:texts:gus-fan:reference": "Gus had a fan. Gus set it on a mat. Pam sat.",
+    "reading4:texts:gus-fan:question": "Where did Gus set the fan?",
+    "reading4:texts:gus-fan:hint": "In the second sentence, it means the fan. Read the words after set it with your grown-up to find the place.",
+    "reading4:texts:gus-fan:log": "These lines do not say on a log. Read the second sentence and look for the place after set it.",
+    "reading4:texts:gus-fan:mat": "Gus set it on a mat. Here it means the fan. Point to on a mat in the second sentence.",
+    "reading4:texts:gus-lid:reference": "Pam sat on a log. Gus hid a lid. Pam got up.",
+    "reading4:texts:gus-lid:question": "What did Gus hide?",
+    "reading4:texts:gus-lid:hint": "Find Gus in the second sentence. Read the words after hid with your grown-up to find the object.",
+    "reading4:texts:gus-lid:lid": "Gus hid a lid. Point to a lid after hid in the second sentence. A lid is a cover for a container.",
+    "reading4:texts:gus-lid:fan": "These lines do not say Gus hid a fan. Read the second sentence to find the object after hid."
+  },
+  "sounds": {
+    "id": "reading4-sound-links",
+    "title": "Short u, f and l",
+    "objective": "Link short u, f and l to sounds in whole-word examples with a grown-up's model.",
+    "introCue": "reading4:sounds:intro",
+    "coachText": "Grown-up support: review all seventeen links: m, a, s, t, p, i, n, o, c, d, g, e, b, h, u, f and l. Introduce u/U using the middle sound of sun, f/F using the first sound of fun, and l/L using the first sound of log. Here u represents /ʌ/, f represents /f/ and l represents /l/ in the General American references. Model f with a gentle flow of air between the upper teeth and lower lip; model initial l with the tongue just behind the upper front teeth. Do not add uh or say a letter name. These clips say whole words, not isolated phonemes. The initial l example is not a model of final l, which can sound different. Letters can have other values in later patterns. Respect home accents; log's vowel varies among American speakers. Point to written letters without asking a child to change their home accent. This activity checks a letter choice and does not assess speech or accent.",
+    "letters": ["u", "f", "l"],
+    "rounds": [
+      { "id": "middle-in-sun", "word": "sun", "referenceCue": "reading4:word:sun", "position": "middle", "choices": ["a", "u", "o"], "answer": "u", "promptCue": "reading4:sounds:sun:prompt", "hintCue": "reading4:sounds:sun:hint", "correctCue": "reading4:sounds:sun:correct" },
+      { "id": "first-in-fun", "word": "fun", "referenceCue": "reading4:word:fun", "position": "first", "choices": ["s", "h", "f"], "answer": "f", "promptCue": "reading4:sounds:fun:prompt", "hintCue": "reading4:sounds:fun:hint", "correctCue": "reading4:sounds:fun:correct" },
+      { "id": "first-in-log", "word": "log", "referenceCue": "reading4:word:log", "position": "first", "choices": ["l", "f", "g"], "answer": "l", "promptCue": "reading4:sounds:log:prompt", "hintCue": "reading4:sounds:log:hint", "correctCue": "reading4:sounds:log:correct" }
+    ]
+  },
+  "builder": {
+    "id": "reading4-blend-and-build",
+    "title": "From sun to log",
+    "objective": "Spell eight heard CVC words with seventeen introduced links, changing one letter at a time, then blend with a grown-up.",
+    "introCue": "reading4:builder:intro",
+    "coachText": "Grown-up support: review all seventeen links: m, a, s, t, p, i, n, o, c, d, g, e, b, h, u, f and l. Review short u in sun, flowing f in fun and initial l in log without an added uh or a letter name. The chain is sun, fun, fan, fin, fit, lit, lot, log; each step changes one letter. Explain sun as the star that gives Earth light and warmth, fun as enjoyment, fan as an object that moves air, fin as a fish part that helps it move, and fit as being the right size. In a lamp lit the room, lit means made bright: use an electric lamp or a picture, not a flame activity. In a lot of shells, a lot means a large amount. A log is a thick piece of wood from a tree. Meanings and example phrases use richer adult-supported language beyond the target spellings. Respect home accents; log's vowel varies among American speakers. Whole-word clips do not isolate sounds, and initial l can differ from final l in later words. Build from left to right, point and blend with the grown-up. This is spelling/encoding practice, not evidence of unseen decoding. Correct tiles do not measure pronunciation or fluency.",
+    "newLetters": ["u", "f", "l"],
+    "rounds": [
+      { "id": "build-sun", "word": "sun", "referenceCue": "reading4:word:sun", "tiles": ["n", "f", "u", "s"], "hintCue": "reading4:builder:sun:hint", "correctCue": "reading4:builder:sun:correct" },
+      { "id": "build-fun", "word": "fun", "referenceCue": "reading4:word:fun", "tiles": ["u", "n", "s", "f"], "hintCue": "reading4:builder:fun:hint", "correctCue": "reading4:builder:fun:correct" },
+      { "id": "build-fan", "word": "fan", "referenceCue": "reading4:word:fan", "tiles": ["n", "u", "f", "a"], "hintCue": "reading4:builder:fan:hint", "correctCue": "reading4:builder:fan:correct" },
+      { "id": "build-fin", "word": "fin", "referenceCue": "reading4:word:fin", "tiles": ["i", "a", "n", "f"], "hintCue": "reading4:builder:fin:hint", "correctCue": "reading4:builder:fin:correct" },
+      { "id": "build-fit", "word": "fit", "referenceCue": "reading4:word:fit", "tiles": ["t", "f", "n", "i"], "hintCue": "reading4:builder:fit:hint", "correctCue": "reading4:builder:fit:correct" },
+      { "id": "build-lit", "word": "lit", "referenceCue": "reading4:word:lit", "tiles": ["i", "f", "l", "t"], "hintCue": "reading4:builder:lit:hint", "correctCue": "reading4:builder:lit:correct" },
+      { "id": "build-lot", "word": "lot", "referenceCue": "reading4:word:lot", "tiles": ["t", "o", "i", "l"], "hintCue": "reading4:builder:lot:hint", "correctCue": "reading4:builder:lot:correct" },
+      { "id": "build-log", "word": "log", "referenceCue": "reading4:word:log", "tiles": ["o", "t", "l", "g"], "hintCue": "reading4:builder:log:hint", "correctCue": "reading4:builder:log:correct" }
+    ]
+  },
+  "texts": {
+    "id": "reading4-short-text",
+    "title": "Read with short u",
+    "objective": "Try two short print-first scenes and find a stated place or object from the printed clues.",
+    "introCue": "reading4:texts:intro",
+    "coachText": "Grown-up support: review all seventeen links: m, a, s, t, p, i, n, o, c, d, g, e, b, h, u, f and l. Introduce the names Gus and Pam aloud, bridge capital G and P to lowercase g and p, and explain that names start with capitals and periods end sentences. Blend Gus with short u. Explain had as possessed earlier, hid as the past of hide and sat as the past of sit. Here set means placed; in the first scene it refers to the fan. Explain a mat as a small floor covering, a log as a thick piece of wood from a tree, and a lid as a container cover. Got up here means stood after sitting; link the meaning to the earlier sat rather than treating the phrase as a new CVC word. On, it and up are two-sound VC words with introduced links. Functional article a is separately modeled in a whole phrase such as a cup: it helps name one thing and often has a reduced vowel in connected speech, not the short-a sound from hat or the letter name. It is not a CVC decoding target. Connected had can reduce; set it and got up can link across word boundaries and the written t can sound different in natural American speech. Point to the separate printed words while modeling the phrases naturally. Before reading, demonstrate set it and got up with unrelated people and objects without revealing either answer or connecting the fan to its place. Coaching and questions use richer supported language outside the controlled child print. Try the print before Hear these lines; adult help, hints and references remain available. These original scenes are not proof of unseen reading or measured performance. A correct choice does not show independent reading, and listening to a reference does not measure decoding, speech or fluency. Respect home accents, including variation in log's vowel. Ask the child to point to the stated place or object; do not infer where the fan still is or where the lid was hidden.",
+    "passages": [
+      {
+        "id": "gus-fan",
+        "text": "Gus had a fan. Gus set it on a mat. Pam sat.",
+        "referenceCue": "reading4:texts:gus-fan:reference",
+        "questionCue": "reading4:texts:gus-fan:question",
+        "hintCue": "reading4:texts:gus-fan:hint",
+        "choices": [
+          { "id": "log", "text": "on a log", "correct": false, "feedbackCue": "reading4:texts:gus-fan:log" },
+          { "id": "mat", "text": "on a mat", "correct": true, "feedbackCue": "reading4:texts:gus-fan:mat" }
+        ]
+      },
+      {
+        "id": "gus-lid",
+        "text": "Pam sat on a log. Gus hid a lid. Pam got up.",
+        "referenceCue": "reading4:texts:gus-lid:reference",
+        "questionCue": "reading4:texts:gus-lid:question",
+        "hintCue": "reading4:texts:gus-lid:hint",
+        "choices": [
+          { "id": "lid", "text": "a lid", "correct": true, "feedbackCue": "reading4:texts:gus-lid:lid" },
+          { "id": "fan", "text": "a fan", "correct": false, "feedbackCue": "reading4:texts:gus-lid:fan" }
+        ]
+      }
+    ]
+  }
+}

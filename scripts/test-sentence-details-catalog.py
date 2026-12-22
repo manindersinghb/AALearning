@@ -228,7 +228,7 @@ class SentenceDetailsCatalog(unittest.TestCase):
         for guide in voices:
             self.assertEqual(expected, {cue: line for cue, line in catalogs[guide].items() if cue.startswith("details:")})
         self.assertEqual(120, sum(sum(cue.startswith("details:") for cue in bank) for bank in catalogs.values()))
-        self.assertEqual(4250, sum(sum(not cue.startswith("details:") for cue in bank) for bank in catalogs.values()))
+        self.assertEqual(4526, sum(sum(not cue.startswith("details:") for cue in bank) for bank in catalogs.values()))
 
 
 if __name__ == "__main__":
