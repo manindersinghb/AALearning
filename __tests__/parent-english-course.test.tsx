@@ -214,3 +214,28 @@ test('a parent can save story transfer as the younger learner starting chapter a
   expect(courseFor('little-explorer')?.workshopMode).toBe('challenge');
   expect(courseFor('little-explorer')?.choices[0]?.startChapterId).toBe('retell-explain-transfer');
 });
+
+test('parents save a later description workshop for the younger learner and preserve its style, sibling and older discoveries', async () => {
+  await start(); await press('Pick Little'); await press('Choose English goals');
+  await fireEvent.press(screen.getByRole('checkbox', { name: 'Choose Sentences & grammar' }));
+  await fireEvent.press(screen.getByRole('radio', { name: 'Start Sentences & grammar with Describe it clearly' }));
+  expect(screen.getByText('1. Describe it clearly · Sentences & grammar')).toBeOnTheScreen();
+  await fireEvent.press(screen.getByRole('radio', { name: 'Fresh challenge' }));
+  await press('Save English course');
+  await waitFor(() => expect(screen.getByTestId('save-status')).toHaveTextContent('saved'));
+  const chosen = { choices: [{ goalId: 'sentences', startChapterId: 'describe-clearly' }], workshopMode: 'challenge' };
+  expect(courseFor('little-explorer')).toEqual(chosen);
+  expect(courseFor('big-explorer')).toBeUndefined();
+  expect(saved().completions).toEqual(fixture().completions);
+  expect(saved().learningPlans).toEqual(fixture().learningPlans);
+  await press('Edit English course');
+  expect(screen.getByRole('radio', { name: 'Start Sentences & grammar with Describe it clearly' })).toBeChecked();
+  await fireEvent.press(screen.getByRole('radio', { name: 'Start Sentences & grammar with Word jobs' }));
+  await fireEvent.press(screen.getByRole('radio', { name: 'Support first' }));
+  await press('Cancel course changes');
+  expect(courseFor('little-explorer')).toEqual(chosen);
+  const restored = structuredClone(saved());
+  await screen.unmount(); mockedLoad.mockResolvedValue(restored); await start(); await press('Pick Little');
+  expect(courseFor('little-explorer')).toEqual(chosen);
+  expect(saved().completions).toEqual(fixture().completions);
+});

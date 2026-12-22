@@ -288,7 +288,8 @@ class ReadingNextCatalog(unittest.TestCase):
         for guide in voices:
             self.assertEqual(expected, {cue: line for cue, line in catalogs[guide].items() if cue.startswith("reading3:")})
         self.assertEqual(276, sum(sum(cue.startswith("reading3:") for cue in catalog) for catalog in catalogs.values()))
-        self.assertEqual(3974, sum(sum(not cue.startswith("reading3:") for cue in catalog) for catalog in catalogs.values()))
+        # The next sentence-details unit adds120 bindings outside this reading prefix.
+        self.assertEqual(4094, sum(sum(not cue.startswith("reading3:") for cue in catalog) for catalog in catalogs.values()))
 
 
 if __name__ == "__main__":

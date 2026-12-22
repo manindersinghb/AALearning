@@ -11,6 +11,8 @@ import { readingScenes } from '../src/data/readingScenes';
 import { conversationPractice, conversationSentence } from '../src/data/conversationPractice';
 import { storyStudio, storyReply } from '../src/data/storyStudio';
 import { readingNext } from '../src/data/readingNext';
+import { sentenceDetails } from '../src/data/sentenceDetails';
+import type { WorkshopTask } from '../src/data/sentenceWorkshop';
 
 let mockLearning: { state: AppState; dispatch: React.Dispatch<Action>; loaded: true; saveStatus: 'saved'; error: null; retry: jest.Mock };
 const mockAudio = { play: jest.fn(), playUri: jest.fn(), playCue: jest.fn(), stop: jest.fn(), pause: jest.fn(), resume: jest.fn(), isPlaying: false, isPaused: false, error: null };
@@ -393,4 +395,55 @@ test('the next saved reading entry reaches the new vowel, one-letter spelling an
   expect(mockLearning.state.profiles[1]!.englishCourse?.choices[0]?.startChapterId).toBe('short-e-b-h');
   expect(mockLearning.state.completions).toEqual(state.completions);
   expect(mockLearning.state.learningPlans).toEqual(state.learningPlans);
+});
+
+test.each(['supported', 'challenge'] as const)('the saved description chapter starts in %s style at the real app entry without changing sibling reading or progress', async mode => {
+  const state = fixture();
+  const active = mode === 'supported' ? 0 : 1, sibling = active === 0 ? 1 : 0;
+  state.activeProfileId = state.profiles[active]!.id;
+  delete state.profiles[active]!.learningPath;
+  state.profiles[active]!.guideId = mode === 'supported' ? 'labrador' : 'doraemon';
+  state.profiles[active]!.englishCourse = { choices: [{ goalId: 'sentences', startChapterId: 'describe-clearly' }], workshopMode: mode };
+  state.profiles[sibling]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'short-e-b-h' }] };
+  await render(<Harness state={restoreState(JSON.parse(JSON.stringify(state)))} />);
+  expect(screen.queryByRole('button', { name: 'Open chapter: Word jobs' })).not.toBeOnTheScreen();
+  await press('Open my English course'); await press(`Start workshop: ${sentenceDetails.title}`);
+  expect(mockAudio.playCue).not.toHaveBeenCalled();
+  const build = async (task: WorkshopTask) => {
+    for (const id of task.acceptedOrders[0]!) {
+      const tile = task.tiles.find(item => item.id === id)!;
+      const matching = task.tiles.filter(item => item.text === tile.text);
+      await press(matching.length > 1 ? `Add ${tile.text}, option ${matching.findIndex(item => item.id === id) + 1} of ${matching.length}` : `Add ${tile.text}`);
+    }
+    await press('Check my sentence');
+  };
+  const follow = async (task: WorkshopTask, wrongFirst = false) => {
+    if (wrongFirst) {
+      await press(task.followUp!.choices.find(item => !item.correct)!.text);
+      expect(screen.queryByRole('button', { name: mode === 'supported' && task === sentenceDetails.practice ? 'Try a fresh sentence' : 'Take it into your day' })).not.toBeOnTheScreen();
+    }
+    await press(task.followUp!.choices.find(item => item.correct)!.text);
+  };
+  if (mode === 'supported') {
+    expect(screen.getByText(sentenceDetails.model.sentence)).toBeOnTheScreen();
+    await press('Build together'); await build(sentenceDetails.practice); await follow(sentenceDetails.practice, true); await press('Try a fresh sentence');
+  } else expect(screen.queryByText(sentenceDetails.model.sentence)).not.toBeOnTheScreen();
+  for (const [index, task] of sentenceDetails.fresh.entries()) {
+    expect(screen.getByText(task.prompt.text)).toBeOnTheScreen();
+    await build(task); await follow(task, index === 0); await press('Take it into your day');
+    expect(screen.getByText(sentenceDetails.conversation.text)).toBeOnTheScreen();
+    expect(screen.getByText(index === 0 ? /You used support on this fresh task/ : /You did not open support for this task/)).toBeOnTheScreen();
+    await press('Try another fresh sentence');
+  }
+  expect(screen.getByText(sentenceDetails.fresh[0]!.prompt.text)).toBeOnTheScreen();
+  expect(screen.getByText('Your sentence goes here.')).toBeOnTheScreen();
+  await press('Close dialog'); await switchTo(state.profiles[sibling]!.name);
+  await press('Open my English course'); await press(`Start reading: ${readingNext.sounds.title}`);
+  expect(screen.getByText('Sound link 1 of 3')).toBeOnTheScreen();
+  await press('Close dialog'); await switchTo(state.profiles[active]!.name);
+  await press('Open my English course'); await press(`Start workshop: ${sentenceDetails.title}`);
+  expect(screen.getByText(mode === 'supported' ? sentenceDetails.model.sentence : 'Your sentence goes here.')).toBeOnTheScreen();
+  expect(mockLearning.state.completions).toEqual(state.completions);
+  expect(mockLearning.state.learningPlans).toEqual(state.learningPlans);
+  expect(mockLearning.state.profiles[sibling]!.englishCourse).toEqual(state.profiles[sibling]!.englishCourse);
 });

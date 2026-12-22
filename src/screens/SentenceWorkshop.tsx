@@ -29,6 +29,12 @@ export function SentenceWorkshop({ lesson, guideId, mode, onBack }: {
   const choice = followUp?.choices.find(item => item.id === followChoice);
   const currentLine = stage === 'finish' ? lesson.conversation : choice?.feedback ?? feedback ?? (stage === 'model' ? lesson.model.narration : task.prompt);
   const sound = state.settings.sound;
+  const tileLabel = (tile: { id: string; text: string }) => {
+    const matching = task.tiles.filter(item => item.text === tile.text);
+    return matching.length > 1
+      ? `Add ${tile.text}, option ${matching.findIndex(item => item.id === tile.id) + 1} of ${matching.length}`
+      : `Add ${tile.text}`;
+  };
   useEffect(() => () => stop.current(), [lesson.id, guideId]);
   const speak = (line: WorkshopLine) => { audio.stop(); if (sound) audio.playCue(line.cue, guideId); };
   const clearTask = () => { audio.stop(); setOrder([]); setFits(false); setFeedback(null); setFollowChoice(null); };
@@ -78,7 +84,7 @@ export function SentenceWorkshop({ lesson, guideId, mode, onBack }: {
         <Label accessibilityLiveRegion="polite" style={s.body}>{order.length ? builtSentence(task, order) : 'Your sentence goes here.'}</Label>
         <View style={s.tiles}>{order.map((id, index) => <Button secondary key={id} label={`Remove ${index + 1}: ${task.tiles.find(tile => tile.id === id)!.text}`} onPress={() => edit(order.filter((_, position) => position !== index))} style={{ paddingHorizontal: 12 }}>{task.tiles.find(tile => tile.id === id)!.text}</Button>)}</View>
       </View>
-      <View style={s.tiles}>{task.tiles.map(tile => <Pressable key={tile.id} accessibilityRole="button" accessibilityLabel={`Add ${tile.text}`} disabled={order.includes(tile.id)} accessibilityState={{ disabled: order.includes(tile.id) }} aria-disabled={order.includes(tile.id)} onPress={() => edit([...order, tile.id])} style={[s.tile, order.includes(tile.id) && { opacity: 0.35 }]}><Label style={{ fontFamily: fonts.extra, fontSize: 19 }}>{tile.text}</Label></Pressable>)}</View>
+      <View style={s.tiles}>{task.tiles.map(tile => <Pressable key={tile.id} accessibilityRole="button" accessibilityLabel={tileLabel(tile)} disabled={order.includes(tile.id)} accessibilityState={{ disabled: order.includes(tile.id) }} aria-disabled={order.includes(tile.id)} onPress={() => edit([...order, tile.id])} style={[s.tile, order.includes(tile.id) && { opacity: 0.35 }]}><Label style={{ fontFamily: fonts.extra, fontSize: 19 }}>{tile.text}</Label></Pressable>)}</View>
       <View style={s.tiles}>
         <Button disabled={!order.length} onPress={check}>Check my sentence</Button>
         <Button secondary disabled={!order.length} onPress={() => edit(order.slice(0, -1))}>Undo word</Button>
@@ -94,7 +100,7 @@ export function SentenceWorkshop({ lesson, guideId, mode, onBack }: {
       {followUp && <View style={{ gap: 10 }}>
         <Heading style={{ fontSize: 21 }}>{followUp.prompt.text}</Heading>
         {sound && <Button secondary onPress={() => speak(followUp.prompt)}>Hear the follow-up</Button>}
-        {followUp.choices.map(item => <Button key={item.id} secondary={choice?.id !== item.id} label={`${item.text}${choice?.id === item.id ? ', selected' : ''}`} onPress={() => { setFollowChoice(item.id); speak(item.feedback); }}>{item.text}</Button>)}
+        {followUp.choices.map(item => <Button key={item.id} secondary={choice?.id !== item.id} label={`${item.text}${choice?.id === item.id ? ', selected' : ''}`} onPress={() => { setFollowChoice(item.id); if (!item.correct) setSupported(true); speak(item.feedback); }}>{item.text}</Button>)}
         {choice && <Label accessibilityLiveRegion="polite" style={s.feedback}>{choice.feedback.text}</Label>}
       </View>}
       {fits && (!followUp || choice?.correct) && <Button onPress={() => enter(stage === 'practice' ? 'fresh' : 'finish')}>{stage === 'practice' ? 'Try a fresh sentence' : 'Take it into your day'}</Button>}

@@ -1,4 +1,4 @@
-import { builtSentence, sentenceFits, sentenceWorkshopLessons, workshopLines } from '../src/data/sentenceWorkshop';
+import { allWorkshopLessons, builtSentence, sentenceFits, sentenceWorkshopLessons, workshopLines } from '../src/data/sentenceWorkshop';
 import { englishGoals, validEnglishCourse } from '../src/data/englishCourse';
 import { initialState, reducer, restoreState } from '../src/data/model';
 
@@ -35,7 +35,7 @@ test('the three skills offer distinct modeled, practiced and fresh examples with
 });
 
 test('course chapter links reach authored workshops and optional parent delivery style restores independently', () => {
-  const ids = new Set(sentenceWorkshopLessons.map(lesson => lesson.id));
+  const ids = new Set(allWorkshopLessons.map(lesson => lesson.id));
   for (const chapter of englishGoals.flatMap(goal => goal.chapters)) {
     for (const id of chapter.workshopLessonIds ?? []) expect(ids.has(id)).toBe(true);
   }

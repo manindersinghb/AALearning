@@ -1,0 +1,193 @@
+{
+  "id": "describe-clearly",
+  "title": "Describe it clearly",
+  "objective": "Choose details that identify an object, tell its place and match one thing or more than one.",
+  "model": {
+    "sentence": "Rae puts the blue cup beside the jug.",
+    "narration": {
+      "cue": "details:model",
+      "text": "A green cup and a blue cup sit on a tray. Rae puts the blue cup beside the jug. Blue tells which cup, and beside the jug tells where. Useful details help your listener find the right thing."
+    }
+  },
+  "practice": {
+    "id": "yellow-book",
+    "kind": "expand",
+    "prompt": {
+      "cue": "details:yellow-book:prompt",
+      "text": "Owen takes a yellow book from a basket and puts it on the shelf. A blue book stays in the basket. Build one sentence naming Owen, the color, the object and its new place."
+    },
+    "tiles": [
+      { "id": "shelf", "text": "shelf" },
+      { "id": "the-book", "text": "the" },
+      { "id": "blue", "text": "blue" },
+      { "id": "owen", "text": "Owen" },
+      { "id": "on", "text": "on" },
+      { "id": "period", "text": "." },
+      { "id": "book", "text": "book" },
+      { "id": "puts", "text": "puts" },
+      { "id": "the-shelf", "text": "the" },
+      { "id": "yellow", "text": "yellow" },
+      { "id": "under", "text": "under" }
+    ],
+    "acceptedOrders": [
+      ["owen", "puts", "the-book", "yellow", "book", "on", "the-shelf", "shelf", "period"],
+      ["owen", "puts", "the-shelf", "yellow", "book", "on", "the-book", "shelf", "period"]
+    ],
+    "hint": {
+      "cue": "details:yellow-book:hint",
+      "text": "Begin Owen puts. Add the yellow book to name the object he moves. Finish with on the shelf and a period. Use both copies of the. The blue book stays behind."
+    },
+    "explanation": {
+      "cue": "details:yellow-book:explanation",
+      "text": "Owen puts the yellow book on the shelf. Yellow identifies the book he moves. On the shelf tells its new place. Under the shelf would describe a different place."
+    },
+    "followUp": {
+      "prompt": {
+        "cue": "details:yellow-book:followup-prompt",
+        "text": "Your listener knows which book Owen moves but asks where he puts it. Which group of words answers that place question?"
+      },
+      "choices": [
+        {
+          "id": "place",
+          "text": "on the shelf",
+          "correct": true,
+          "feedback": {
+            "cue": "details:yellow-book:followup-fit",
+            "text": "On the shelf answers where Owen puts the book. The yellow book answers which object he moves. Both details do useful, different jobs."
+          }
+        },
+        {
+          "id": "object",
+          "text": "the yellow book",
+          "correct": false,
+          "feedback": {
+            "cue": "details:yellow-book:followup-retry",
+            "text": "The yellow book identifies the object. Your listener asks for its place. Look for the words that tell where Owen puts that book."
+          }
+        }
+      ]
+    }
+  },
+  "fresh": [
+    {
+      "id": "striped-mugs",
+      "kind": "repair",
+      "prompt": {
+        "cue": "details:striped-mugs:prompt",
+        "text": "Two striped mugs rest on a tray beside some plates. Describe both mugs and their place. Begin with The, include the number and pattern, and choose is or are to match both mugs."
+      },
+      "tiles": [
+        { "id": "are", "text": "are" },
+        { "id": "tray", "text": "tray" },
+        { "id": "striped", "text": "striped" },
+        { "id": "period", "text": "." },
+        { "id": "is", "text": "is" },
+        { "id": "the-start", "text": "The" },
+        { "id": "on", "text": "on" },
+        { "id": "mugs", "text": "mugs" },
+        { "id": "two", "text": "two" },
+        { "id": "the-tray", "text": "the" }
+      ],
+      "acceptedOrders": [
+        ["the-start", "two", "striped", "mugs", "are", "on", "the-tray", "tray", "period"]
+      ],
+      "hint": {
+        "cue": "details:striped-mugs:hint",
+        "text": "Begin The two striped mugs. Two mugs means more than one, so choose are. Add on the tray to tell their place, then finish with a period."
+      },
+      "explanation": {
+        "cue": "details:striped-mugs:explanation",
+        "text": "The two striped mugs are on the tray. Two tells how many, striped describes their pattern, and on the tray tells where. Are matches more than one mug."
+      },
+      "followUp": {
+        "prompt": {
+          "cue": "details:striped-mugs:followup-prompt",
+          "text": "Imagine one mug is taken away. Only one striped mug remains on the tray. Which new sentence matches the one mug that is still there?"
+        },
+        "choices": [
+          {
+            "id": "plural-verb",
+            "text": "The striped mug are on the tray.",
+            "correct": false,
+            "feedback": {
+              "cue": "details:striped-mugs:followup-retry",
+              "text": "There is only one mug now. Are matched the two mugs in your first sentence. Look for the sentence using is for the one remaining mug."
+            }
+          },
+          {
+            "id": "singular-match",
+            "text": "The striped mug is on the tray.",
+            "correct": true,
+            "feedback": {
+              "cue": "details:striped-mugs:followup-fit",
+              "text": "The striped mug is on the tray. One mug uses mug and is. More than one uses mugs and are. Changing the number changes these words together."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "long-scarf",
+      "kind": "expand",
+      "prompt": {
+        "cue": "details:long-scarf:prompt",
+        "text": "The blue scarf is short, and the red scarf is long. A coat hangs next to the red scarf. Use length, color and beside to describe where the red scarf hangs. Begin with The."
+      },
+      "tiles": [
+        { "id": "red", "text": "red" },
+        { "id": "coat", "text": "coat" },
+        { "id": "short", "text": "short" },
+        { "id": "the-start", "text": "The" },
+        { "id": "hang", "text": "hang" },
+        { "id": "beside", "text": "beside" },
+        { "id": "scarf", "text": "scarf" },
+        { "id": "period", "text": "." },
+        { "id": "long", "text": "long" },
+        { "id": "the-coat", "text": "the" },
+        { "id": "hangs", "text": "hangs" },
+        { "id": "under", "text": "under" }
+      ],
+      "acceptedOrders": [
+        ["the-start", "long", "red", "scarf", "hangs", "beside", "the-coat", "coat", "period"]
+      ],
+      "hint": {
+        "cue": "details:long-scarf:hint",
+        "text": "Begin The long red scarf. Length comes before color here. Choose hangs for one scarf. Beside the coat tells its place. Leave short, hang and under out, then add the period."
+      },
+      "explanation": {
+        "cue": "details:long-scarf:explanation",
+        "text": "The long red scarf hangs beside the coat. Long and red describe the scarf. Hangs fits one scarf, and beside names its place next to the coat."
+      },
+      "followUp": {
+        "prompt": {
+          "cue": "details:long-scarf:followup-prompt",
+          "text": "Your listener cannot see the colors but can compare the scarves' lengths. Which sentence still identifies the same scarf using a detail they can use?"
+        },
+        "choices": [
+          {
+            "id": "length-kept",
+            "text": "The long scarf hangs beside the coat.",
+            "correct": true,
+            "feedback": {
+              "cue": "details:long-scarf:followup-fit",
+              "text": "The long scarf still identifies the same scarf. Its length helps this listener even without color. Choose details that help the person you are talking with."
+            }
+          },
+          {
+            "id": "other-scarf",
+            "text": "The short scarf hangs beside the coat.",
+            "correct": false,
+            "feedback": {
+              "cue": "details:long-scarf:followup-retry",
+              "text": "Short describes the other scarf in this scene. Keep the length of the scarf you described. Which sentence keeps that useful detail when the color is left out?"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "conversation": {
+    "cue": "details:conversation",
+    "text": "Choose an object with your grown-up. Describe it without pointing, then ask which details helped them find it. Swap roles. Try one object, then two, and change the matching words together."
+  }
+}

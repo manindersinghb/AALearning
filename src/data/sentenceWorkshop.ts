@@ -1,4 +1,5 @@
 import data from './sentenceWorkshop.json';
+import { sentenceDetails } from './sentenceDetails';
 export type WorkshopLine = { cue: string; text: string };
 export type WorkshopTask = {
   id: string;
@@ -16,7 +17,8 @@ export type WorkshopLesson = {
   practice: WorkshopTask; fresh: WorkshopTask[]; conversation: WorkshopLine;
 };
 export const sentenceWorkshopLessons: WorkshopLesson[] = data.lessons;
-export const workshopById = (id: string) => sentenceWorkshopLessons.find(lesson => lesson.id === id);
+export const allWorkshopLessons: WorkshopLesson[] = [...sentenceWorkshopLessons, sentenceDetails];
+export const workshopById = (id: string) => allWorkshopLessons.find(lesson => lesson.id === id);
 export const sentenceFits = (task: WorkshopTask, order: string[]) => task.acceptedOrders.some(answer => answer.length === order.length && answer.every((id, index) => id === order[index]));
 export const builtSentence = (task: WorkshopTask, order: string[]) => order.map(id => task.tiles.find(tile => tile.id === id)?.text ?? '').join(' ').replace(/\s+([.?!,])/g, '$1');
 export function workshopLines(lesson: WorkshopLesson): WorkshopLine[] {

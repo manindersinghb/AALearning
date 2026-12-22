@@ -1,0 +1,44 @@
+# Describe it clearly
+
+Original adult-supported sentence and grammar application authored December21, 2026, after the published story/reading snapshot `aac6827`. This is one bounded lesson in the parent-selected **Sentences & grammar** route. Root owns course integration, shared screen behavior, narration and actual browser acceptance. Source existence alone is not completion, and this unit has no public release authorization.
+
+## Purpose and provenance
+
+The child uses details to help a listener identify something, tell its place and adapt a sentence when the number of objects changes. This extends the earlier three Sentence Workshop lessons using a model, a guided construction and two revisitable fresh applications. The short tasks are scripted oral-language and grammar practice with optional spoken exchanges with a grown-up. They are not cumulative decoding texts or a test of independent reading, speech, pronunciation, fluency or mastery.
+
+The common grammar checks are informed by [Purdue OWL's subject/verb agreement guidance](https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/proofreading_for_errors.html) and [Cambridge's adjective-order explanation](https://dictionary.cambridge.org/grammar/british-grammar/order-adjectives), reviewed December21. The first supports matching singular/plural subjects and verbs; the second places size before color in the usual unmarked adjective sequence. The references support grammatical choices, not a claim that our app is a school curriculum or an effective tutoring intervention. Available indexed source text was inspected; direct Cambridge page retrieval was unavailable. All names, scenes, wording, tiles, questions and feedback here are original. No upstream exercises, pictures, code or audio are imported.
+
+We model ordinary General American English without judging a child's home accent or treating an allowed tile arrangement as the only possible way to speak. The scarf hint says length precedes color **here**; it does not teach adjective ordering as an exceptionless law. Children can make their own descriptions with a grown-up after the bounded written choices.
+
+## Exact authored contract
+
+Canonical source: [sentenceDetails.json](../src/data/sentenceDetails.json). Typed export: [sentenceDetails.ts](../src/data/sentenceDetails.ts), with `sentenceDetails` and nonmutating `sentenceDetailsLines()`. It imports the `WorkshopLesson` type only, avoiding a runtime cycle with the shared registry. The identity is `describe-clearly`, title **Describe it clearly**. The source contains exactly20 unique ordinary-text `details:` cues: one model, six references per guided/fresh task and one practical conversation ending.
+
+| Part | Context and constructed sentence | Meaning follow-up |
+| --- | --- | --- |
+| Model | A green cup and a blue cup are on a tray. **Rae puts the blue cup beside the jug.** Color identifies the cup; a place phrase locates it. | The narrator names the two jobs of the details. |
+| Guided: `yellow-book` | Owen moves a yellow book out of a basket onto a shelf while a blue book stays in the basket. **Owen puts the yellow book on the shelf.** | Distinguish the place **on the shelf** from the object **the yellow book**. Correct choice first. |
+| Fresh: `striped-mugs` | Two striped mugs are on a tray near plates. **The two striped mugs are on the tray.** Choose plural **are**, not **is**. | One mug is taken away; **The striped mug is on the tray.** matches the remaining single mug. Correct choice second. |
+| Fresh: `long-scarf` | A blue scarf is short; a red scarf is long. A coat is next to the red scarf. **The long red scarf hangs beside the coat.** | A listener cannot see colors but can compare lengths. **The long scarf hangs beside the coat.** retains the intended referent. Correct choice first. |
+
+The fresh scarf prompt paraphrases the situation instead of presenting the whole accepted sentence before construction. Every relevant scene fact is in the printed/narrated prompt, so muted practice needs no unseen picture or unstated background knowledge. The scarf alternative with **short** identifies the other scarf, rather than changing only a grammar form. The mug follow-up changes number while keeping pattern and location. The guided follow-up asks where, so identifying the object alone cannot satisfy it.
+
+Individual word/punctuation tiles have distinct IDs and shuffled positions. The guided target needs two printed copies of **the** (`the-book` and `the-shelf`); both interchangeable ID permutations are accepted, with the same rendered sentence. Neither copy may be used twice. Root supplies position-specific accessible labels for duplicate text. Other distractors are **blue** and **under** in guided practice; **is** for the two mugs; **short**, **hang** and **under** for the long scarf. Each changes a stated detail or matching form. There is no automatic placement of a word by listening or viewing a model.
+
+## Parent choice, interaction and limits
+
+Offer a revisitable parent-selected starting chapter, with **Support first** or **Fresh challenge**, independently for each learner. Existing starts, other goals, extra priorities, grammar progress and ordinary discoveries remain. Do not add an age/prerequisite gate, compulsory diagnostic, schema change, completion event, score, streak, microphone request or recording.
+
+Support first opens the cup model, then guided book construction. Fresh challenge begins with the mug task; examples/hints remain available. A correct construction reveals a different meaning question. The matching follow-up answer gates continuation, and changing a built sentence requires a new check and follow-up. A wrong follow-up is support, as is a hint, wrong construction check or opened example. Reset must not erase support history; rotating to another fresh task must clear its draft and support status. The ending invites the child and grown-up to describe real objects without pointing, ask which details helped, swap roles, then change from one to two objects.
+
+Root acceptance must cover actual saved parent entry/save/cancel/reload, both delivery styles, the guided target and both interchangeable **the** copies, both fresh constructions and all three semantic follow-ups, wrong/reset/edit/relock behavior, honest support observations, explicit fresh rotation, six distinct exact guide routes, playback pause/resume/error/mute parity, keyboard focus, phone layout and separate profiles. Narration uses existing approved voice/delivery settings; snapshot all4,250 prior bank entries and hashes before adding up to120 new cue bindings. Model weights, sidecars, caches and environments stay outside Git and app output. Generate only ordinary whole-text references; isolated phoneme synthesis remains unvalidated.
+
+Human listening/pronunciation, audible screen-reader, actual microphone and native/offline/backup/transfer/recognition acceptance remain open. Physical-device testing is deferred and the speech pilot disabled. Keep production, family tabs/storage, the separate Writing proposal and unrelated drafts unchanged until this unit's independent acceptance and applicable publication authorization.
+
+## Integrated source verification — December21
+
+Full516 tests/58 suites, TypeScript, all56 Python tests in9 catalog suites (including new9 guards/340 bad-data cases), boundary/whitespace and independent content/behavior review passed.20 details cues are frozen; bounded local pipeline session82104 is in progress. Audio/decoded/export and actual isolated browser acceptance remain before readiness or a local feature checkpoint. See the delivery playbook and .cache/details-dec21-phase.json; do not duplicate generation.
+
+## Integrated browser acceptance — December22
+
+**Verified in the private browser and authorized for publication:** Describe it clearly adds an original model, guided description and two fresh applications with place, singular/plural and useful-detail follow-ups. Parents select the chapter and Support first/Fresh challenge independently for each learner. Written choices and bundled examples do not measure speech, independent reading or fluency. Maninder requested "Commit to main and push to live" on December22; this authorizes this exact accepted unit through the existing GitHub-main-to-Vercel pipeline. Production is aac6827 until the new release and hosted evidence are recorded. Full516 tests/58 suites, TypeScript,56 Python tests/9 suites,15 post-bank checks, full decoded bank, independent audio audit, clean release export and actual isolated browser acceptance passed. Six observed model routes matched exact distinct hashes. Private8096 now serves the accepted index/three scripts. Family listening, audible screen-reader and real native gates remain open. Publication status is recorded in the delivery playbook and release receipts.

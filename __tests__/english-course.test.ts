@@ -9,6 +9,7 @@ import teacherThree from '../src/data/teacherLevelThree.json';
 import { readingLessonFor } from '../src/data/readingLessons';
 import { conversationPractice, conversationLines } from '../src/data/conversationPractice';
 import { storyStudio, storyStudioLines } from '../src/data/storyStudio';
+import { workshopById } from '../src/data/sentenceWorkshop';
 
 const selection: EnglishCourseSelection = {
   choices: [
@@ -27,7 +28,8 @@ test('every offered chapter has a specific objective and real bundled practice',
     expect(chapter.title.trim().length).toBeGreaterThan(0);
     expect(chapter.objective.trim().length).toBeGreaterThan(0);
     expect(chapter.example.trim().length).toBeGreaterThan(0);
-    expect(chapter.lessonIds.length > 0 || chapter.teacherLevel !== undefined || chapter.readingLessonId !== undefined || chapter.conversationLessonId !== undefined || chapter.storyLessonId !== undefined).toBe(true);
+    expect(chapter.lessonIds.length > 0 || chapter.teacherLevel !== undefined || chapter.readingLessonId !== undefined || chapter.conversationLessonId !== undefined || chapter.storyLessonId !== undefined || !!chapter.workshopLessonIds?.length).toBe(true);
+    for (const id of chapter.workshopLessonIds ?? []) expect(workshopById(id)?.model.narration.text.trim().length).toBeGreaterThan(0);
     if (chapter.readingLessonId) {
       const definition = readingLessonFor(chapter.readingLessonId);
       expect(definition.lesson.title.trim()).not.toBe('');
@@ -66,6 +68,7 @@ test('a parent can start at a later chapter and keep their chosen goal order', (
   expect(planned.map(chapter => [chapter.goalId, chapter.id])).toEqual([
     ['sentences', 'build-and-repair'],
     ['sentences', 'connect-ideas'],
+    ['sentences', 'describe-clearly'],
     ['sounds', 'word-patterns'],
   ]);
   expect(planned[0]?.lessonIds[0]).toBe('english-sentence-builders');

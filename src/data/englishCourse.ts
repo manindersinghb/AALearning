@@ -165,6 +165,14 @@ export const englishGoals: EnglishGoal[] = [
         teacherLevel: 2,
         workshopLessonIds: ['ask-and-explain'],
       },
+      {
+        id: 'describe-clearly',
+        title: 'Describe it clearly',
+        objective: 'Choose useful details, give an exact place and match words to one or more objects.',
+        example: 'The two striped mugs are on the tray. The long red scarf hangs beside the coat.',
+        lessonIds: [],
+        workshopLessonIds: ['describe-clearly'],
+      },
     ],
   },
   {
