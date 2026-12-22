@@ -1,5 +1,15 @@
 # GitHub and Vercel release
 
+## Describe it clearly publication authorized — December22, 2026
+
+Maninder requested: "Commit to main and push to live." Publish the accepted Describe it clearly checkpoint 75ebc3143dab6509e71b4ee8d4c6ec3e50e59985 through the existing GitHub-main-to-Vercel integration for https://aalearning.vercel.app/ in b2-b-lead-generation-engine/aalearning. Remote main aac682700dcb0a59072dea3c04b441de7c6525eb is its ancestor and the existing connected deployment succeeded. Fast-forward without rewriting history or changing visibility, audience or v1.0.0. Publish only dist/web through the tracked Git build. This authorizes this exact accepted snapshot; broader curriculum and human/native requirements remain open.
+
+Full516 tests/58 suites, TypeScript,56 Python tests in9 catalog suites (including9 new guards/340 invalid cases), post-bankTypeScript/15 audio checks, complete decoded/hash bank, independent new-audio audit, clean export and actual isolated browser acceptance passed. The reviewed export dist/qa-six-voices-details-dec21 has5,061 files/316.9MiB,4,316 MP3+710WAV,zero weights; bank4,370 entries/4,316 unique MP3s/127,507,080 bytes.120 new MP3s/6,344,400 bytes preserve all4,250 prior entries/settings/scripts. Application source is unchanged since acceptance. Record new main source, successful CI/Vercel status and exact hosted app/new-audio checks before claiming the release live.
+
+Exclude concurrent Writing spec/exact playbook tail, unrelated root drafts, caches, model weights, sidecars, credentials and recordings. Preserve family tabs/storage and private preview. No Supabase or Android change. Family listening/pronunciation, audible screen-reader and real microphone/native/offline/backup/transfer/recognition gates remain open; speech pilot stays disabled and device testing deferred. Continue later units privately under the unchanged four-hour job and their applicable publication boundaries.
+
+
+
 ## Confirmed story and cumulative reading release — December19, 2026
 
 **Published and verified:** GitHub main fast-forwarded from d183e65489ad97244cf362abce9de396926e5c23 to [aac682700dcb0a59072dea3c04b441de7c6525eb](https://github.com/manindersinghb/AALearning/commit/aac682700dcb0a59072dea3c04b441de7c6525eb), containing the verified Tell, explain and imagine story lesson and Short e, b and h reading unit plus release authorization. [GitHub verification 50582134808](https://github.com/manindersinghb/AALearning/actions/runs/50582134808) succeeded. [Vercel deployment](https://vercel.com/b2-b-lead-generation-engine/aalearning/AxDHQ9kn3XpoNbNPsjscarBBmytW) completed in the existing project; production is [aalearning.vercel.app](https://aalearning.vercel.app/). This fulfills Maninder's "Commit and push to main" request and supersedes earlier private-only statements for this exact snapshot.
