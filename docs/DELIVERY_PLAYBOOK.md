@@ -4,9 +4,10 @@ Updated 23 December 2026. Owner: Maninder. Start with [state](PROJECT_STATE.md);
 
 ## Current priority and queue
 
-- [x] Short u, f and l is browser verified at application checkpoint `80435b4`; private review ready. Describe it clearly is published at main `99418fa`. Reuse their evidence unless affected by a change.
-- [x] **Compare and choose**, app8472e4b: source/audio/export/browser accepted;6voices checked. [Evidence](SENTENCE_COMPARE_PLAN.md).
-- [ ] Next: cumulative reading/spelling after17 links; review explicit inventory, word applications and controlled text. Preserve earlier chapters and parent starts.
+- [x] Short u/f/l (80435b4) and published Describe it clearly (main99418fa) are closed. Reuse valid evidence.
+- [x] Compare and choose, app8472e4b: accepted privately. [Evidence](SENTENCE_COMPARE_PLAN.md).
+- [x] **Add r, k and v**, appfd61c08: source/audio/export/browser/private preview accepted. [Evidence](READING_CONSONANTS_PLAN.md).
+- [ ] Next: reconcile family observations, then define a bounded practical-conversation application; preserve independent reading starts.
 - [ ] Family review: grade-appropriate content, all six guide voices, younger usage examples, three mastery read-alongs/answer keys and new reference pronunciation. Human listening remains separate from authored, playback-routing and decoded/hash checks.
 - [ ] Accessibility/family flow: audible screen-reader review, touch targets, independent profiles/reports and progression/restart end to end. Existing browser keyboard/phone evidence applies only to its reviewed source; audible acceptance remains open.
 - [ ] Microphone: actual supervised consent/permission denial, cancel, background stop, learner/word ownership, replay/delete and no-upload behavior. Keep practice optional, local and bounded to fifteen seconds; touch remains usable during failure/cleanup.
