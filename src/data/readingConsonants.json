@@ -1,0 +1,117 @@
+{
+  "graphemes": [
+    { "letter": "r", "capital": "R", "referenceCue": "reading5:word:ram" },
+    { "letter": "k", "capital": "K", "referenceCue": "reading5:word:kit" },
+    { "letter": "v", "capital": "V", "referenceCue": "reading5:word:van" }
+  ],
+  "lines": {
+    "reading5:word:ram": "Ram.",
+    "reading5:word:ran": "Ran.",
+    "reading5:word:van": "Van.",
+    "reading5:word:fan": "Fan.",
+    "reading5:word:fin": "Fin.",
+    "reading5:word:fit": "Fit.",
+    "reading5:word:kit": "Kit.",
+    "reading5:word:kid": "Kid.",
+    "reading5:sounds:intro": "Let's add three more letter links. Hear the whole words, then ask your grown-up to model each first sound before you choose.",
+    "reading5:sounds:ram:prompt": "Hear the whole word ram. Which letter shows its first sound? Your grown-up can model that sound.",
+    "reading5:sounds:ram:hint": "Listen at the start of ram. Ask your grown-up to model the first sound without adding a vowel or using a letter name.",
+    "reading5:sounds:ram:correct": "This letter shows the first sound in ram. Start with your grown-up's model, then blend the whole word.",
+    "reading5:sounds:kit:prompt": "Hear the whole word kit. Which letter in the spelling kit shows its first sound? Your grown-up can model that sound.",
+    "reading5:sounds:kit:hint": "Listen at the start of kit. Ask your grown-up to model the quick first sound without adding a vowel. Think of the spelling kit.",
+    "reading5:sounds:kit:correct": "In the spelling kit, this letter shows the first sound. Kit and cat begin with the same sound, with different first letters. Blend with your grown-up.",
+    "reading5:sounds:van:prompt": "Hear the whole word van. Which letter shows its first sound? Your grown-up can model that sound.",
+    "reading5:sounds:van:hint": "Compare the starts of van and fan with your grown-up. The first sound in van uses voice; the first sound in fan has air without voice.",
+    "reading5:sounds:van:correct": "This letter shows the first sound in van. It uses voice as air flows. Blend the whole word with your grown-up.",
+    "reading5:builder:intro": "Let's build a word trail from ram to kid. Hear each whole word, choose its letters, then blend with your grown-up. Each next word changes one letter.",
+    "reading5:builder:ram:hint": "Ram has three sounds. Listen at the start, in the middle, and at the end. Build from left to right with your grown-up.",
+    "reading5:builder:ram:correct": "You built ram. Here a ram is an adult male sheep. Point to the three letters and blend with your grown-up.",
+    "reading5:builder:ran:hint": "Compare ran with ram. Keep the first two letters. Change the last letter for the sound at the end of ran.",
+    "reading5:builder:ran:correct": "You built ran. The last letter changed from ram. Ran is the past of run: it tells about running that happened earlier. Blend both words.",
+    "reading5:builder:van:hint": "Compare van with ran. Keep the last two letters. Change the first letter for the voiced sound at the start of van.",
+    "reading5:builder:van:correct": "You built van. The first letter changed from ran. A van is a road vehicle that can carry people or things. Blend both words.",
+    "reading5:builder:fan:hint": "Compare fan with van. Keep the last two letters. Change the first letter for the sound with air without voice at the start of fan.",
+    "reading5:builder:fan:correct": "You built fan. The first letter changed from van. Here a fan is something that moves air. Blend both words.",
+    "reading5:builder:fin:hint": "Compare fin with fan. Keep the first and last letters. Change the middle letter for the middle sound from sit.",
+    "reading5:builder:fin:correct": "You built fin. The middle letter changed from fan. A fin is a fish part that helps it move through water. Blend both words.",
+    "reading5:builder:fit:hint": "Compare fit with fin. Keep the first two letters. Change the last letter for the quick sound at the end of hat.",
+    "reading5:builder:fit:correct": "You built fit. The last letter changed from fin. Shoes that fit are the right size. Blend both words.",
+    "reading5:builder:kit:hint": "Compare kit with fit. Keep the last two letters. Change the first letter for the sound at the start of kit, using the spelling kit.",
+    "reading5:builder:kit:correct": "You built kit. The first letter changed from fit. A kit is a group of things for an activity, like an art kit. Blend both words.",
+    "reading5:builder:kid:hint": "Compare kid with kit. Keep the first two letters. Change the last letter for the sound at the end of kid.",
+    "reading5:builder:kid:correct": "You built kid. The last letter changed from kit. Here kid means a child. Blend both words.",
+    "reading5:texts:intro": "Try these short lines with a grown-up. First, use other people and objects to explain hid and in it. Read the print, then find the clue for the question. Hear these lines whenever you want a whole-text model.",
+    "reading5:texts:red-van:reference": "Kim had a red van. Rob hid a bag in it. Kim sat.",
+    "reading5:texts:red-van:question": "Where did Rob hide the bag?",
+    "reading5:texts:red-van:hint": "In the second sentence, it means the van from the first sentence. Read in it with your grown-up to find the place.",
+    "reading5:texts:red-van:van": "Rob hid a bag in it. Here it means the van. Point to in it in the second sentence: the bag was hidden in a van.",
+    "reading5:texts:red-van:log": "These lines do not say on a log. Read in it in the second sentence, then look back to the van in the first sentence.",
+    "reading5:texts:kim-cap:reference": "Rob hid a kit in a van. Kim hid a cap in a bag. Rob sat.",
+    "reading5:texts:kim-cap:question": "What did Kim hide?",
+    "reading5:texts:kim-cap:hint": "Find Kim in the second sentence. Read the words after hid with your grown-up to find the object.",
+    "reading5:texts:kim-cap:kit": "Rob hid a kit, but the question asks about Kim. Read the second sentence to find what Kim hid.",
+    "reading5:texts:kim-cap:cap": "Kim hid a cap in a bag. Point to a cap after hid in the second sentence. A cap is a kind of hat."
+  },
+  "sounds": {
+    "id": "reading5-sound-links",
+    "title": "Add r, k and v",
+    "objective": "Link r, k and v to first sounds in whole-word examples with a grown-up's model.",
+    "introCue": "reading5:sounds:intro",
+    "coachText": "Grown-up support: review all twenty links: m, a, s, t, p, i, n, o, c, d, g, e, b, h, u, f, l, r, k and v. Introduce r/R using the first sound of ram, k/K using the first sound of kit, and v/V using the first sound of van. Here r represents /r/, k represents /k/ and v represents /v/ in the General American references. Model the first sound in ram naturally without prescribing one tongue position for r. Model k briefly without an added vowel. Both k in kit and c in cat can represent /k/: hearing the sound alone does not uniquely choose a spelling. Ask about the written spelling kit; c is deliberately excluded from that round's choices. Model v with a gentle flow of air between the upper teeth and lower lip while using voice; compare f, which has air without voice. Do not add uh or say a letter name. These clips say whole words, not isolated phonemes. Letters can have other values in later patterns. Respect home accents and point to written letters without asking a child to change their home accent. This activity checks a letter choice and does not assess speech or accent.",
+    "letters": ["r", "k", "v"],
+    "rounds": [
+      { "id": "first-in-ram", "word": "ram", "referenceCue": "reading5:word:ram", "position": "first", "choices": ["m", "r", "l"], "answer": "r", "promptCue": "reading5:sounds:ram:prompt", "hintCue": "reading5:sounds:ram:hint", "correctCue": "reading5:sounds:ram:correct" },
+      { "id": "first-in-kit", "word": "kit", "referenceCue": "reading5:word:kit", "position": "first", "choices": ["t", "p", "k"], "answer": "k", "promptCue": "reading5:sounds:kit:prompt", "hintCue": "reading5:sounds:kit:hint", "correctCue": "reading5:sounds:kit:correct" },
+      { "id": "first-in-van", "word": "van", "referenceCue": "reading5:word:van", "position": "first", "choices": ["v", "f", "b"], "answer": "v", "promptCue": "reading5:sounds:van:prompt", "hintCue": "reading5:sounds:van:hint", "correctCue": "reading5:sounds:van:correct" }
+    ]
+  },
+  "builder": {
+    "id": "reading5-blend-and-build",
+    "title": "From ram to kid",
+    "objective": "Spell eight heard CVC words with twenty introduced links, changing one letter at a time, then blend with a grown-up.",
+    "introCue": "reading5:builder:intro",
+    "coachText": "Grown-up support: review all twenty links: m, a, s, t, p, i, n, o, c, d, g, e, b, h, u, f, l, r, k and v. Review the first sounds in ram, kit and van without an added uh or a letter name. Both k in kit and c in cat can represent the same sound; these target spellings use k in kit and kid. Do not infer a unique sound-to-spelling rule. Contrast voiced v in van with f in fan, which has air without voice. The chain is ram, ran, van, fan, fin, fit, kit, kid; each step changes one letter. Here ram means an adult male sheep, ran is the past of run, and a van is a road vehicle that can carry people or things. Explain a fan as an object that moves air, a fin as a fish part that helps it move, and fit as being the right size. A kit is a group of things for an activity, such as an art kit. Use a picture of a child-safe art kit; no actual tools are needed. Here kid means a child rather than a young goat. Meanings and example phrases use richer adult-supported language beyond the target spellings. Respect home accents; model the General American whole-word references without prescribing one tongue position for r. Whole-word clips do not isolate sounds. Build from left to right, point and blend with the grown-up. This is spelling/encoding practice, not evidence of unseen decoding. Correct tiles do not measure pronunciation or fluency.",
+    "newLetters": ["r", "k", "v"],
+    "rounds": [
+      { "id": "build-ram", "word": "ram", "referenceCue": "reading5:word:ram", "tiles": ["m", "n", "a", "r"], "hintCue": "reading5:builder:ram:hint", "correctCue": "reading5:builder:ram:correct" },
+      { "id": "build-ran", "word": "ran", "referenceCue": "reading5:word:ran", "tiles": ["a", "n", "m", "r"], "hintCue": "reading5:builder:ran:hint", "correctCue": "reading5:builder:ran:correct" },
+      { "id": "build-van", "word": "van", "referenceCue": "reading5:word:van", "tiles": ["n", "r", "v", "a"], "hintCue": "reading5:builder:van:hint", "correctCue": "reading5:builder:van:correct" },
+      { "id": "build-fan", "word": "fan", "referenceCue": "reading5:word:fan", "tiles": ["a", "v", "n", "f"], "hintCue": "reading5:builder:fan:hint", "correctCue": "reading5:builder:fan:correct" },
+      { "id": "build-fin", "word": "fin", "referenceCue": "reading5:word:fin", "tiles": ["i", "a", "n", "f"], "hintCue": "reading5:builder:fin:hint", "correctCue": "reading5:builder:fin:correct" },
+      { "id": "build-fit", "word": "fit", "referenceCue": "reading5:word:fit", "tiles": ["t", "f", "n", "i"], "hintCue": "reading5:builder:fit:hint", "correctCue": "reading5:builder:fit:correct" },
+      { "id": "build-kit", "word": "kit", "referenceCue": "reading5:word:kit", "tiles": ["t", "f", "k", "i"], "hintCue": "reading5:builder:kit:hint", "correctCue": "reading5:builder:kit:correct" },
+      { "id": "build-kid", "word": "kid", "referenceCue": "reading5:word:kid", "tiles": ["i", "t", "d", "k"], "hintCue": "reading5:builder:kid:hint", "correctCue": "reading5:builder:kid:correct" }
+    ]
+  },
+  "texts": {
+    "id": "reading5-short-text",
+    "title": "Read with r, k and v",
+    "objective": "Try two short print-first scenes and find a stated hiding place or object from the printed clues.",
+    "introCue": "reading5:texts:intro",
+    "coachText": "Grown-up support: review all twenty links: m, a, s, t, p, i, n, o, c, d, g, e, b, h, u, f, l, r, k and v. Introduce the names Kim and Rob aloud, bridge capital K and R to lowercase k and r, and explain that names start with capitals and periods end sentences. Review red as a color, van as a road vehicle, bag as a container, kit as a group of things for an activity, and cap as a kind of hat. Use a picture of a child-safe art kit; no actual tools are needed. Explain had as possessed earlier, hid as the past of hide and sat as the past of sit. In the first scene, it refers to the van, the only possible container introduced before that sentence; the bag is the thing being hidden, not its own hiding place. Link in it back to the first sentence without inventing another place or claiming where the bag still is. In the second scene, track Rob and Kim separately: they hide different objects. In and it are two-sound VC words with introduced links. Functional article a is separately modeled in a whole phrase such as a van: it helps name one thing and often has a reduced vowel in connected speech, not the short-a sound from hat or the letter name. It is not a CVC decoding target. Connected had can reduce; in it can link across word boundaries and the final written t in sat or it can sound different in natural American speech. Point to the separate printed words while modeling naturally. Before reading, demonstrate hid and in it with unrelated people and objects without revealing either answer or connecting these story objects to their places. Coaching and questions use richer supported language outside the controlled child print. Try the print before Hear these lines; adult help, hints and references remain available. These original scenes are not proof of unseen reading or measured performance. A correct choice does not show independent reading, and listening to a reference does not measure decoding, speech or fluency. Respect home accents; model the General American references without prescribing one tongue position for r. Ask the child to point to the stated hiding place or object; do not infer where either hidden object still is.",
+    "passages": [
+      {
+        "id": "red-van",
+        "text": "Kim had a red van. Rob hid a bag in it. Kim sat.",
+        "referenceCue": "reading5:texts:red-van:reference",
+        "questionCue": "reading5:texts:red-van:question",
+        "hintCue": "reading5:texts:red-van:hint",
+        "choices": [
+          { "id": "van", "text": "in a van", "correct": true, "feedbackCue": "reading5:texts:red-van:van" },
+          { "id": "log", "text": "on a log", "correct": false, "feedbackCue": "reading5:texts:red-van:log" }
+        ]
+      },
+      {
+        "id": "kim-cap",
+        "text": "Rob hid a kit in a van. Kim hid a cap in a bag. Rob sat.",
+        "referenceCue": "reading5:texts:kim-cap:reference",
+        "questionCue": "reading5:texts:kim-cap:question",
+        "hintCue": "reading5:texts:kim-cap:hint",
+        "choices": [
+          { "id": "kit", "text": "a kit", "correct": false, "feedbackCue": "reading5:texts:kim-cap:kit" },
+          { "id": "cap", "text": "a cap", "correct": true, "feedbackCue": "reading5:texts:kim-cap:cap" }
+        ]
+      }
+    ]
+  }
+}
