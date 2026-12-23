@@ -197,6 +197,14 @@ export const englishGoals: EnglishGoal[] = [
         lessonIds: [],
         workshopLessonIds: ['describe-clearly'],
       },
+      {
+        id: 'compare-and-choose',
+        title: 'Compare and choose',
+        objective: 'Compare options for a purpose, explain a useful reason and adapt when the goal changes.',
+        example: 'Nia picks the larger bag because it closes. These lighter bags are easier to carry.',
+        lessonIds: [],
+        workshopLessonIds: ['compare-and-choose'],
+      },
     ],
   },
   {

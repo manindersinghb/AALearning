@@ -17,6 +17,7 @@ from story_studio_catalog import story_studio_catalog
 from reading_next_catalog import reading_next_catalog
 from sentence_details_catalog import sentence_details_catalog
 from reading_short_u_catalog import reading_short_u_catalog
+from sentence_compare_catalog import sentence_compare_catalog
 
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "assets/audio/guide-bank"
@@ -303,6 +304,8 @@ def catalogs():
     for cue, line in sentence_details_catalog(read_json(ROOT / "src/data/sentenceDetails.json")).items():
         add(common, cue, line)
     for cue, line in reading_short_u_catalog(read_json(ROOT / "src/data/readingShortU.json")).items():
+        add(common, cue, line)
+    for cue, line in sentence_compare_catalog(read_json(ROOT / "src/data/sentenceCompare.json")).items():
         add(common, cue, line)
     full = {}
     for guide in GUIDES:

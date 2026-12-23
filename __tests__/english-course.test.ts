@@ -69,6 +69,7 @@ test('a parent can start at a later chapter and keep their chosen goal order', (
     ['sentences', 'build-and-repair'],
     ['sentences', 'connect-ideas'],
     ['sentences', 'describe-clearly'],
+    ['sentences', 'compare-and-choose'],
     ['sounds', 'word-patterns'],
   ]);
   expect(planned[0]?.lessonIds[0]).toBe('english-sentence-builders');

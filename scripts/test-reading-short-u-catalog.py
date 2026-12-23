@@ -312,7 +312,7 @@ class ReadingShortUCatalog(unittest.TestCase):
         for guide in voices:
             self.assertEqual(expected, {cue: line for cue, line in catalogs[guide].items() if cue.startswith("reading4:")})
         self.assertEqual(276, sum(sum(cue.startswith("reading4:") for cue in catalog) for catalog in catalogs.values()))
-        self.assertEqual(4370, sum(sum(not cue.startswith("reading4:") for cue in catalog) for catalog in catalogs.values()))
+        self.assertEqual(4490, sum(sum(not cue.startswith("reading4:") for cue in catalog) for catalog in catalogs.values()))
 
 
 if __name__ == "__main__":

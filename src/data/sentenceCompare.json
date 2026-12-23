@@ -1,0 +1,192 @@
+{
+  "id": "compare-and-choose",
+  "title": "Compare and choose",
+  "objective": "Compare two choices, give a reason that fits the goal, and match words for one bag or more than one.",
+  "model": {
+    "sentence": "Leo picks the longer ribbon because it reaches around the box.",
+    "narration": {
+      "cue": "compare:model",
+      "text": "The red ribbon reaches around the box. The blue ribbon stops halfway. The red ribbon is longer. Leo picks the longer ribbon because it reaches around the box. Longer compares lengths, and because gives his reason."
+    }
+  },
+  "practice": {
+    "id": "larger-bag",
+    "kind": "expand",
+    "prompt": {
+      "cue": "compare:larger-bag:prompt",
+      "text": "Nia is packing a book. The small bag cannot close with the book inside, but the large bag can. Build a sentence saying which bag Nia picks and why. Begin Nia picks."
+    },
+    "tiles": [
+      { "id": "because", "text": "because" },
+      { "id": "bag", "text": "bag" },
+      { "id": "smaller", "text": "smaller" },
+      { "id": "nia", "text": "Nia" },
+      { "id": "period", "text": "." },
+      { "id": "closes", "text": "closes" },
+      { "id": "the", "text": "the" },
+      { "id": "close", "text": "close" },
+      { "id": "larger", "text": "larger" },
+      { "id": "it", "text": "it" },
+      { "id": "picks", "text": "picks" }
+    ],
+    "acceptedOrders": [
+      ["nia", "picks", "the", "larger", "bag", "because", "it", "closes", "period"]
+    ],
+    "hint": {
+      "cue": "compare:larger-bag:hint",
+      "text": "Begin Nia picks the larger bag. Add because it closes to give her reason. Closes matches one bag. Leave smaller and close out, and finish with a period."
+    },
+    "explanation": {
+      "cue": "compare:larger-bag:explanation",
+      "text": "Nia picks the larger bag because it closes. Larger compares the two bags. It refers to the larger bag. Because joins her choice to the stated reason: this bag can close with the book inside."
+    },
+    "followUp": {
+      "prompt": {
+        "cue": "compare:larger-bag:followup-prompt",
+        "text": "Why does Nia pick the larger bag for this book? Which reason does the scene give?"
+      },
+      "choices": [
+        {
+          "id": "stated-reason",
+          "text": "It closes with the book inside.",
+          "correct": true,
+          "feedback": {
+            "cue": "compare:larger-bag:followup-fit",
+            "text": "It closes with the book inside. That is the reason the scene gives. We know the larger bag can close; nothing here tells us whether it keeps a book dry."
+          }
+        },
+        {
+          "id": "unsupported-reason",
+          "text": "It keeps the book dry.",
+          "correct": false,
+          "feedback": {
+            "cue": "compare:larger-bag:followup-retry",
+            "text": "The scene does not say whether the bag keeps a book dry. Look for the answer using the stated reason about closing with the book inside."
+          }
+        }
+      ]
+    }
+  },
+  "fresh": [
+    {
+      "id": "shorter-box",
+      "kind": "expand",
+      "prompt": {
+        "cue": "compare:shorter-box:prompt",
+        "text": "Ava needs a box under the shelf. The taller box cannot fit there, but the shorter box can. She puts the box that fits there. Build a sentence naming Ava, her choice and its place."
+      },
+      "tiles": [
+        { "id": "shelf", "text": "shelf" },
+        { "id": "the-box", "text": "the" },
+        { "id": "taller", "text": "taller" },
+        { "id": "puts", "text": "puts" },
+        { "id": "period", "text": "." },
+        { "id": "under", "text": "under" },
+        { "id": "ava", "text": "Ava" },
+        { "id": "the-shelf", "text": "the" },
+        { "id": "box", "text": "box" },
+        { "id": "over", "text": "over" },
+        { "id": "shorter", "text": "shorter" }
+      ],
+      "acceptedOrders": [
+        ["ava", "puts", "the-box", "shorter", "box", "under", "the-shelf", "shelf", "period"],
+        ["ava", "puts", "the-shelf", "shorter", "box", "under", "the-box", "shelf", "period"]
+      ],
+      "hint": {
+        "cue": "compare:shorter-box:hint",
+        "text": "Begin Ava puts the shorter box. Add under the shelf to name the place, then a period. Use both the tiles. Leave taller and over out for this goal."
+      },
+      "explanation": {
+        "cue": "compare:shorter-box:explanation",
+        "text": "Ava puts the shorter box under the shelf. Shorter compares the boxes' heights. Under names the place Ava needs. The taller box cannot fit there, so shorter matches this goal."
+      },
+      "followUp": {
+        "prompt": {
+          "cue": "compare:shorter-box:followup-prompt",
+          "text": "Now Ava needs more space inside a box. The taller box holds more than the shorter box. Which choice fits this new goal?"
+        },
+        "choices": [
+          {
+            "id": "old-answer",
+            "text": "The shorter box, because it was the answer before.",
+            "correct": false,
+            "feedback": {
+              "cue": "compare:shorter-box:followup-retry",
+              "text": "The shorter box fit under the shelf for the first goal. Now you need more space inside. Look at which box the new scene says holds more."
+            }
+          },
+          {
+            "id": "new-goal",
+            "text": "The taller box, because it holds more.",
+            "correct": true,
+            "feedback": {
+              "cue": "compare:shorter-box:followup-fit",
+              "text": "The taller box holds more, so it fits the new goal. The shorter box fit the space under the shelf. A different goal can change which detail helps you choose."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "lighter-bags",
+      "kind": "repair",
+      "prompt": {
+        "cue": "compare:lighter-bags:prompt",
+        "text": "Two blue bags and two gray bags hold the same supplies. The blue pair feels lighter than the gray pair to Jo. Jo finds the blue pair easier to carry. Describe the blue bags, beginning These."
+      },
+      "tiles": [
+        { "id": "carry", "text": "carry" },
+        { "id": "heavier", "text": "heavier" },
+        { "id": "these", "text": "These" },
+        { "id": "are", "text": "are" },
+        { "id": "period", "text": "." },
+        { "id": "bags", "text": "bags" },
+        { "id": "to", "text": "to" },
+        { "id": "is", "text": "is" },
+        { "id": "lighter", "text": "lighter" },
+        { "id": "easier", "text": "easier" }
+      ],
+      "acceptedOrders": [
+        ["these", "lighter", "bags", "are", "easier", "to", "carry", "period"]
+      ],
+      "hint": {
+        "cue": "compare:lighter-bags:hint",
+        "text": "Begin These lighter bags. These and bags name more than one, so choose are. Finish easier to carry and a period. Heavier does not match how the blue pair feels to Jo."
+      },
+      "explanation": {
+        "cue": "compare:lighter-bags:explanation",
+        "text": "These lighter bags are easier to carry. Lighter compares how the two pairs feel to Jo with the same supplies. Are matches these bags, which means more than one."
+      },
+      "followUp": {
+        "prompt": {
+          "cue": "compare:lighter-bags:followup-prompt",
+          "text": "Now Jo compares one blue bag with one gray bag. Jo finds the blue bag lighter and easier to carry. Which sentence matches that one blue bag?"
+        },
+        "choices": [
+          {
+            "id": "singular-match",
+            "text": "This lighter bag is easier to carry.",
+            "correct": true,
+            "feedback": {
+              "cue": "compare:lighter-bags:followup-fit",
+              "text": "This lighter bag is easier to carry. For one bag, use this, bag and is together. These, bags and are matched the pair in your first sentence."
+            }
+          },
+          {
+            "id": "plural-verb",
+            "text": "This lighter bag are easier to carry.",
+            "correct": false,
+            "feedback": {
+              "cue": "compare:lighter-bags:followup-retry",
+              "text": "This bag means one, but are matched more than one in your first sentence. Look for the sentence that uses is with this one bag."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "conversation": {
+    "cue": "compare:conversation",
+    "text": "With your grown-up, compare two empty boxes without lifting them. Choose one for a pretend task and say why. Change the goal, then take turns explaining a new choice."
+  }
+}
