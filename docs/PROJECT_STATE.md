@@ -1,33 +1,30 @@
 # AA Learning: current handoff
 
-Updated 22 December 2026. Read this and [the compact playbook](DELIVERY_PLAYBOOK.md) at startup. Read historical records only for the decision or evidence needed by the task.
+Updated 23 December 2026. Start here and in [the compact playbook](DELIVERY_PLAYBOOK.md); read history only for needed decisions/evidence.
 
 ## Checkout and accepted application
 
-- Workspace boundary: `D:\Maninder\ManiWealthEngine\GPT\Projects\AALearning\AALearningApp`.
-- Active checkout: `.cache/v2-preview` inside that workspace; branch `aa-learning-v2-preview`. Preserve unrelated root drafts.
-- Latest verified application: `80435b420fc8cd09ed325091cf03281091d62119`, **Short u, f and l**. Later guidance-only commits do not change that application evidence.
-- Private review: <http://127.0.0.1:8096/>. Parent area -> English course -> Sounds & word patterns: **Short u, f and l**, **From sun to log**, **Read with short u**.
-- Production/main: `99418faea46cf3042691a52ea8e463ff5ed0ac35`, **Describe it clearly**, <https://aalearning.vercel.app/>. The short-u unit remains private for review; readiness alone does not trigger publication.
+- Workspace boundary: D:\Maninder\ManiWealthEngine\GPT\Projects\AALearning\AALearningApp. Active checkout: .cache/v2-preview within that workspace; branch aa-learning-v2-preview. Preserve unrelated root drafts.
+- Latest verified application: **Compare and choose**, 8472e4be79330d530b2f1995bffab304bd4a9691. Later guidance-only commits retain this application evidence. Prior short-u checkpoint80435b4 remains included.
+- Private review: <http://127.0.0.1:8096/>. Parent area -> English course -> Sentences & grammar -> **Compare and choose**; Support first/Fresh challenge are independently revisitable. Finish any active lesson before refreshing.
+- Production/main:99418faea46cf3042691a52ea8e463ff5ed0ac35, Describe it clearly, <https://aalearning.vercel.app/>. Short-u/comparison remain private for review; readiness does not trigger a new public release.
 
 ## Resume point
 
-The short-u iteration is closed and its readiness was reported. Next bounded curriculum work is an applied sentence/conversation unit, incorporating family feedback, with a reviewed model, supported practice and fresh meaningful applications. Continue cumulative reading afterward; seventeen letter links are introduced. Parents choose revisitable starts independently of age or a compulsory diagnostic. The whole curriculum/playbook is unfinished.
+Comparison source/audio/export/actual isolated browser acceptance and private promotion are closed. Readiness is reported at this run's completion. **Next bounded unit: cumulative reading/spelling extension** after seventeen introduced links. Define explicit sound/letter inventory, original word applications and controlled text before implementation. Keep practical sentence/conversation work and parent-selected starts revisitable; no age-only placement or compulsory diagnostic. Whole playbook remains unfinished.
 
-This turn changes guidance and the existing job prompt only (steps 1-3). Agent ownership, models, test policy, application source and hosting are unchanged. Context-cleanup verification is recorded in the archive manifest; no app rebuild is needed for this guidance-only change.
+Do not restart completed generation/export14804 or repeat unchanged checks. .cache/compare-phase.json and compare-running.json record completion; older one-off helpers can assert historical HEADs. Reconcile live owned processes before new work. Keep family8096 tab/storage untouched; use an isolated localhost origin and synthetic profiles for QA.
 
-## Reuse the existing evidence
+## Accepted evidence
 
-Application acceptance: 552 tests/60 suites, TypeScript, 65 Python tests/10 catalog suites, 15 post-bank audio checks, full decoded/hash bank, independent audit, runner export and isolated browser acceptance. Six actual guide routes, parent save/cancel/reload, phone/keyboard/mute/profile preservation passed. These are not human listening or native-device results.
+597 tests/62 suites, TypeScript,76 Python tests/11 catalog suites (new11 guards/379 invalid cases), post-bankTS/15 audio checks, complete decoded/hash bank, independent audit and runner export passed. Actual browser: both parent styles/save/cancel/reload/ages;3tasks/followups, both equivalent the orders, wrong/reset/edit/support honesty, full muted endings,390px/48px controls/keyboard/profile and old reading/story compatibility. Six actual model routes matched distinct intended MP3 hash/bytes/MIME; range206. No console warnings/errors.
 
-Bank: 4,646 cue bindings, 4,592 unique MP3s, 135,816,000 bytes; all 4,370 earlier records/settings preserved. Export: `dist/qa-six-voices-reading4-dec22`. Private index SHA256: `b247254faf79f5571a92c4c02978c02590dbd7bc369e81c5d46552c39d8f33c9`.
+Bank4,766 bindings/4,712 MP3s/142,245,000bytes;120 new clips/6,429,000bytes preserved all4,646 earlier records/settings/scripts. Export dist/qa-six-voices-compare-dec22:5,457 files/331.07MiB,4,712MP3+710WAV,zero weights. Private preview received123 additive files/index last; index/three scripts match candidate. IndexSHA256:9f9c3fd293d7ec102fb401ea0779ac9236073c43ddba6358a714ca775822314f.
 
-Local receipts: `.cache/reading4-phase.json`, `reading4-final-checkpoint.json`, `reading4-dec22-browser.json`, `reading4-independent-audio.json` and `reading4-dec22-served-checks.json`. Generation/export finished; reconcile live processes before starting anything. Old one-off helpers can assert historical HEADs and must not be rerun as current jobs. Use isolated synthetic QA; leave the family preview tab/storage alone.
+Details: [comparison evidence](SENTENCE_COMPARE_PLAN.md); local .cache/compare-independent-audio.json, compare-dec22-browser.json, compare-dec22-browser-audio.json, compare-dec22-preview.json and compare-dec22-served-checks.json. Human listening/pronunciation, audible screen-reader and real microphone/native/APK/offline/backup/transfer/recognition gates remain open; browser/mocks/compile do not establish them.
 
-## Authority and open gates
+## Authority and preserved work
 
-Existing heartbeat **Finish AA Learning playbook** (`00e4a4b5-97eb-4477-a50b-900c9160b2a7`) stays active every four hours in the same thread. Standing development/testing/verified-release authorizations and unit-specific holds are detailed in the playbook and preserved history. Keep the speech pilot disabled, physical-device testing deferred, and live Supabase unchanged.
+Heartbeat Finish AA Learning playbook (00e4a4b5-97eb-4477-a50b-900c9160b2a7) remains active every four hours in the same thread. Preserve standing development/testing/verified-release authority and latest unit-specific holds in the playbook/history. Speech pilot disabled; device testing deferred; no live Supabase changes. No new main push/deployment here.
 
-Family listening, audible screen-reader, actual microphone, full Android APK/offline/backup/transfer/recognition acceptance remain open. Writing/legacy Level 1 proposals do not authorize implementation. Preserve `docs/CURRICULUM_AND_WRITING_SPEC.md` and its exact unstaged playbook tail.
-
-Requirements: [project](PROJECT_REQUIREMENTS.md), [implementation](IMPLEMENTATION_PLAN.md), [curriculum direction](ENGLISH_CURRICULUM_REDESIGN.md). History and preservation checks: [archive index](archive/CONTEXT_HISTORY.md).
+Writing/legacy Level1 remains planning only. Preserve untracked docs/CURRICULUM_AND_WRITING_SPEC.md and exact unstaged playbook tail. Requirements: [project](PROJECT_REQUIREMENTS.md), [implementation](IMPLEMENTATION_PLAN.md), [curriculum](ENGLISH_CURRICULUM_REDESIGN.md). [History/preservation](archive/CONTEXT_HISTORY.md) remains intact.

@@ -1,11 +1,12 @@
 # AA Learning delivery playbook
 
-Updated 22 December 2026. Owner: Maninder. Start with [state](PROJECT_STATE.md); use [history](archive/CONTEXT_HISTORY.md) only for needed evidence. Archived statuses/PIDs are historical. Latest user instructions win.
+Updated 23 December 2026. Owner: Maninder. Start with [state](PROJECT_STATE.md); use [history](archive/CONTEXT_HISTORY.md) only for needed evidence. Archived statuses/PIDs are historical. Latest user instructions win.
 
 ## Current priority and queue
 
 - [x] Short u, f and l is browser verified at application checkpoint `80435b4`; private review ready. Describe it clearly is published at main `99418fa`. Reuse their evidence unless affected by a change.
-- [ ] Next: one bounded applied sentence/conversation unit, incorporating family feedback. Review an original model, supported turns and fresh meaning-based applications before implementation; continue cumulative reading/spelling alongside it. Preserve previous chapters and per-child parent-selected starts. This is not completion of the curriculum redesign.
+- [x] **Compare and choose**, app8472e4b: source/audio/export/browser accepted;6voices checked. [Evidence](SENTENCE_COMPARE_PLAN.md).
+- [ ] Next: cumulative reading/spelling after17 links; review explicit inventory, word applications and controlled text. Preserve earlier chapters and parent starts.
 - [ ] Family review: grade-appropriate content, all six guide voices, younger usage examples, three mastery read-alongs/answer keys and new reference pronunciation. Human listening remains separate from authored, playback-routing and decoded/hash checks.
 - [ ] Accessibility/family flow: audible screen-reader review, touch targets, independent profiles/reports and progression/restart end to end. Existing browser keyboard/phone evidence applies only to its reviewed source; audible acceptance remains open.
 - [ ] Microphone: actual supervised consent/permission denial, cancel, background stop, learner/word ownership, replay/delete and no-upload behavior. Keep practice optional, local and bounded to fifteen seconds; touch remains usable during failure/cleanup.
@@ -35,7 +36,7 @@ Local bank: Pip `am_michael`, Sunny `am_puck`, Chase `am_onyx`, Doraemon `am_fen
 
 ## Authorizations and release boundaries
 
-Keep the active four-hour heartbeat and same target. Maninder approved recurring development/testing, commits, GitHub-main pushes and verified Vercel releases on 11 December; the four-hour change preserved other fields. Standing authority applies subject to latest unit-specific acceptance/review/publication holds. Short-u stays private; this cleanup does not trigger release. Exact decisions/job text remain archived.
+Keep the active four-hour heartbeat and same target. Maninder approved recurring development/testing, commits, GitHub-main pushes and verified Vercel releases on 11 December; the four-hour change preserved other fields. Standing authority applies subject to latest unit-specific acceptance/review/publication holds. Short-u/comparison stay private pending applicable review; no new public release triggered. Exact decisions/job text remain archived.
 
 Release: `https://github.com/manindersinghb/AALearning.git` -> existing Vercel `b2-b-lead-generation-engine/aalearning`, <https://aalearning.vercel.app/>. Preserve history/visibility/audience/annotated `v1.0.0`; no force-push/tag move. Authorized releases publish verified `dist/web` via the existing main integration; record source/CI/Vercel and exact hosted app/audio checks. No new Site/access/settings. See [deployment](DEPLOYMENT.md).
 
