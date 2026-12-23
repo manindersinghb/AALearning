@@ -1,0 +1,2 @@
+# Preserve verbatim history snapshots across platform newline settings.
+docs/archive/*_BEFORE_2026-12-22.md -text

@@ -1,0 +1,219 @@
+{
+  "purpose": "Steps1-3 only: compact handoff/playbook and existing job prompt; all source requirements/history/authorizations preserved.",
+  "date": "2026-12-22",
+  "featureCheckpoint": "80435b420fc8cd09ed325091cf03281091d62119",
+  "archives": {
+    "privateCommitted": {
+      "path": "docs/archive/DELIVERY_PLAYBOOK_V2_BEFORE_2026-12-22.md",
+      "bytes": 138648,
+      "sha256": "d5e85a89750c56aeb3a985c605036e2e13e31b9071a22df9b3030147c67ddd5d"
+    },
+    "automationPrompt": {
+      "path": "docs/archive/AUTOMATION_PROMPT_BEFORE_2026-12-22.md",
+      "bytes": 14186,
+      "sha256": "f1d533ff1bc1980af52a7a9ad8c4923c682c5d12d41caa47cecc49896335d17b"
+    },
+    "rootWorking": {
+      "path": "docs/archive/DELIVERY_PLAYBOOK_ROOT_BEFORE_2026-12-22.md",
+      "bytes": 94885,
+      "sha256": "6df256244c31ce3e5d3bbac0ce9ca803eabdb4a138bed9d19fcb72cc7674c472"
+    },
+    "rootWorkingTracked": {
+      "path": "docs/archive/DELIVERY_PLAYBOOK_ROOT_BEFORE_2026-12-22.md",
+      "bytes": 94885,
+      "sha256": "6df256244c31ce3e5d3bbac0ce9ca803eabdb4a138bed9d19fcb72cc7674c472"
+    }
+  },
+  "workingSnapshots": {
+    "privateWorking": {
+      "path": ".cache/context-compaction-2026-12-22/private-working-playbook.md",
+      "bytes": 139304,
+      "sha256": "cfda6794109a68c56e34911a2407af69cbdae6ebf83d8ed7da897daf669ac7a6"
+    },
+    "privateCommitted": {
+      "path": ".cache/context-compaction-2026-12-22/private-committed-playbook.md",
+      "bytes": 138648,
+      "sha256": "d5e85a89750c56aeb3a985c605036e2e13e31b9071a22df9b3030147c67ddd5d"
+    },
+    "rootWorking": {
+      "path": ".cache/context-compaction-2026-12-22/root-working-playbook.md",
+      "bytes": 94885,
+      "sha256": "6df256244c31ce3e5d3bbac0ce9ca803eabdb4a138bed9d19fcb72cc7674c472"
+    },
+    "automationConfig": {
+      "path": ".cache/context-compaction-2026-12-22/automation-before.toml",
+      "bytes": 14596,
+      "sha256": "094aaf98e73d55565332460a5cd89438e7a278a649e9289133a7086b4cb28efa"
+    },
+    "writingTail": {
+      "path": ".cache/context-compaction-2026-12-22/writing-tail.md",
+      "bytes": 379,
+      "sha256": "9b19cc628a66afeccb6bbc81ed6e70e08cbabd010f67993b7ce69eef71aff53a"
+    }
+  },
+  "unchangedRequirementDocuments": {
+    "AGENTS.md": "982835186ba124699581fa41b1323c4bdd00f1d1fc365272c57f54b12db64ef7",
+    "docs/PROJECT_REQUIREMENTS.md": "421db566b7d96d926f53b42af96b20ed29aa2a62b0af5b3ea50f68bb91e534ee",
+    "docs/IMPLEMENTATION_PLAN.md": "1d56fbbbc89604f7be5d29f699c74b5b2910152eea5d6576d20cd339cf4bf064",
+    "docs/VERIFICATION.md": "a0720950076aa1f9e4a338b40ad2ea4c54075a39a2a0f1c6f517398dfce376c8",
+    "docs/FEATURE_ROADMAP.md": "1ba2e1bf9db9a29f1d5572289ee50c4a586a846145d38c61d3dd9d1cfe6291df",
+    "docs/DEPLOYMENT.md": "6111f712b66a8c29fff30c729cf358dba9ded67d2a2f0f4abe396d3a46ddea89",
+    "docs/ANDROID_TEST_CHECKLIST.md": "0465a6d77bd9a0f33ad6dae2ad24ffa5c208285cb39dea4e27dc9f58eafc4720",
+    "docs/ANDROID_COMPILE_EVIDENCE.md": "3a2d52890e0c48e3e11a08827a94e162c9bb7ed5a4641af243ecd688ffc53efd"
+  },
+  "writingSpecSHA256": "90549894c0fd5fe2f6886ef03da402552dccc8caa14adb9f74212c6947b387b1",
+  "writingTailPreserved": true,
+  "oldOpenItems": [
+    {
+      "line": 171,
+      "text": "- [ ] **Next acceptance:** Obtain actual family listening observations for the current six voices, younger usage references and mastery/story lines, plus audible screen-reader review. Browser interaction and authored audits are already recorded; do not repeat them as substitutes for those observations. Physical-device, actual microphone, installed APK/offline/backup/transfer and recognition gates remain deferred/open. The speech pilot stays disabled.",
+      "activeAnchor": "Family review",
+      "disposition": "Open: family listening and audible accessibility."
+    },
+    {
+      "line": 204,
+      "text": "- [ ] **Authored content reviewed; family listening pending:** Three levels progress from word jobs and pronouns to connections, inference and clearer language. The 11 December review covered all three teacher scripts, fifteen answer keys, linked practice, pronoun/reason explanations and word pointers. Level 1's shell prompt was grounded in its stated passage; the earlier Level 3 clarification remains. Explanations appear only after scoring. Family listening to the read-alongs and their new lines remains open.",
+      "activeAnchor": "Family review",
+      "disposition": "Authored mastery review complete; family listening open."
+    },
+    {
+      "line": 216,
+      "text": "- [ ] **Pending:** Prototype parent-approved push-to-talk with a small set of expected answers; use adult or synthetic audio first. No always-on mic, cloud speech, accent scoring, or speech gate for level progression.",
+      "activeAnchor": "Spoken interaction",
+      "disposition": "Open prototype, consented adult/synthetic audio first."
+    },
+    {
+      "line": 217,
+      "text": "- [ ] **Pending:** Confirm offline recognition on the target Android device, then show a helpful response when the app heard a supported answer. Always give a touch fallback for denial, uncertainty or failure. Store neither test recordings nor transcripts by default.",
+      "activeAnchor": "Spoken interaction",
+      "disposition": "Open actual dedicated on-device/offline recognition."
+    },
+    {
+      "line": 218,
+      "text": "- [ ] **Pending:** Verify microphone lifecycle and parent controls: denial, cancel, background stop, local permissions, existing replay/delete flow, and no upload.",
+      "activeAnchor": "Microphone",
+      "disposition": "Open supervised real microphone lifecycle/parent controls."
+    },
+    {
+      "line": 220,
+      "text": "- [ ] **Pending:** If speech recognition is unavailable, offer the already agreed beginner flow: hear the example, optionally record a short local reply with parent consent, and replay both clips. Taps remain usable without microphone access. On Android use the dedicated on-device recognizer only after checking device and English-language support. Do not rely on the generic offline flag; validate an expected phrase in airplane mode before declaring recognition ready. [Android recognizer](https://developer.android.com/reference/android/speech/SpeechRecognizer) · [Offline preference](https://developer.android.com/reference/android/speech/RecognizerIntent#EXTRA_PREFER_OFFLINE)",
+      "activeAnchor": "Spoken interaction",
+      "disposition": "Retain beginner touch/example/local-record/replay fallback."
+    },
+    {
+      "line": 224,
+      "text": "- [ ] **Pending:** Verify that learner profiles, the local progress database and retained recordings are excluded from both Android cloud backup and supported device-to-device transfer; airplane-mode testing is not a backup or transfer test. Use synthetic QA data. [Android backup and transfer rules](https://developer.android.com/identity/data/autobackup)",
+      "activeAnchor": "Native release",
+      "disposition": "Open installed cloud-backup and device-transfer exclusions."
+    },
+    {
+      "line": 225,
+      "text": "- [ ] **Pending:** Verify grade-appropriate content, narration across all six guides, independent profiles and parent reports, accessible touch targets and screen-reader flow, and progression/end-to-end restart in the browser.",
+      "activeAnchor": "Accessibility/family flow",
+      "disposition": "Retain content, narration, profiles/reports, touch/SR and restart acceptance."
+    },
+    {
+      "line": 226,
+      "text": "- [ ] **Pending:** Verify installed Android on a real family device, including cold launch in airplane mode. Begin the installable family-device build after Maninder confirms the local experience. Browser and native exports are not proof. Do not publish to an app store. Ask for one supervised device test when ready.",
+      "activeAnchor": "Native release",
+      "disposition": "Deferred real-device full APK/cold offline acceptance; no app store."
+    },
+    {
+      "line": 328,
+      "text": "- [ ] **Next:** parent-controlled placement revisit, then a reachable missing-age placement flow. Keep V2 private and await Maninder's preview review before seeking merge permission. Family listening, audible screen-reader, actual microphone and Android acceptance remain open and separate; no completed claim for the whole playbook.",
+      "activeAnchor": "Retain placement",
+      "disposition": "Parent starts verified; reconcile distinct placement/missing-age evidence before closure."
+    },
+    {
+      "line": 366,
+      "text": "- [ ] **Next:** expand the systematic reading strand (sound/letter links, blend/build controlled words, then connected text), with parent-selectable entry and separate reading versus oral-expression evidence. The three workshop lessons are a pilot, not completion of the curriculum redesign. Family listening, audible screen-reader and physical Android/microphone/APK/offline/backup/transfer/recognition gates remain open; Android testing is deferred and speech pilot stays disabled. Keep V2 private. Private TTS models, complete metadata and generation environment are now prepared; snapshot the current2,552-entry baseline for new work rather than rerunning the original2,300-entry preparation helper.",
+      "activeAnchor": "Next: one bounded",
+      "disposition": "Reading and oral expression strands remain open; retain existing workshops."
+    },
+    {
+      "line": 375,
+      "text": "- [ ] **Next curriculum unit:** extend reviewed sound/spelling progression beyond these seven letters, add fresh print-first word applications and more varied controlled text; continue richer conversation/story work alongside reading. This first reading unit plus the three Sentence Workshop lessons are pilots, not the complete redesigned curriculum. Parent entry remains revisitable. Family listening to the new references, audible screen-reader and actual Android/microphone/APK/offline/backup/transfer/recognition acceptance remain open; Android tests remain deferred and speech pilot disabled. Preserve V2 publication hold and the completed2,846-clip bank; snapshot this baseline before the next additions.",
+      "activeAnchor": "Next: one bounded",
+      "disposition": "Reading progressed to seventeen links; broader original applications remain open."
+    },
+    {
+      "line": 391,
+      "text": "- [ ] **Next:** fresh print-first word applications, more varied controlled text and richer conversation/story units. This extension is not the full curriculum redesign. Keep parent choices revisitable, preserve the3,146-record baseline and V2 publication hold. Family listening to new references, audible screen-reader and actual native/microphone/APK/offline/backup/transfer/recognition acceptance remain open; physical-device testing is deferred and Android speech pilot disabled.",
+      "activeAnchor": "Next: one bounded",
+      "disposition": "Print-first units progressed; broader controlled text and oral-expression strands remain open."
+    },
+    {
+      "line": 401,
+      "text": "- [ ] **Next:** more varied controlled text and richer conversation/story units. Read and match does not complete the curriculum redesign. Family listening to new references, audible screen-reader and actual microphone/native/APK/offline/backup/transfer/recognition acceptance remain open; physical Android testing remains deferred and speech pilot disabled. Preserve current3,398 records/3,350 unique clips before future additions and keep V2 private. Concurrent curriculum/Writing spec is planning only and preserved unstaged.",
+      "activeAnchor": "Next: one bounded",
+      "disposition": "Varied scenes progressed; broader curriculum and real-evidence gates remain open."
+    },
+    {
+      "line": 411,
+      "text": "- [ ] **Next:** richer conversation/story units with purposeful turns, original sentence creation, details and reasons; keep reading evidence distinct from oral expression and parent entry revisitable. This unit does not complete the redesigned curriculum or the separate planning-only Writing proposal. Family listening to new references, audible screen-reader and actual microphone/native/APK/offline/backup/transfer/recognition gates remain open. Physical Android testing stays deferred and speech pilot disabled. Preserve current3,494 records/3,446 unique clips before later additions and retain V2 publication hold. Concurrent Writing spec/tail remain preserved unstaged.",
+      "activeAnchor": "Next: one bounded",
+      "disposition": "Applied conversation/story work continues; no claim of full curriculum completion."
+    },
+    {
+      "line": 415,
+      "text": "- [ ] Plan reviewed pilot: Level 1 model → three guided rounds → five fresh checks; add age-suggested, parent-selected Writing printables as a separate strand. [Curriculum and Writing spec](CURRICULUM_AND_WRITING_SPEC.md) covers sources, technical flow, scope and acceptance. Design only; no app change, merge or deployment.",
+      "activeAnchor": "Curriculum progression and Writing printables",
+      "disposition": "Planning only; original unstaged Writing tail/spec retained."
+    }
+  ],
+  "authorizations": {
+    "standingDevelopmentAndVerifiedReleases": "Retained with latest unit-specific acceptance and holds; exact original playbook/prompt archived.",
+    "currentApplication": "Short-u80435b4 private; production99418fa unchanged.",
+    "android": "Prior project-local tools/SDK terms/isolated compile approval retained; physical testing deferred and speech disabled.",
+    "supabase": "No live changes authorized."
+  },
+  "automation": {
+    "id": "00e4a4b5-97eb-4477-a50b-900c9160b2a7",
+    "name": "Finish AA Learning playbook",
+    "kind": "heartbeat",
+    "status": "ACTIVE",
+    "rrule": "RRULE:FREQ=HOURLY;INTERVAL=4",
+    "targetThreadId": "01a188db-d4d7-7d33-a818-2f3141cc4ab1",
+    "createdAt": 1797012651946,
+    "oldPromptCharacters": 14186,
+    "newPromptCharacters": 919,
+    "oldPromptSHA256": "f1d533ff1bc1980af52a7a9ad8c4923c682c5d12d41caa47cecc49896335d17b",
+    "newPromptSHA256": "a2ad989989275ec7346b7dceaf45f74fd4445313b5c834992e90d16de461bea9"
+  },
+  "sizes": {
+    "oldPrivatePlaybook": 139304,
+    "newPrivatePlaybook": 8183,
+    "oldRootPlaybook": 94885,
+    "newRootPlaybook": 1389,
+    "handoff": 3747
+  },
+  "verification": "Passed byte-exact archives, all16 old open-item mappings, unchanged requirements/application/drafts, current local links and exact native-saved schedule/status/target/other original settings. No application tests/build/generation/deployment needed for these guidance-only edits.",
+  "verificationReceipt": {
+    "accepted": true,
+    "phase": "Steps1-3 verified",
+    "allOriginalArchivesByteExact": true,
+    "allOldOpenItemsMapped": 16,
+    "requirementDocumentsUnchanged": 8,
+    "applicationSourceUnchanged": true,
+    "unrelatedRootDraftsUnchanged": true,
+    "writingSpecAndExactTailPreserved": true,
+    "currentLocalLinksValid": 29,
+    "automation": {
+      "id": "00e4a4b5-97eb-4477-a50b-900c9160b2a7",
+      "status": "ACTIVE",
+      "cadence": "every four hours",
+      "sameTarget": true,
+      "createdAtUnchanged": true,
+      "otherOriginalSettingsUnchanged": true,
+      "oldPromptCharacters": 14186,
+      "newPromptCharacters": 919
+    },
+    "sizes": {
+      "oldPrivatePlaybook": 139304,
+      "newPrivatePlaybook": 8183,
+      "oldRootPlaybook": 94885,
+      "newRootPlaybook": 1389,
+      "handoff": 3747
+    }
+  }
+}
