@@ -436,8 +436,8 @@ class ReadingConsonantsCatalog(unittest.TestCase):
         for guide in voices:
             self.assertEqual(expected, {cue: line for cue, line in catalogs[guide].items() if cue.startswith("reading5:")})
         self.assertEqual(276, sum(sum(cue.startswith("reading5:") for cue in catalog) for catalog in catalogs.values()))
-        self.assertEqual(4766, sum(sum(not cue.startswith("reading5:") for cue in catalog) for catalog in catalogs.values()))
-        self.assertEqual(5042, sum(len(catalog) for catalog in catalogs.values()))
+        self.assertEqual(4994, sum(sum(not cue.startswith("reading5:") for cue in catalog) for catalog in catalogs.values()))
+        self.assertEqual(5270, sum(len(catalog) for catalog in catalogs.values()))
 
 
 if __name__ == "__main__":

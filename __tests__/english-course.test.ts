@@ -8,6 +8,8 @@ import teacherTwo from '../src/data/teacherLevelTwo.json';
 import teacherThree from '../src/data/teacherLevelThree.json';
 import { readingLessonFor } from '../src/data/readingLessons';
 import { conversationPractice, conversationLines } from '../src/data/conversationPractice';
+import { conversationRepairLines } from '../src/data/conversationRepair';
+import { conversationLessonFor } from '../src/data/conversationLessons';
 import { storyStudio, storyStudioLines } from '../src/data/storyStudio';
 import { workshopById } from '../src/data/sentenceWorkshop';
 
@@ -36,11 +38,15 @@ test('every offered chapter has a specific objective and real bundled practice',
       expect(definition.lines[definition.lesson.introCue]?.trim().length).toBeGreaterThan(0);
     }
     if (chapter.conversationLessonId) {
-      expect(chapter.conversationLessonId).toBe(conversationPractice.id);
-      expect(conversationPractice.guided.turns.map(turn => turn.role)).toEqual(['ask', 'clarify', 'explain']);
-      expect(conversationPractice.fresh).toHaveLength(2);
-      expect(conversationLines()).toHaveLength(38);
-      expect(conversationLines().every(line => line.cue.startsWith('talk:') && line.text.trim().length > 0)).toBe(true);
+      const unit = conversationLessonFor(chapter.conversationLessonId);
+      const original = unit.id === conversationPractice.id;
+      const lines = original ? conversationLines() : conversationRepairLines();
+      expect(unit.id).toBe(chapter.conversationLessonId);
+      expect(unit.guided.turns.map(turn => turn.role)).toEqual(original ? ['ask', 'clarify', 'explain'] : ['check', 'plan', 'repair']);
+      expect(unit.model.turns).toHaveLength(3);
+      expect(unit.fresh).toHaveLength(2);
+      expect(lines).toHaveLength(38);
+      expect(lines.every(line => line.cue.startsWith(original ? 'talk:' : 'talk2:') && line.text.trim().length > 0)).toBe(true);
     }
     if (chapter.storyLessonId) {
       expect(chapter.storyLessonId).toBe(storyStudio.id);

@@ -1,4 +1,5 @@
 import type { ReadingKind } from './readingPilot';
+import type { ConversationLessonId } from './conversationPractice';
 export type EnglishGoalId = 'sounds' | 'sentences' | 'conversation';
 export type WorkshopMode = 'supported' | 'challenge';
 export type EnglishCourseSelection = {
@@ -14,7 +15,7 @@ export type EnglishChapter = {
   teacherLevel?: 1 | 2 | 3;
   workshopLessonIds?: string[];
   readingLessonId?: ReadingKind;
-  conversationLessonId?: 'ask-clarify-explain';
+  conversationLessonId?: ConversationLessonId;
   storyLessonId?: 'retell-explain-transfer';
 };
 export type EnglishGoal = {
@@ -251,6 +252,14 @@ export const englishGoals: EnglishGoal[] = [
         example: 'Could I borrow a pencil, please? Which pencil? The blue pencil, please.',
         lessonIds: [],
         conversationLessonId: 'ask-clarify-explain',
+      },
+      {
+        id: 'check-plan-repair',
+        title: 'Check, plan and repair',
+        objective: 'Ask for a missing detail, explain two steps in order and clear up a misunderstanding.',
+        example: "Which envelope do you mean? First, I'll put the heart in it. I meant the blue envelope, not the red one.",
+        lessonIds: [],
+        conversationLessonId: 'check-plan-repair',
       },
       {
         id: 'explain-stories',

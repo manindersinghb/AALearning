@@ -269,7 +269,7 @@ class SentenceCompareCatalog(unittest.TestCase):
                                         if cue.startswith("compare:")})
         self.assertEqual(120, sum(sum(cue.startswith("compare:") for cue in bank)
                                   for bank in catalogs.values()))
-        self.assertEqual(4922, sum(sum(not cue.startswith("compare:") for cue in bank)
+        self.assertEqual(5150, sum(sum(not cue.startswith("compare:") for cue in bank)
                                    for bank in catalogs.values()))
 
 

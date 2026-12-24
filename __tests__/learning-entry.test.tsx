@@ -9,6 +9,7 @@ import { readingExtension } from '../src/data/readingExtension';
 import { printFirstWords } from '../src/data/printFirstWords';
 import { readingScenes } from '../src/data/readingScenes';
 import { conversationPractice, conversationSentence } from '../src/data/conversationPractice';
+import { conversationRepair } from '../src/data/conversationRepair';
 import { storyStudio, storyReply } from '../src/data/storyStudio';
 import { readingNext } from '../src/data/readingNext';
 import { readingShortU } from '../src/data/readingShortU';
@@ -594,4 +595,42 @@ test.each(['supported', 'challenge'] as const)('the saved comparison chapter sta
   expect(mockLearning.state.completions).toEqual(state.completions);
   expect(mockLearning.state.learningPlans).toEqual(state.learningPlans);
   expect(mockLearning.state.profiles[sibling]!.englishCourse).toEqual(state.profiles[sibling]!.englishCourse);
+});
+
+test.each(['supported', 'challenge'] as const)('saved repair conversation honors %s entry, explicit replies and learner isolation at the real app boundary', async mode => {
+  const state = fixture(); const active = mode === 'supported' ? 0 : 1, sibling = active === 0 ? 1 : 0;
+  state.activeProfileId = state.profiles[active]!.id; delete state.profiles[active]!.learningPath;
+  const guide = mode === 'supported' ? 'labrador' : 'doraemon'; state.profiles[active]!.guideId = guide;
+  state.profiles[active]!.englishCourse = { choices: [{ goalId: 'conversation', startChapterId: 'check-plan-repair' }], workshopMode: mode };
+  state.profiles[sibling]!.englishCourse = { choices: [{ goalId: 'sounds', startChapterId: 'r-k-v' }] };
+  await render(<Harness state={restoreState(JSON.parse(JSON.stringify(state)))} />);
+  expect(screen.queryByRole('button', { name: 'Open chapter: Ask, clarify and explain' })).not.toBeOnTheScreen();
+  await press('Open my English course'); await press('Start conversation: Check, plan and repair');
+  expect(mockAudio.playCue).not.toHaveBeenCalled();
+  if (mode === 'supported') {
+    expect(screen.getByText('Example turn 1 of 3')).toBeOnTheScreen();
+    expect(screen.getByText(conversationRepair.model.context)).toBeOnTheScreen();
+    await press('Try a new scene');
+  } else expect(screen.getByText('New scene: Ask a useful question · 1 of 3')).toBeOnTheScreen();
+  const scene = conversationRepair.fresh[0]!;
+  expect(screen.getByText(scene.context.text)).toBeOnTheScreen();
+  for (const [index, turn] of scene.turns.entries()) {
+    for (const id of turn.acceptedOrders[turn.acceptedOrders.length - 1]!) {
+      const text = turn.tiles.find(tile => tile.id === id)!.text; await press('Add ' + (text === '.' ? 'period' : text));
+    }
+    const next = index < 2 ? 'Next turn' : 'Talk it through together';
+    expect(screen.queryByRole('button', { name: next })).not.toBeOnTheScreen();
+    await press('Check my reply'); expect(mockAudio.playCue).toHaveBeenLastCalledWith(turn.explanation.cue, guide); await press(next);
+  }
+  expect(screen.getByText('These are written-choice observations, not a measure of speech or fluency.')).toBeOnTheScreen();
+  expect(screen.getAllByText('Reply checked before opening help.')).toHaveLength(3);
+  await press('Close dialog'); await switchTo(sibling === 0 ? 'Little Explorer' : 'Big Explorer'); mockAudio.playCue.mockClear();
+  await press('Open my English course'); await press('Start reading: ' + readingConsonants.sounds.title);
+  expect(screen.getByText('Sound link 1 of 3')).toBeOnTheScreen(); expect(mockAudio.playCue).not.toHaveBeenCalled();
+  await press('Close dialog'); await switchTo(active === 0 ? 'Little Explorer' : 'Big Explorer');
+  await press('Open my English course'); await press('Start conversation: Check, plan and repair');
+  expect(screen.getByText(mode === 'supported' ? 'Example turn 1 of 3' : 'New scene: Ask a useful question · 1 of 3')).toBeOnTheScreen();
+  expect(mockLearning.state.profiles[active]!.englishCourse?.choices[0]?.startChapterId).toBe('check-plan-repair');
+  expect(mockLearning.state.profiles[sibling]!.englishCourse?.choices[0]?.startChapterId).toBe('r-k-v');
+  expect(mockLearning.state.completions).toEqual(state.completions); expect(mockLearning.state.learningPlans).toEqual(state.learningPlans);
 });

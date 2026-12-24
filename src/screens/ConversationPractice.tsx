@@ -2,22 +2,23 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import type { GuideId } from '../data/model';
 import type { WorkshopMode } from '../data/englishCourse';
-import { conversationPractice as lesson, conversationFits, conversationSentence, type ConversationLine, type ConversationRole } from '../data/conversationPractice';
+import { conversationFits, conversationSentence, type ConversationLine, type ConversationRole, type ConversationLessonId, type ConversationPracticeLesson } from '../data/conversationPractice';
+import { conversationLessonFor } from '../data/conversationLessons';
 import { useLearning } from '../state/AppProvider';
 import { useLessonAudio } from '../services/AudioProvider';
 import { LearningCheckHeading } from '../ui/LearningCheckHeading';
 import { Button, Heading, Label, Mascot, Tag } from '../ui/Primitives';
 import { colors, fonts } from '../ui/theme';
 
-type Props = { guideId: GuideId; mode: WorkshopMode; onBack: () => void };
+type Props = { guideId: GuideId; mode: WorkshopMode; onBack: () => void; lessonId?: ConversationLessonId };
 type Observation = { role: ConversationRole; reply: string; support: boolean; retried: boolean };
-const roleNames: Record<ConversationRole, string> = { ask: 'Ask', clarify: 'Add a detail', explain: 'Give a reason' };
+const roleNames: Record<ConversationRole, string> = { ask: 'Ask', clarify: 'Add a detail', explain: 'Give a reason', check: 'Ask a useful question', plan: 'Tell the plan', repair: 'Clear up a mix-up' };
 
-export function ConversationPractice(props: Props) {
-  return <ConversationSession key={`${props.guideId}:${props.mode}`} {...props} />;
+export function ConversationPractice({ lessonId = 'ask-clarify-explain', ...props }: Props) {
+  return <ConversationSession key={`${lessonId}:${props.guideId}:${props.mode}`} {...props} lesson={conversationLessonFor(lessonId)} />;
 }
 
-function ConversationSession({ guideId, mode, onBack }: Props) {
+function ConversationSession({ guideId, mode, onBack, lesson }: Omit<Props, 'lessonId'> & { lesson: ConversationPracticeLesson }) {
   const { state } = useLearning();
   const audio = useLessonAudio();
   const stop = useRef(audio.stop); stop.current = audio.stop;

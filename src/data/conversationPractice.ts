@@ -1,7 +1,8 @@
 import data from './conversationPractice.json';
 
 export type ConversationLine = { cue: string; text: string };
-export type ConversationRole = 'ask' | 'clarify' | 'explain';
+export type ConversationRole = 'ask' | 'clarify' | 'explain' | 'check' | 'plan' | 'repair';
+export type ConversationLessonId = 'ask-clarify-explain' | 'check-plan-repair';
 export type ConversationModelTurn = { id: string; role: ConversationRole; prompt: ConversationLine; response: ConversationLine };
 export type ConversationTurn = {
   id: string; role: ConversationRole; prompt: ConversationLine;
