@@ -1,13 +1,12 @@
 # AA Learning delivery playbook
 
-Updated 23 December 2026. Owner: Maninder. Start with [state](PROJECT_STATE.md); use [history](archive/CONTEXT_HISTORY.md) only for needed evidence. Archived statuses/PIDs are historical. Latest user instructions win.
+Updated 24 December 2026 UTC. Owner: Maninder. Start with [state](PROJECT_STATE.md); use [history](archive/CONTEXT_HISTORY.md) only for needed evidence. Archived statuses/PIDs are historical. Latest user instructions win.
 
 ## Current priority and queue
 
-- [x] Short u/f/l (80435b4) and published Describe it clearly (main99418fa) are closed. Reuse valid evidence.
-- [x] Compare and choose, app8472e4b: accepted privately. [Evidence](SENTENCE_COMPARE_PLAN.md).
-- [x] **Add r, k and v**, appfd61c08: source/audio/export/browser/private preview accepted. [Evidence](READING_CONSONANTS_PLAN.md).
-- [ ] Next: reconcile family observations, then define a bounded practical-conversation application; preserve independent reading starts.
+- [x] Earlier: published Describe it clearly99418fa; short-u80435b4; comparison8472e4b; reading5fd61c08. [History/evidence](archive/CONTEXT_HISTORY.md).
+- [x] **Check, plan and repair**, appaa9feed: source/audio/export/browser/private preview accepted. [Evidence](CONVERSATION_REPAIR_PLAN.md).
+- [ ] Next: reconcile family review, then define cumulative word/controlled-text work after20 links; keep conversation revisitable.
 - [ ] Family review: grade-appropriate content, all six guide voices, younger usage examples, three mastery read-alongs/answer keys and new reference pronunciation. Human listening remains separate from authored, playback-routing and decoded/hash checks.
 - [ ] Accessibility/family flow: audible screen-reader review, touch targets, independent profiles/reports and progression/restart end to end. Existing browser keyboard/phone evidence applies only to its reviewed source; audible acceptance remains open.
 - [ ] Microphone: actual supervised consent/permission denial, cancel, background stop, learner/word ownership, replay/delete and no-upload behavior. Keep practice optional, local and bounded to fifteen seconds; touch remains usable during failure/cleanup.
