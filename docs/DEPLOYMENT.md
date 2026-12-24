@@ -1,5 +1,14 @@
 # GitHub and Vercel release
 
+## Latest verified units publication authorized — 24 December 2026 UTC
+
+Maninder requested: "Push to vercel and commit". This authorizes the exact accepted snapshot 50325921418c1480cf5b6d3396a648065b1cda64 (application aa9feed2eb256d2225d2faede9eb0c09aa36cb98) on GitHub main and the existing b2-b-lead-generation-engine/aalearning project at https://aalearning.vercel.app/. It includes Short u/f/l80435b4, Compare and choose8472e4b, Add r/k/vfd61c08 and Check, plan and repairaa9feed, plus their verified guidance/history. This supersedes prior private-only publication holds for these units only. Remote main 99418faea46cf3042691a52ea8e463ff5ed0ac35 is an ancestor; fast-forward without force, history rewriting, visibility/audience changes or v1.0.0 movement. Only dist/web is published by the existing Git build.
+
+Application source remains unchanged since678tests/66suites, TypeScript,100Python tests/13catalog suites, postbankTS/15audio checks, complete decoded/hash/metadata bank, independent index/export/legacy-WAV audit and actual isolated browser acceptance. Reviewed candidate dist/qa-six-voices-talk2-dec24:5,925files/348.64MiB,5,180MP3+710WAV,zero weights. Bank5,270bindings/5,180MP3/160,522,440bytes. Reuse valid local evidence; record successful GitHub CI/Vercel and exact hosted application/new-audio checks before declaring live.
+
+Exclude concurrent Writing spec/exact unstaged tail, unrelated root drafts, caches, models, sidecars, credentials and recordings. Preserve family tabs/storage/private preview. No Supabase, Android, recognition or microphone change. Human listening, audible screen-reader and real native/offline/backup/transfer/recognition gates remain open; speech pilot disabled/device deferred. Four-hour job/standing authorizations are unchanged; future work retains applicable private-review holds.
+
+
 ## Confirmed description lesson deployment — December22, 2026
 
 **Published and verified:** GitHub main fast-forwarded from aac682700dcb0a59072dea3c04b441de7c6525eb to [99418faea46cf3042691a52ea8e463ff5ed0ac35](https://github.com/manindersinghb/AALearning/commit/99418faea46cf3042691a52ea8e463ff5ed0ac35), containing the accepted Describe it clearly lesson75ebc3143dab6509e71b4ee8d4c6ec3e50e59985 and release authorization. [GitHub CI 51139464746](https://github.com/manindersinghb/AALearning/actions/runs/51139464746) succeeded. [Vercel deployment](https://vercel.com/b2-b-lead-generation-engine/aalearning/BrXEcG7VSJLk5b8cbYDoNogSf2Lt) completed in the existing project; the app is live at [aalearning.vercel.app](https://aalearning.vercel.app/). This fulfills Maninder's "Commit to main and push to live" request and supersedes earlier private/pending statements for this exact unit.

@@ -7,7 +7,7 @@ Updated 24 December 2026 UTC. Start here and in [the compact playbook](DELIVERY_
 - Workspace boundary: D:\Maninder\ManiWealthEngine\GPT\Projects\AALearning\AALearningApp. Active checkout: .cache/v2-preview; branch aa-learning-v2-preview. Preserve unrelated root drafts.
 - Latest verified application: **Check, plan and repair**, aa9feed2eb256d2225d2faede9eb0c09aa36cb98. Later guidance-only commits retain its evidence. Reading5fd61c08, comparison8472e4b and short-u80435b4 remain revisitable.
 - Private review: <http://127.0.0.1:8096/>. Parent area -> English course -> Conversation & stories -> **Check, plan and repair**. Support first/Fresh challenge are separate starts. Finish an active lesson before refreshing.
-- Recorded production/main:99418faea46cf3042691a52ea8e463ff5ed0ac35, Describe it clearly, <https://aalearning.vercel.app/>. Current units stay private; no public release in this iteration.
+- Recorded production/main:99418faea46cf3042691a52ea8e463ff5ed0ac35, Describe it clearly, <https://aalearning.vercel.app/>. Current verified snapshot is authorized for main/Vercel; hosted checks pending.
 
 ## Resume point
 
@@ -25,6 +25,6 @@ Receipts: .cache/talk2-independent-audio.json and talk2-dec24-{browser,browser-a
 
 ## Authority and preserved work
 
-Heartbeat Finish AA Learning playbook (00e4a4b5-97eb-4477-a50b-900c9160b2a7) stays active every four hours in the same thread. Preserve standing development/testing/verified-release authority and unit-specific holds in the playbook/history. Speech pilot disabled; device deferred; no live Supabase changes. No main push/deployment here.
+Heartbeat Finish AA Learning playbook (00e4a4b5-97eb-4477-a50b-900c9160b2a7) stays active every four hours in the same thread. Preserve standing development/testing/verified-release authority and unit-specific holds in the playbook/history. Speech pilot disabled; device deferred; no live Supabase changes. Current release authorized; future units retain review holds.
 
 Writing/legacy Level1 is planning only. Preserve untracked docs/CURRICULUM_AND_WRITING_SPEC.md and exact unstaged playbook tail. Requirements: [project](PROJECT_REQUIREMENTS.md), [implementation](IMPLEMENTATION_PLAN.md), [curriculum](ENGLISH_CURRICULUM_REDESIGN.md). [History/preservation](archive/CONTEXT_HISTORY.md) is intact.

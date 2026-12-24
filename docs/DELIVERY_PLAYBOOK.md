@@ -36,7 +36,7 @@ Local bank: Pip `am_michael`, Sunny `am_puck`, Chase `am_onyx`, Doraemon `am_fen
 
 ## Authorizations and release boundaries
 
-Keep the active four-hour heartbeat and same target. Maninder approved recurring development/testing, commits, GitHub-main pushes and verified Vercel releases on 11 December; the four-hour change preserved other fields. Standing authority applies subject to latest unit-specific acceptance/review/publication holds. Short-u/comparison stay private pending applicable review; no new public release triggered. Exact decisions/job text remain archived.
+Keep the active four-hour heartbeat and same target. Maninder approved recurring development/testing, commits, GitHub-main pushes and verified Vercel releases on 11 December; the four-hour change preserved other fields. Standing authority applies subject to latest unit-specific acceptance/review/publication holds. 24Dec user authorized the current verified snapshot for main/Vercel; future units retain review holds. Exact decisions/job text remain archived.
 
 Release: `https://github.com/manindersinghb/AALearning.git` -> existing Vercel `b2-b-lead-generation-engine/aalearning`, <https://aalearning.vercel.app/>. Preserve history/visibility/audience/annotated `v1.0.0`; no force-push/tag move. Authorized releases publish verified `dist/web` via the existing main integration; record source/CI/Vercel and exact hosted app/audio checks. No new Site/access/settings. See [deployment](DEPLOYMENT.md).
 
